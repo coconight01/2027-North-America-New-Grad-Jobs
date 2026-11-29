@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-11-28** · Open roles: **3880**
+> Last automated update: **2026-11-29** · Open roles: **3893**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,12 +18,12 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 269 |
+| **Big Tech & Frontier AI** | 270 |
 | **AI Infra / Systems** | 22 |
-| **Quant / HFT** | 123 |
-| **Other high-value tech** | 35 |
-| **ByteDance / TikTok** (separate) | 521 |
-| Other companies | 2910 |
+| **Quant / HFT** | 125 |
+| **Other high-value tech** | 36 |
+| **ByteDance / TikTok** (separate) | 527 |
+| Other companies | 2913 |
 
 ### Big Tech & Frontier AI
 
@@ -36,7 +36,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-11-26 | **Amazon** | [Data Engineer - Flex Analytics](https://www.amazon.jobs/jobs/10612772/apply) | Not listed | Bellevue, WA | ❔ | ❔ Review | — |
 | 2026-11-24 | **Apple** | [CV/ML Systems Integration Engineer](https://jobs.apple.com/en-us/details/200696418-3337) | $153k/yr | Seattle, WA | ❔ | ❔ Review | — |
 | 2026-11-22 | **Apple** | [AR/VR Software Engineer - Spatial System UI - Vision Products Software](https://jobs.apple.com/en-us/details/200696147-3956) | $153k/yr | Sunnyvale, CA | ❔ | ❔ Review | — |
-| 2026-11-14 | **Google** | [Software Engineer, Generative Media AI, Apparel ML](https://www.google.com/about/careers/applications/jobs/results/101544438928417478) | $147000 - $210000 | Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA | ❔ | ❔ Review | — |
+| 2026-11-14 | **Google** | [Software Engineer, Generative Media AI, Apparel ML](https://www.google.com/about/careers/applications/jobs/results/101544438928417478) | $147000 - $210000 | Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 +2 / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA / Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA | ❔ | ❔ Review | — |
 | 2026-11-14 | **Google** | [Software Engineer, Geo, Computer Vision](https://www.google.com/about/careers/applications/jobs/results/139205347142181574) | $147000 - $210000 | Mountain View, CA, USA | ❔ | ❔ Review | — |
 | 2026-10-31 | **NVIDIA** | [Research Scientist New Grad - ML Systems](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--ML-Systems---New-College-Grad-2026_JR2010161) | Not listed | Seattle, WA +3 | ❔ | ✅ Confirmed | — |
 | 2026-10-31 | **NVIDIA** | [Research Scientist New Grad - AI for Graphics and Gaming](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--AI-for-Graphics-and-Gaming---New-College-Grad-2026_JR2011267) | Not listed | Canada +3 | ❔ | ✅ Confirmed | — |
@@ -74,13 +74,13 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
+| 2026-11-29 | **Optiver** | [FutureFocus: Quants (Trading & Research) 2027](https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027) | Not listed | Chicago | ❔ | ✅ Confirmed | — |
+| 2026-11-29 | **Optiver** | [FutureFocus: Tech 2027](https://www.optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027) | Not listed | Chicago | ❔ | ✅ Confirmed | — |
 | 2026-11-26 | **Two Sigma** | [Quantitative Trader - Full-Time Campus Hire](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Trader-Full-Time-Campus-Hire/14440) | Not listed | New York | ❔ | ✅ Confirmed | — |
 | 2026-11-23 | **Hudson River Trading** | [Campus Talent Community](https://job-boards.greenhouse.io/hrttalentcommunity/jobs/3432773) | Not listed | New York, Chicago +5 | ❔ | ❔ Review | — |
 | 2026-11-23 | **Hudson River Trading** | [HRT Talent Community](https://job-boards.greenhouse.io/hrttalentcommunity/jobs/3530960) | Not listed | New York, Chicago +5 | ❔ | ❔ Review | — |
-| 2026-11-21 | **Optiver** | [FutureFocus: Quants - Trading & Research 2027](https://www.optiver.com/join-us/jobs/8843445002?gh_jid=8843445002) | $201k/yr | Chicago, IL | ❔ | ✅ Confirmed | — |
 | 2026-11-20 | **Akuna Capital** | [Trading Sneak Peek Program: August 2027](https://www.akunacapital.com/careers/job/8011610?gh_jid=8011610) | Not listed | Chicago | ❔ | ✅ Confirmed | — |
 | 2026-11-20 | **Akuna Capital** | [Trading Sneak Peek Program: January 2027](https://www.akunacapital.com/careers/job/8011500?gh_jid=8011500) | Not listed | Chicago | ❔ | ✅ Confirmed | — |
-| 2026-11-18 | **Optiver** | [Graduate Quantitative Researcher, PhD (2027 Start)](https://talents.vaia.com/companies/optiver/austin/graduate-quantitative-researcher-phd-2027-start-137378563) | Not listed | Austin, AR | ❔ | ✅ Confirmed | PhD only |
 | 2026-11-17 | **D. E. Shaw** | [Campus Programs Specialist](https://www.deshaw.com/careers/Campus-Programs-Specialist-6240) | $130,000 to $180,000 | New York | ❔ | ✅ Confirmed | — |
 | 2026-11-17 | **Citadel** | [Sector Data Scientist, Central Team](https://www.citadel.com/careers/details/sector-data-scientist-central-team) | Not listed | New York | ❔ | ❔ Review | — |
 | 2026-11-17 | **Citadel Securities** | [Recruiting Coordinator](https://www.citadelsecurities.com/careers/details/recruiting-coordinator) | Not listed | New York, Miami | ❔ | ❔ Review | — |
@@ -113,15 +113,18 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-10-02 | **Pinterest** | [PhD University Grad Data Scientist 2027 (USA)](https://www.pinterestcareers.com/jobs?gh_jid=8157351) | $147,000—$194,000 | San Francisco, CA, US +3 | ❔ | ✅ Confirmed | — |
 | 2026-09-23 | **Figma** | [Early Career, Product Designer (2027)](https://zapply.jobs/l/d/greenhouse-figma-6180053004?s=gh-new-grad-jobs-2027) | Not listed | San Francisco, CA • New York, NY | ❔ | ✅ Confirmed | — |
 | 2026-09-01 | **Stripe** | [Software Engineer - New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | $122,100–$134,400 | San Francisco, CA | ❔ | ✅ Confirmed | — |
+| 2026-08-05 | **Roblox** | [[[2027] Software Engineer, Early Career](https://jobright.ai/jobs/info/6a7360498dc3d52d8ed9ef94?utm_campaign=Software%20Engineering&utm_source=1103)](https://corp.roblox.com) | Not listed | San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-07-31 | **Discord** | [Software Engineer - Developer Success](https://job-boards.greenhouse.io/discord/jobs/8609250002) | $160,000–$180,000 | San Francisco, CA | ❔ | ❔ Review | — |
 
 ## ByteDance / TikTok
 
-<details><summary><b>521 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>527 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
-| 2026-11-28 | **TikTok** | [Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global](https://lifeattiktok.com/search/7668592348941273349) | $128000 - $256000 annually | San Jose, CA +2 | ❔ | ◐ Likely | — |
+| 2026-11-29 | **TikTok** | [Software Engineer Graduate (Ads Signal & Measurement) - 2027 Start](https://lifeattiktok.com/search/7668724383120804149) | $128000 - $256000 annually | San Jose, California, United States of America | ❔ | ◐ Likely | — |
+| 2026-11-29 | **TikTok** | [Software Engineer Graduate (Data Arch - E-commerce) - 2027 Start](https://lifeattiktok.com/search/7668582542044072245) | $121600 - $243200 annually | Seattle, Washington, United States of America | ❔ | ◐ Likely | — |
+| 2026-11-28 | **TikTok** | [Machine Learning Engineer Graduate - Monetization Technology - Ads Core Global](https://lifeattiktok.com/search/7668592348941273349) | $128000 - $256000 annually | San Jose, CA +3 | ❔ | ◐ Likely | — |
 | 2026-11-27 | **ByteDance** | [Research Scientist - Seed Model - Speech](https://jobs.bytedance.com/en/position/7623548379708197125/detail) | $218400 - $387600 annually | San Jose, CA | ❔ | ❔ Review | — |
 | 2026-11-24 | **ByteDance** | [New Grad 2027: Data Lake Infrastructure & Data Analytics Research Engineer (AML-Ark-US)](https://go.vansh.nyc/15s) | Not listed | San Jose, CA | ❔ | ✅ Confirmed | — |
 | 2026-11-18 | **TikTok USDS JV** | [Software Engineer Graduate (Tech and Product, USDS) - 2027 Start](https://www.simplyhired.com/job/UjXl8BZ-6cYewsrkrJDnxlqVUyYM-6I4Zbh9IfuQE8rcy7nVkhjLIg) | Not listed | Seattle, WA | ❔ | ❔ Review | — |
@@ -131,16 +134,14 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-11-13 | **TikTok** | [Machine Learning Engineer Graduate - Data-Global E-Commerce-Search - 2027 Start](https://lifeattiktok.com/search/7668390999147776309) | $202k/yr | Seattle, WA | ❔ | ◐ Likely | — |
 | 2026-11-13 | **ByteDance** | [Software Engineer Graduate (Data-Speech-Product RD-Engineering-US) - 2027 Start](https://jobright.ai/jobs/info/6ae3774ed45dc30fb7d29a82) | Not listed | San Jose, CA, United States | ❔ | ◐ Likely | — |
 | 2026-11-13 | **TikTok** | [Machine Learning Engineer Graduate - Data-Global E-Commerce-Search - 2027 Start - PhD](https://lifeattiktok.com/search/7668389759463393589) | $202k/yr | Seattle, WA | ❔ | ◐ Likely | PhD only |
-| 2026-11-13 | **TikTok** | [Research Scientist Graduate - TikTok - Data - Search - Search Quality - 2027 Start - PhD](https://lifeattiktok.com/search/7665793152026740997) | $202k/yr | San Jose, CA | ❔ | ◐ Likely | PhD only |
-| 2026-11-13 | **TikTok** | [Research Scientist Graduate - TikTok - Data - Search - Visual Search - 2027 Start - PhD](https://lifeattiktok.com/search/7667346535273007413) | $202k/yr | San Jose, CA | ❔ | ◐ Likely | PhD only |
 
-_Showing 12 of 521 active roles. Use the Job Radar for all roles._
+_Showing 12 of 527 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **3880 active roles**. Featured groups account for **449** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **3893 active roles**. Featured groups account for **453** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
