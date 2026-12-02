@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2026-12-01** · Open roles: **202**
+> Last automated update: **2026-12-02** · Open roles: **205**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -8,6 +8,10 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 
 | Posted | Company | Role | Track | Location | Type | Eligibility |
 |---|---|---|---|---|---|---|
+| 2026-12-01 | **DeepSeek / High-Flyer** | [数仓基建工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/4f3ce350-7994-4491-82cb-5c00354dddf0) | Software Engineering | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
+| 2026-12-01 | **StepFun (阶跃星辰)** | [数据采集工程师（爬虫方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/38f54e38-54b5-4351-91dd-bdb72eb188fe) | Software Engineering | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-12-01 | **StepFun (阶跃星辰)** | [终端系统安全工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/609f73ed-c041-45bf-bbf8-23a1d61569e9) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-12-01 | **StepFun (阶跃星辰)** | [通采爬虫工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/fea65717-124d-45b3-b3d4-d57096f5a681) | Software Engineering | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-11-27 | **StepFun (阶跃星辰)** | [数据管线工程师（Agent Infra）](https://app.mokahr.com/social-recruitment/step/94904#/job/f46f41e4-8c3d-40da-8c5a-c9573cc6d435) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-11-27 | **StepFun (阶跃星辰)** | [LLM Agent算法工程师（Personal Agent 方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/0bc8a353-efb9-420d-b208-89a16b2599bf) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-11-26 | **StepFun (阶跃星辰)** | [前端工程师（AI 大模型训练数据平台）](https://app.mokahr.com/social-recruitment/step/94904#/job/7ecb18cc-ecda-40af-bc74-b8f0e25a530a) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
@@ -68,7 +72,6 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-09-22 | **StepFun (阶跃星辰)** | [IoT 测试开发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/0ff6a477-7a69-4ed3-a1f9-5849052035e3) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-09-22 | **StepFun (阶跃星辰)** | [RTOS 软件开发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/05c59d22-ed60-4f37-9933-a0825762ae3e) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-09-22 | **StepFun (阶跃星辰)** | [云平台开发工程师（数据与模型服务方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/4430ab84-a686-4ed4-b614-27bf6e66b752) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2026-09-22 | **StepFun (阶跃星辰)** | [功耗温升测试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/d46f1940-7cc3-4bf6-9fdb-af4c78e4addd) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-09-22 | **StepFun (阶跃星辰)** | [渗透测试工程师（软件安全）](https://app.mokahr.com/social-recruitment/step/94904#/job/0d51abd6-692e-498a-9b1a-02ddcce10803) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-09-22 | **StepFun (阶跃星辰)** | [系统功耗测试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/e1549634-58e4-4149-b874-55ebb414e65c) | Software Engineering | 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-09-21 | **StepFun (阶跃星辰)** | [Agent Harness 产品工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/52daf31f-6399-4ed8-a5a1-64bd987dbf2b) | AI / ML | 上海市 · 徐汇区 / 北京市 · 海淀区 | 全职 | Review eligibility |
@@ -134,16 +137,16 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-06-25 | **DeepSeek / High-Flyer** | [AI平台运维工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/b48bdca9-742f-44f1-bde8-5c4e9b953f31) | AI Infrastructure / Systems | 浙江 · 拱墅区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [后训练（数据/算法）研究员](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/5d75f4cd-f626-4f73-80c1-e53b2073de76) | AI Infrastructure / Systems | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [大模型训练/推理框架工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/43f8551a-4235-4d5e-a9a7-44386cd79795) | AI Infrastructure / Systems | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
-| 2026-06-25 | **DeepSeek / High-Flyer** | [服务端开发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/2eb2e75d-29f3-47b5-bb10-39f12547d398) | AI Infrastructure / Systems | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [超算集群研发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/cdccf456-207f-4ea0-9fdd-c30a5ce42d5b) | AI Infrastructure / Systems | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [预训练数据工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/8a4c2868-599d-40db-be4d-ab58eec5d7e1) | AI Infrastructure / Systems | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [预训练（数据/算法）研究员](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/25dcb4d9-d250-43ce-8f56-159ddba47c10) | AI Infrastructure / Systems | 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [高性能分布式存储工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/a7355097-fd57-4219-99a5-8963745d362f) | AI Infrastructure / Systems | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [高性能算子/通信/编译器工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/aed2a32c-189f-4338-b901-9b45d2b7edfd) | AI Infrastructure / Systems | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [Agent  弹性计算研发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/bae809fb-1978-4401-b209-34067b26569d) | AI / ML | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
+| 2026-06-25 | **DeepSeek / High-Flyer** | [Agent 平台开发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/2eb2e75d-29f3-47b5-bb10-39f12547d398) | AI / ML | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [AI 搜索算法 / 架构工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/1df4597d-6039-4392-9954-0df72510f415) | AI / ML | 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [Frontier（持续学习/自进化/新范式）研究员](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/c7076ca9-558c-4ec3-804b-f21bdfc6135c) | AI / ML | 北京市 · 海淀区 | Full-time | Review eligibility |
-| 2026-06-25 | **DeepSeek / High-Flyer** | [多模态理解（数据/算法）研究员](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/7dcd6fde-84f1-4deb-890c-f1f275df0efc) | AI / ML | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
+| 2026-06-25 | **DeepSeek / High-Flyer** | [多模态理解（数据/算法/具身）研究员](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/7dcd6fde-84f1-4deb-890c-f1f275df0efc) | AI / ML | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [前端 / 客户端开发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/0a317cbb-df30-4770-b0d6-c51bf4e2133b) | Software Engineering | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-06-25 | **DeepSeek / High-Flyer** | [测试开发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/50733e68-4b26-4037-8b63-2ed781aa44ed) | Software Engineering | 浙江 · 拱墅区 | Full-time | Review eligibility |
 | 2026-06-22 | **StepFun (阶跃星辰)** | [大模型训练引擎优化工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/ffb1073b-a756-402d-84f8-0b9ef9df7bf4) | AI Infrastructure / Systems | 上海市 · 徐汇区 | 全职 | Review eligibility |
