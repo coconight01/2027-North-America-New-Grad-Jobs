@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2026-12-03** · Open roles: **202**
+> Last automated update: **2026-12-04** · Open roles: **202**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -8,10 +8,11 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 
 | Posted | Company | Role | Track | Location | Type | Eligibility |
 |---|---|---|---|---|---|---|
-| 2026-12-02 | **NVIDIA China** | [【2027校园招聘】系统设计工程师](https://app.mokahr.com/campus-recruitment/nvidia/47111#/job/e46168a2-1a64-4132-9303-cf265da1fb5a) | Software Engineering | 广东 · 南山区 | 全职 | Confirmed campus |
+| 2026-12-01 | **StepFun (阶跃星辰)** | [影像算法交付工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/9fc6c815-c3f6-4634-9300-50d74e2a5213) | AI / ML | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-12-01 | **DeepSeek / High-Flyer** | [数仓基建工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/4f3ce350-7994-4491-82cb-5c00354dddf0) | Software Engineering | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
+| 2026-12-01 | **StepFun (阶跃星辰)** | [影像应用软件开发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/4e090b7f-be9f-40e1-a395-69be5acc1cdf) | Software Engineering | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-12-01 | **StepFun (阶跃星辰)** | [数据采集工程师（爬虫方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/38f54e38-54b5-4351-91dd-bdb72eb188fe) | Software Engineering | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2026-12-01 | **StepFun (阶跃星辰)** | [终端系统安全工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/609f73ed-c041-45bf-bbf8-23a1d61569e9) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-12-01 | **StepFun (阶跃星辰)** | [终端系统安全工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/609f73ed-c041-45bf-bbf8-23a1d61569e9) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-12-01 | **StepFun (阶跃星辰)** | [通采爬虫工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/fea65717-124d-45b3-b3d4-d57096f5a681) | Software Engineering | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-11-27 | **StepFun (阶跃星辰)** | [数据管线工程师（Agent Infra）](https://app.mokahr.com/social-recruitment/step/94904#/job/f46f41e4-8c3d-40da-8c5a-c9573cc6d435) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-11-27 | **StepFun (阶跃星辰)** | [LLM Agent算法工程师（Personal Agent 方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/0bc8a353-efb9-420d-b208-89a16b2599bf) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
@@ -19,7 +20,7 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-11-23 | **StepFun (阶跃星辰)** | [大模型训练平台研发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/de1bdce5-3b65-4d56-b0e4-5728791ca099) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-11-23 | **StepFun (阶跃星辰)** | [搜索算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/5f289ce2-2b4b-48a7-ae24-95e4184b61f1) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-11-18 | **StepFun (阶跃星辰)** | [AI算法与模型集成工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/035e71fb-14db-471e-b283-40ac41c7b183) | AI / ML | 广东 · 南山区 | 全职 | Review eligibility |
-| 2026-11-18 | **StepFun (阶跃星辰)** | [后台研发工程师（安全方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/1a10943d-359e-4ef5-ac65-5a66d1c2d072) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-11-18 | **StepFun (阶跃星辰)** | [安全方向后台开发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/1a10943d-359e-4ef5-ac65-5a66d1c2d072) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-11-13 | **StepFun (阶跃星辰)** | [嵌入式算法开发工程师（BU2）](https://app.mokahr.com/social-recruitment/step/94904#/job/94df1812-0c0e-44e5-bdaa-0d6f563681c3) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-11-13 | **StepFun (阶跃星辰)** | [生理信号算法工程师（BU2）](https://app.mokahr.com/social-recruitment/step/94904#/job/91980ce8-da18-4239-a615-b1be361324ee) | AI / ML | 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-11-13 | **StepFun (阶跃星辰)** | [生理健康算法工程师-云端建模（BU2）](https://app.mokahr.com/social-recruitment/step/94904#/job/1e8557f4-3f75-41f1-9e86-f02299296034) | AI / ML | 广东 · 南山区 | 全职 | Review eligibility |
@@ -58,7 +59,7 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-10-14 | **StepFun (阶跃星辰)** | [底软/驱动开发工程师（BSP)](https://app.mokahr.com/social-recruitment/step/94904#/job/7d39db55-7da3-49e0-a1a8-2e31e6f5f75d) | Software Engineering | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-10-13 | **StepFun (阶跃星辰)** | [测试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/c1d695b9-4263-4239-b74a-f462ce21c2ec) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-12 | **StepFun (阶跃星辰)** | [AI 安全研究员 / Research Scientist, AI Safety](https://app.mokahr.com/social-recruitment/step/94904#/job/8a05c70c-d9c1-4a70-a08c-dc07fc3fc597) | AI / ML | 北京市 · 海淀区 | 全职 | Review eligibility |
-| 2026-09-30 | **StepFun (阶跃星辰)** | [影像 AI 新特性测试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/d0c8c8bb-4951-4d72-ac8d-5b51a7a42a83) | AI / ML | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-09-30 | **StepFun (阶跃星辰)** | [影像AI新特性测试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/d0c8c8bb-4951-4d72-ac8d-5b51a7a42a83) | AI / ML | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-09-28 | **StepFun (阶跃星辰)** | [开放平台风控产品工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/9db3488b-605d-464e-8194-564e1ffadc73) | Quantitative Finance | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-09-27 | **StepFun (阶跃星辰)** | [多媒体测试工程师（音视频）](https://app.mokahr.com/social-recruitment/step/94904#/job/3f7dd71d-45a4-4a22-9357-b43929e08be2) | Software Engineering | 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-09-23 | **StepFun (阶跃星辰)** | [IOT软件平台类-研发管理部专项](https://app.mokahr.com/social-recruitment/step/94904#/job/f55c752f-4027-4fea-b9fa-2ca9c0deff97) | Software Engineering | 广东 · 南山区 | 全职 | Review eligibility |
@@ -155,10 +156,10 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-05-28 | **StepFun (阶跃星辰)** | [大语言模型post-train算法研究员](https://app.mokahr.com/social-recruitment/step/94904#/job/a669b7dc-a9b5-416a-baa3-e0d765d7997e) | AI / ML | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-05-26 | **StepFun (阶跃星辰)** | [Agentic 基础设施开发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/b15e3016-8ae2-4a7d-a5a7-a69522a356ad) | AI / ML | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-05-26 | **StepFun (阶跃星辰)** | [大模型数据算法工程师-多模态方向](https://app.mokahr.com/social-recruitment/step/94904#/job/2cf15239-e52f-461c-8ba4-c7e8f13a21ef) | AI / ML | 北京市 · 海淀区 | 全职 | Review eligibility |
+| 2026-05-25 | **StepFun (阶跃星辰)** | [影像AE调试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/c3c23b62-cfa1-44c8-b81b-0cdcc2e2d536) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-05-22 | **StepFun (阶跃星辰)** | [Coding Agent 全栈工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/e3578266-fb63-4db8-9ab0-1ec0a0417fd6) | AI / ML | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-05-18 | **DeepSeek / High-Flyer** | [Agent Harness 研发工程师（全职/实习）](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/ec402ff5-47fe-4e32-820c-b04884fca585) | AI / ML | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time / Internship | Review eligibility |
 | 2026-05-18 | **StepFun (阶跃星辰)** | [算法研发](https://app.mokahr.com/social-recruitment/step/94904#/job/c5352e8e-fcfa-4edc-8bc2-d69596dd6c07) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2026-05-18 | **StepFun (阶跃星辰)** | [相机应用开发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/106cead8-3f9f-48ef-9714-69379c0999e3) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-05-07 | **StepFun (阶跃星辰)** | [数据采集开发工程师——web端/通用采集](https://app.mokahr.com/social-recruitment/step/94904#/job/ba12e4cb-63b2-4121-9fa2-bbb8eb57c910) | Software Engineering | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-04-28 | **Lingjun Investment (灵均)** | [量化研究员-期权](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/3b230d52-24dc-4f38-938f-9bd47a2b7cbe) | Quantitative Finance | 上海市 · 浦东新区 / 北京市 · 海淀区 / 香港 · 中西区 / 新加坡 | Full-time | Review eligibility |
 | 2026-04-28 | **Lingjun Investment (灵均)** | [量化研究员-期货](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/39418bed-add2-4a70-bfb8-fe46e0a4e247) | Quantitative Finance | 上海市 · 浦东新区 / 北京市 · 海淀区 / 香港 · 中西区 / 新加坡 | Full-time | Review eligibility |
@@ -181,9 +182,8 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-01-01 | **StepFun (阶跃星辰)** | [PC研发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/82367221-7985-4c86-a879-732834245259) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-01-01 | **StepFun (阶跃星辰)** | [前端研发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/a4a25122-122e-4ad8-8c88-83a0a7070e04) | Software Engineering | 北京市 · 海淀区 / 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-01-01 | **StepFun (阶跃星辰)** | [后台研发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/6fbf5245-906a-4021-9c0b-9da1301437e1) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2026-01-01 | **StepFun (阶跃星辰)** | [影像AE调试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/e26c912a-b9eb-4f4d-93a0-7e1126bddbe5) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-01-01 | **StepFun (阶跃星辰)** | [影像AE效果调试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/e26c912a-b9eb-4f4d-93a0-7e1126bddbe5) | Software Engineering | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-01-01 | **StepFun (阶跃星辰)** | [影像AF调试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/4e187ee5-48c6-4417-af3c-e9af13442242) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2026-01-01 | **StepFun (阶跃星辰)** | [影像测评工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/890f722e-5cb3-49f4-b707-a27b29c6534a) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-01-01 | **StepFun (阶跃星辰)** | [数据仓库工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/c6edfa80-f9df-4784-9430-5d9c4b766b56) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2025-12-29 | **StepFun (阶跃星辰)** | [端侧大模型量化算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/9b8eee49-0feb-4967-8cc8-a2916a912aef) | Quantitative Finance | 上海市 · 徐汇区 / 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2025-12-24 | **StepFun (阶跃星辰)** | [高性能网络工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/7bedd341-0a78-4632-8085-b9c6c75d5142) | AI Infrastructure / Systems | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
