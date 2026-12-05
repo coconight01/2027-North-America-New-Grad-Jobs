@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2026-12-05** · Open roles: **203**
+> Last automated update: **2026-12-05** · Open roles: **204**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -8,6 +8,7 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 
 | Posted | Company | Role | Track | Location | Type | Eligibility |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | **StepFun (阶跃星辰)** | [标注平台开发工程师（大模型数据平台·后端/全栈）](https://app.mokahr.com/social-recruitment/step/94904#/job/05d4733f-942e-40b9-bda7-33aa4abf3719) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-12-04 | **StepFun (阶跃星辰)** | [软件质量](https://app.mokahr.com/social-recruitment/step/94904#/job/0d21c391-5a73-463a-ad28-23c7d9d9107d) | Software Engineering | China | 全职 | Review eligibility |
 | 2026-12-01 | **StepFun (阶跃星辰)** | [影像算法交付工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/9fc6c815-c3f6-4634-9300-50d74e2a5213) | AI / ML | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-12-01 | **DeepSeek / High-Flyer** | [数仓基建工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/4f3ce350-7994-4491-82cb-5c00354dddf0) | Software Engineering | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
