@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-04** · Open roles: **4022**
+> Last automated update: **2026-12-05** · Open roles: **4033**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,12 +18,12 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 277 |
+| **Big Tech & Frontier AI** | 276 |
 | **AI Infra / Systems** | 22 |
-| **Quant / HFT** | 130 |
+| **Quant / HFT** | 132 |
 | **Other high-value tech** | 37 |
-| **ByteDance / TikTok** (separate) | 540 |
-| Other companies | 3016 |
+| **ByteDance / TikTok** (separate) | 542 |
+| Other companies | 3024 |
 
 ### Big Tech & Frontier AI
 
@@ -74,13 +74,13 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
+| 2026-12-05 | **Optiver** | [QuantFocus: Performance Research (2027)](https://jobright.ai/jobs/info/6b131c991d0a5ca530b40af3) | Not listed | Chicago, IL, United States | ❔ | ❔ Review | — |
+| 2026-12-05 | **Optiver** | [QuantFocus: Performance Research (2027)](https://www.optiver.com/join-us/jobs/events/chicago/quantfocus-performance-research-2027) | $100,000 — $100,000 | Chicago | ❔ | ❔ Review | — |
 | 2026-12-04 | **Citadel** | [The Software Engineering Forum](https://www.citadel.com/careers/programs-and-events/the-software-engineering-forum) | Not listed | New York | ❔ | ❔ Review | — |
 | 2026-12-04 | **Citadel Securities** | [The Software Engineering Forum](https://www.citadelsecurities.com/careers/programs-and-events/the-software-engineering-forum) | Not listed | New York | ❔ | ❔ Review | — |
 | 2026-12-04 | **Two Sigma** | [Talent Acquisition Coordinator](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Talent-Acquisition-Coordinator/14437) | Not listed | New York | ❔ | ❔ Review | — |
 | 2026-12-02 | **IMC Trading** | [2027 Launchpad Quant Trading Program](https://job-boards.eu.greenhouse.io/imc/jobs/5040483101) | Not listed | Chicago, United States | ❔ | ❔ Review | — |
 | 2026-12-02 | **IMC Trading** | [2027 Launchpad Software Engineer Program](https://job-boards.eu.greenhouse.io/imc/jobs/5039502101) | Not listed | Chicago, United States | ❔ | ❔ Review | — |
-| 2026-11-29 | **Optiver** | [FutureFocus: Quants (Trading & Research) 2027](https://www.optiver.com/join-us/jobs/trading/chicago/futurefocus-quants-trading-and-research-2027) | Not listed | Chicago | ❔ | ✅ Confirmed | — |
-| 2026-11-29 | **Optiver** | [FutureFocus: Tech 2027](https://www.optiver.com/join-us/jobs/technology/chicago/futurefocus-tech-2027) | Not listed | Chicago | ❔ | ✅ Confirmed | — |
 | 2026-11-26 | **Two Sigma** | [Quantitative Trader - Full-Time Campus Hire](https://careers.twosigma.com/careers/JobDetail/New-York-New-York-United-States-Quantitative-Trader-Full-Time-Campus-Hire/14440) | Not listed | New York | ❔ | ✅ Confirmed | — |
 | 2026-11-23 | **Hudson River Trading** | [Campus Talent Community](https://job-boards.greenhouse.io/hrttalentcommunity/jobs/3432773) | Not listed | New York, Chicago +5 | ❔ | ❔ Review | — |
 | 2026-11-23 | **Hudson River Trading** | [HRT Talent Community](https://job-boards.greenhouse.io/hrttalentcommunity/jobs/3530960) | Not listed | New York, Chicago +5 | ❔ | ❔ Review | — |
@@ -112,17 +112,18 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-10-19 | **Palantir** | [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | $145,000–$155,000/year | New York City, NY | ❔ | ✅ Confirmed | — |
 | 2026-10-13 | **Snap** | [Software Engineer - Level 3](https://snapchat.wd1.myworkdayjobs.com/en-US/referral19/job/Bellevue-Washington/Software-Engineer--Level-3_R0044231-1) | $195k/yr | Bellevue, WA +1 | ❔ | ❔ Review | — |
 | 2026-10-03 | **Snap** | [Data Scientist - Level 3](https://snapchat.wd1.myworkdayjobs.com/en-US/sourced/job/Los-Angeles-California/Data-Scientist--Level-3_Q426DSA3-1) | $195k/yr | Los Angeles, CA +5 | ❔ | ❔ Review | — |
-| 2026-10-02 | **Pinterest** | [PhD University Grad Data Scientist 2027 (USA)](https://www.pinterestcareers.com/jobs?gh_jid=8157351) | $147,000—$194,000 | San Francisco, CA, US +3 | ❔ | ✅ Confirmed | — |
+| 2026-10-02 | **Pinterest** | [Master's University Grad Machine Learning Engineer 2027 (USA) · 2027](https://www.pinterestcareers.com/jobs?gh_jid=8140219) | Not listed | San Francisco, CA, US, Palo Alto, CA, US +2 | ❔ | ✅ Confirmed | — |
 | 2026-09-23 | **Figma** | [Early Career, Product Designer (2027)](https://zapply.jobs/l/d/greenhouse-figma-6180053004?s=gh-new-grad-jobs-2027) | Not listed | San Francisco, CA • New York, NY | ❔ | ✅ Confirmed | — |
 | 2026-09-01 | **Stripe** | [Software Engineer - New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | $122,100–$134,400 | San Francisco, CA | ❔ | ✅ Confirmed | — |
 | 2026-07-31 | **Discord** | [Software Engineer - Developer Success](https://job-boards.greenhouse.io/discord/jobs/8609250002) | $160,000–$180,000 | San Francisco, CA | ❔ | ❔ Review | — |
 
 ## ByteDance / TikTok
 
-<details><summary><b>540 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>542 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
+| 2026-12-05 | **TikTok** | [New Grad 2027: Machine Learning Engineer (Search Ads)](https://go.vansh.nyc/16h) | $128000 - $256000 annually | San Jose, CA | ❔ | ✅ Confirmed | — |
 | 2026-12-04 | **TikTok** | [New Grad 2027: Machine Learning Engineer, Search Quality](https://go.vansh.nyc/16j) | $128000 - $256000 annually | San Jose, CA | ❔ | ✅ Confirmed | — |
 | 2026-12-04 | **TikTok** | [New Grad 2027: Research Scientist Graduate](https://go.vansh.nyc/Dh) | $121600 - $243200 annually | Seattle, WA | ❔ | ✅ Confirmed | — |
 | 2026-12-04 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Supply Chain & Logistics - LLM/Agent) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b0e85bfb92357529f91cccc) | $154K/yr - $301K/yr | Seattle | ❔ | ✅ Confirmed | PhD only |
@@ -131,18 +132,17 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-04 | **TikTok** | [Applied Scientist - Trust and Safety (Multimodal Foundation Model) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a31d88c35e80310003a9c2f) | $202K/yr - $368K/yr | Seattle | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-04 | **TikTok** | [Applied AI Research Scientist - Graduate (TikTok Content Ecology) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a714fd6cb96192a36848653) | $128K/yr - $317K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-04 | **TikTok** | [World Model Research Scientist (Intelligent Creation) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7ba267b933773d16be8aab) | $162K/yr - $317K/yr | San Jose | ❔ | ✅ Confirmed | PhD only |
-| 2026-12-04 | **TikTok** | [Machine Learning Engineer Graduate - Conversational AI - 2027 Start](https://lifeattiktok.com/search/7670686314588801333) | $128000 - $316800 annually | San Jose, CA +4 | ❔ | ◐ Likely | — |
+| 2026-12-04 | **TikTok** | [Machine Learning Engineer Graduate - Conversational AI](https://lifeattiktok.com/search/7670686314588801333) | $128000 - $316800 annually | San Jose, CA +5 | ❔ | ◐ Likely | — |
 | 2026-12-04 | **ByteDance** | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://zapply.jobs/l/d/bytedance-7714980060436498741?s=gh-new-grad-jobs-2027) | Not listed | Seattle, Washington | ❔ | ◐ Likely | PhD only |
 | 2026-12-04 | **ByteDance** | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://zapply.jobs/l/d/bytedance-7714979794139597109?s=gh-new-grad-jobs-2027) | Not listed | San Jose, California | ❔ | ◐ Likely | PhD only |
-| 2026-12-03 | **TikTok** | [Content Judgement Operations - Graduate (TikTok AI Data Service and Operations) - 2027 Start](https://jobright.ai/jobs/info/6b10a4c73cc7346fb0b28be8) | $76K/yr - $137K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | — |
 
-_Showing 12 of 540 active roles. Use the Job Radar for all roles._
+_Showing 12 of 542 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4022 active roles**. Featured groups account for **466** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4033 active roles**. Featured groups account for **467** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
