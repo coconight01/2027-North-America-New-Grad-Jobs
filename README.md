@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-05** · Open roles: **4049**
+> Last automated update: **2026-12-06** · Open roles: **4053**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,12 +18,12 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 276 |
+| **Big Tech & Frontier AI** | 278 |
 | **AI Infra / Systems** | 22 |
 | **Quant / HFT** | 132 |
 | **Other high-value tech** | 38 |
 | **ByteDance / TikTok** (separate) | 543 |
-| Other companies | 3038 |
+| Other companies | 3040 |
 
 ### Big Tech & Frontier AI
 
@@ -142,7 +142,7 @@ _Showing 12 of 543 active roles. Use the Job Radar for all roles._
 
 ## All roles
 
-The repository currently keeps **4049 active roles**. Featured groups account for **468** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4053 active roles**. Featured groups account for **470** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
