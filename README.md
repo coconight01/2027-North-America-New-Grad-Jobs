@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-06** · Open roles: **4062**
+> Last automated update: **2026-12-07** · Open roles: **4060**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -22,8 +22,8 @@ The README is intentionally company-diverse: at most two active roles per compan
 | **AI Infra / Systems** | 22 |
 | **Quant / HFT** | 132 |
 | **Other high-value tech** | 38 |
-| **ByteDance / TikTok** (separate) | 549 |
-| Other companies | 3041 |
+| **ByteDance / TikTok** (separate) | 548 |
+| Other companies | 3040 |
 
 ### Big Tech & Frontier AI
 
@@ -119,7 +119,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 ## ByteDance / TikTok
 
-<details><summary><b>549 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>548 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
@@ -136,13 +136,13 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-04 | **ByteDance** | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b11f056ceef8eadd2d71ade) | $162K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-04 | **ByteDance** | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b11f04916fb26a9adf2e150) | $154K/yr - $301K/yr | Seattle, WA, United States | ❔ | ✅ Confirmed | PhD only |
 
-_Showing 12 of 549 active roles. Use the Job Radar for all roles._
+_Showing 12 of 548 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4062 active roles**. Featured groups account for **472** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4060 active roles**. Featured groups account for **472** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
