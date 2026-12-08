@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-08** · Open roles: **4066**
+> Last automated update: **2026-12-08** · Open roles: **4065**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,12 +18,12 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 280 |
+| **Big Tech & Frontier AI** | 279 |
 | **AI Infra / Systems** | 22 |
 | **Quant / HFT** | 132 |
-| **Other high-value tech** | 38 |
-| **ByteDance / TikTok** (separate) | 547 |
-| Other companies | 3047 |
+| **Other high-value tech** | 39 |
+| **ByteDance / TikTok** (separate) | 541 |
+| Other companies | 3052 |
 
 ### Big Tech & Frontier AI
 
@@ -115,11 +115,12 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-10-02 | **Pinterest** | [Master's University Grad Machine Learning Engineer 2027 (USA) · 2027](https://www.pinterestcareers.com/jobs?gh_jid=8140219) | Not listed | San Francisco, CA, US, Palo Alto, CA, US +2 | ❔ | ✅ Confirmed | — |
 | 2026-09-23 | **Figma** | [Early Career, Product Designer (2027)](https://zapply.jobs/l/d/greenhouse-figma-6180053004?s=gh-new-grad-jobs-2027) | Not listed | San Francisco, CA • New York, NY | ❔ | ✅ Confirmed | — |
 | 2026-09-01 | **Stripe** | [Software Engineer - New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | $122,100–$134,400 | San Francisco, CA | ❔ | ✅ Confirmed | — |
+| 2026-08-05 | **Roblox** | [[[2027] Data Scientist - PhD Early Career - Safety](https://jobright.ai/jobs/info/6afb929a06c0aac84dd972b2?utm_campaign=Data%20Analysis&utm_source=1103)](https://corp.roblox.com) | Not listed | San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-07-31 | **Discord** | [Software Engineer - Developer Success](https://job-boards.greenhouse.io/discord/jobs/8609250002) | $160,000–$180,000 | San Francisco, CA | ❔ | ❔ Review | — |
 
 ## ByteDance / TikTok
 
-<details><summary><b>547 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>541 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
@@ -136,13 +137,13 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-04 | **ByteDance** | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b11f056ceef8eadd2d71ade) | $162K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-04 | **ByteDance** | [Research Scientist Graduate (AI Compute Inference Infra) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b11f04916fb26a9adf2e150) | $154K/yr - $301K/yr | Seattle, WA, United States | ❔ | ✅ Confirmed | PhD only |
 
-_Showing 12 of 547 active roles. Use the Job Radar for all roles._
+_Showing 12 of 541 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4066 active roles**. Featured groups account for **472** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4065 active roles**. Featured groups account for **472** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
