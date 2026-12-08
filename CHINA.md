@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2026-12-07** · Open roles: **204**
+> Last automated update: **2026-12-08** · Open roles: **203**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -9,6 +9,8 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | Posted | Company | Role | Track | Location | Type | Eligibility |
 |---|---|---|---|---|---|---|
 | 2026-12-30 | **StepFun (阶跃星辰)** | [标注平台开发工程师（大模型数据平台·后端/全栈）](https://app.mokahr.com/social-recruitment/step/94904#/job/05d4733f-942e-40b9-bda7-33aa4abf3719) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
+| 2026-12-07 | **Century Frontier (世纪前沿)** | [AI基础设施工程师AI Infrastructure Engineer（应届）](https://app.mokahr.com/campus_apply/centuryfrontier/24842#/job/f2cde231-061a-4618-8991-4c73e720a66b) | AI Infrastructure / Systems | 广东 · 南山区 / 上海市 · 徐汇区 | Full-time | Confirmed campus |
+| 2026-12-07 | **Century Frontier (世纪前沿)** | [量化交易员Quantitative Execution Trader（应届）](https://app.mokahr.com/campus_apply/centuryfrontier/24842#/job/e0ab12d2-675b-43f0-b5e1-4fc8231cb618) | Quantitative Finance | 广东 · 南山区 / 上海市 · 徐汇区 | Full-time | Confirmed campus |
 | 2026-12-04 | **StepFun (阶跃星辰)** | [软件质量](https://app.mokahr.com/social-recruitment/step/94904#/job/0d21c391-5a73-463a-ad28-23c7d9d9107d) | Software Engineering | China | 全职 | Review eligibility |
 | 2026-12-01 | **StepFun (阶跃星辰)** | [影像算法交付工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/9fc6c815-c3f6-4634-9300-50d74e2a5213) | AI / ML | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-12-01 | **DeepSeek / High-Flyer** | [数仓基建工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/4f3ce350-7994-4491-82cb-5c00354dddf0) | Software Engineering | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time | Review eligibility |
@@ -47,7 +49,6 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-11-02 | **StepFun (阶跃星辰)** | [数据隐私安全工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/638440b1-5f63-4a78-898b-d6175457f7b9) | Software Engineering | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-31 | **StepFun (阶跃星辰)** | [安卓稳定性工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/070e5aeb-543f-4762-af06-d8a38e21854f) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-30 | **StepFun (阶跃星辰)** | [系统功耗优化工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/f0e47ab1-15ea-4deb-9d22-9102d49d0105) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2026-10-29 | **Lingjun Investment (灵均)** | [SRE工程师](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/5072d580-b6eb-416b-86d9-ef2a0f9e68fe) | Software Engineering | 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-10-27 | **StepFun (阶跃星辰)** | [全栈开发工程师StepCode （AI Coding）](https://app.mokahr.com/social-recruitment/step/94904#/job/8c934c15-6777-4c42-b546-f3a4acdf6d9a) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-26 | **StepFun (阶跃星辰)** | [推理引擎研发工程师（ToB项目）](https://app.mokahr.com/social-recruitment/step/94904#/job/27f7d32e-e11f-4358-8619-85032d03dc24) | AI Infrastructure / Systems | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-22 | **StepFun (阶跃星辰)** | [大模型架构研究员（Co-Design 方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/048743eb-86e9-484a-bb5a-95c8b9fc0bc3) | AI / ML | 上海市 · 徐汇区 / 北京市 · 海淀区 | 全职 | Review eligibility |
@@ -194,8 +195,6 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2025-10-24 | **StepFun (阶跃星辰)** | [大模型训练框架工程师（预训练方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/648d0d05-dd6b-4f3c-bc18-0ab36a543556) | AI Infrastructure / Systems | 上海市 · 徐汇区 / 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2025-09-05 | **StepFun (阶跃星辰)** | [机器学习平台工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/a9a6604c-9dd2-4ebd-8852-b3ef9a8b490c) | AI / ML | 上海市 · 徐汇区 / 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2025-08-20 | **StepFun (阶跃星辰)** | [端侧大模型推理优化工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/08798ca3-fe83-4fa5-aac7-149e22651c4d) | AI Infrastructure / Systems | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2025-07-25 | **Century Frontier (世纪前沿)** | [AI基础设施工程师AI Infrastructure Engineer（应届）](https://app.mokahr.com/campus_apply/centuryfrontier/24842#/job/f2cde231-061a-4618-8991-4c73e720a66b) | AI Infrastructure / Systems | 广东 · 南山区 / 上海市 · 徐汇区 | Full-time | Confirmed campus |
-| 2025-07-25 | **Century Frontier (世纪前沿)** | [量化交易员Quantitative Execution Trader（应届）](https://app.mokahr.com/campus_apply/centuryfrontier/24842#/job/e0ab12d2-675b-43f0-b5e1-4fc8231cb618) | Quantitative Finance | 广东 · 南山区 / 上海市 · 徐汇区 | Full-time | Confirmed campus |
 | 2025-07-22 | **StepFun (阶跃星辰)** | [语音大模型算法研究员](https://app.mokahr.com/social-recruitment/step/94904#/job/049d3b7e-fba4-48ea-b270-b70ff35c38bb) | AI / ML | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2025-06-16 | **Ubiquant (九坤)** | [【梧桐计划】Quant Developer](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/2a839667-ccf5-4fb6-aab9-46d7d4d14822) | Quantitative Finance | 北京市 · 海淀区 / 上海市 · 虹口区 | Full-time | Confirmed campus |
 | 2025-06-16 | **Ubiquant (九坤)** | [【梧桐计划】量化实现工程师](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/65a74b93-a309-449f-a73f-730b01e65c13) | Quantitative Finance | 北京市 · 海淀区 / 上海市 · 虹口区 | Full-time | Confirmed campus |
