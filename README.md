@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-10** · Open roles: **4142**
+> Last automated update: **2026-12-10** · Open roles: **4152**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,19 +18,19 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 287 |
+| **Big Tech & Frontier AI** | 290 |
 | **AI Infra / Systems** | 22 |
 | **Quant / HFT** | 132 |
 | **Other high-value tech** | 42 |
 | **ByteDance / TikTok** (separate) | 545 |
-| Other companies | 3114 |
+| Other companies | 3121 |
 
 ### Big Tech & Frontier AI
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
 | 2026-12-10 | **Amazon** | [Forward Deployed Engineer - AWS SDE Early Career - US 2027](https://www.amazon.jobs/jobs/10624863/apply) | Not listed | New York City, NY | ❔ | ✅ Confirmed | — |
-| 2026-12-10 | **Amazon** | [Data Scientist II - AMZ27589.1](https://account.amazon.jobs/jobs/10623943/apply) | Not listed | Bellevue, Washington, USA | ❔ | ❔ Review | — |
+| 2026-12-10 | **Amazon** | [Forward Deployed Engineer, AWS SDE Early Career (US) 2027](https://jobright.ai/jobs/info/6b1a18ac251d77672327d9b1) | $129K/yr - $148K/yr | East Palo Alto, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-10 | **Microsoft** | [Research Scientist - Economist](https://apply.careers.microsoft.com/careers/job/1970393557130912) | $168k/yr | Redmond, WA +2 | ❔ | ❔ Review | — |
 | 2026-12-09 | **Google** | [Software Engineer, Generative Media AI, Apparel ML](https://www.google.com/about/careers/applications/jobs/results/124598213834351302) | $147000 - $210000 | Mountain View, CA, USA, Seattle, WA, USA, New York, NY, USA | ❔ | ❔ Review | — |
 | 2026-12-09 | **Microsoft** | [Data and Applied Scientist](https://apply.careers.microsoft.com/careers/job/1970393557114664) | $168k/yr | Redmond, WA | ❔ | ❔ Review | — |
@@ -146,7 +146,7 @@ _Showing 12 of 545 active roles. Use the Job Radar for all roles._
 
 ## All roles
 
-The repository currently keeps **4142 active roles**. Featured groups account for **483** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4152 active roles**. Featured groups account for **486** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 

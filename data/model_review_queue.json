@@ -26,18 +26,43 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 537,
-    "new_job_candidates": 130,
+    "priority_company_candidates": 541,
+    "new_job_candidates": 138,
     "high_potential_title_candidates": 560
   },
   "veto_counts": {
     "non-full-time program title": 11,
-    "explicit 2026-only title": 4
+    "explicit 2026-only title": 5
   },
   "exact_tracked_jobs_removed": 18,
   "candidates": [
     {
       "machine_rank": 1,
+      "machine_score": 100,
+      "machine_tier": "Top",
+      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: production LLM agents / tools, systems scheduling / planning; skills: C++, Python, Linux, Networking; role shape: entry-level ML role; $200k+ stated ceiling",
+      "company_priority": "Tier B",
+      "company": "Anduril",
+      "role": "AI Engineer",
+      "category": "AI / Machine Learning",
+      "location": "Costa Mesa, California, United States",
+      "salary": "$220,000–$292,000",
+      "salary_max_annual": "292000",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-10",
+      "source": "Greenhouse:andurilindustries",
+      "official_source": true,
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007",
+      "jd_excerpt": "page_title tags.new AI Engineer Costa Mesa, California, United States Apply Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. About the Team: Air Dominance & Strike designs, builds, and flies autonomous air vehicles—from collaborative combat aircraft to expendable cruise missiles and counter-UAS interceptors. Our vehicles move from whiteboard to first flight on timelines that traditional primes consider impossible, which means our design cycles live or die on how fast we can close the iteration loop. The Anduril AI Engineering team exists to collapse that loop. We are engineers first. We work from engineering first principles and unlock capability through machine learning and AI. We are building to scale across CFD, FEA, thermal, and electromagnetics, with pipelines, architectures, and validation practices that carry across programs. About the Job We are looking for an Agentic AI Engineer to automate engineering workflows, build new capability through agents, and improve how engineers access and act on their data. Our R&D work runs through tools of varying fidelity, from empirical methods and low-order models to high-fidelity solvers. You will chain those tools into automated flows that carry a design through analysis to build and then back into the next iteration. You will own agent pipelines end to end: orchestration logic, tool and data integrations, evaluation harnesses, and guardrails. Much of the work is getting agents to drive legacy engineering software which were built for human operators rather than programmatic control. You will also use agents to build new tools as programs evolve and requirements change, standing up capability on program timelines rather than software release cycles. Defense experience is not required. We are looking for engineers who came to machine learning through the problems they were already trying to solve. This role is based onsite in our Costa Mesa, CA office. What You'll Do Build and deploy multi-agent pipelines that compress the engineering design loop, including automated case setup, batch submission, and post-processing of solver runs across CFD, FEA, thermal, and electromagnetics Design, implement, and evolve how agents interact with classical engineering software: tool calling, prompt engineering, task decomposition, state management, retries, and human-in-the-loop checkpoints, Automate data extraction and aggregation across solvers, test benches, and program systems, and build the dashboards that give engineers and leadership rapid access to their own results Build bespoke tooling through agents for engineering sub-disciplines, including aerodynamics, thermal, GNC, structures, and avionics, that brings new capability in-house Choose which model to run at each stage of agent work, from planning through tool development to execution, and tune routing, context management, and caching so agents run efficiently against token cost and latency budgets Build the evaluation harnesses, guardrails, and sandboxed execution needed to defend agent behavior before it is deployed on a program Mentor engineers who are not ML specialists, and work with them to identify and scope the projects where agents deliver the highest impact Qualifications MS or PhD in aerospace, mechanical, or electrical engineering, computer science, data science, or machine learning 2+ years building agents or automation that other engineers use. Strong programming skills in Python and MATLAB, and working knowledge of at least one additional core language such as Java, Go, or C++ Experience with Model Context Protocols, including building and maintaining MCP servers Experience building agentic systems, including multi-agent orchestration, tool calling, prompt engineering, integration into classical software systems and retrieval-augmented generation Experience with data extraction, aggregation, and sanitization techniques, and with building production data pipelines from heterogeneous engineering and test sources Proficiency developing on Linux, with containerized deployment via Docker and Kubernetes Eligible to obtain and maintain a U.S. Secret security clearance Preferred Qualifications Experience deploying LLM applications in accredited or otherwise restricted cloud environments Experience with cost and latency optimization at scale, includ",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 2,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -62,7 +87,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 2,
+      "machine_rank": 3,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Performance / Runtime; resume overlap: LLM inference / serving, systems scheduling / planning; skills: C++, Python, Compilers; role shape: systems/performance role; new-grad: confirmed",
@@ -87,7 +112,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 3,
+      "machine_rank": 4,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Kubernetes; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -112,7 +137,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 4,
+      "machine_rank": 5,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, distributed training / parallelism; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -137,7 +162,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 5,
+      "machine_rank": 6,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, CUDA, Compilers; role shape: systems/performance role; new-grad: confirmed; PhD requirement penalty",
@@ -162,7 +187,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 6,
+      "machine_rank": 7,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; new-grad: likely",
@@ -187,7 +212,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 7,
+      "machine_rank": 8,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: LLM inference / serving, profiling / performance modeling; skills: Python, Linux, Networking, Kubernetes; role shape: systems/performance role",
@@ -212,7 +237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 8,
+      "machine_rank": 9,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; role shape: early-career SWE",
@@ -237,7 +262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 9,
+      "machine_rank": 10,
       "machine_score": 95,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: profiling / performance modeling, production LLM agents / tools; skills: C++, Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -262,7 +287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 10,
+      "machine_rank": 11,
       "machine_score": 95,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Tier A watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
@@ -287,7 +312,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 11,
+      "machine_rank": 12,
       "machine_score": 94,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: Linux, Networking; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -312,7 +337,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 12,
+      "machine_rank": 13,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -337,7 +362,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 13,
+      "machine_rank": 14,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -362,7 +387,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 14,
+      "machine_rank": 15,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -387,7 +412,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 15,
+      "machine_rank": 16,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -412,7 +437,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 16,
+      "machine_rank": 17,
       "machine_score": 88,
       "machine_tier": "Top",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -437,7 +462,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 17,
+      "machine_rank": 18,
       "machine_score": 83,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python; new-grad: confirmed",
@@ -460,31 +485,6 @@
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 18,
-      "machine_score": 83,
-      "machine_tier": "Strong",
-      "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Quant / Performance SWE; resume overlap: distributed training / parallelism, systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
-      "company_priority": "Quant",
-      "company": "Jane Street",
-      "role": "Machine Learning Researcher Full-Time: New Grad",
-      "category": "AI / Machine Learning",
-      "location": "New York City, NY",
-      "salary": "$398k/yr",
-      "salary_max_annual": "398000",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-07-20",
-      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.janestreet.com/join-jane-street/position/8576928002",
-      "jd_excerpt": "Machine Learning Researcher, New York :: Jane Street Jane Street Group, LLC uses cookies and similar technologies, including third-party cookies, on this Site to provide basic functionalities and perform analytics. You may accept or decline cookies by selecting âAcceptâ or âRejectâ. For information regarding our cookie practices, see Jane Streetâs Ad and Cookie Policy . Accept All Reject All WHO WE ARE WHAT WE DO THE LATEST CULTURE JOIN JANE STREET mobile navigation menu toggle CLIENT OFFERING GLOBAL CAPITAL MARKETS BENEFITS OUR OFFICES STREET VIEW PUZZLES DEPARTMENTS OPEN ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING Who We Are What We Do OVERVIEW CLIENT OFFERING GLOBAL CAPITAL MARKETS The Latest Culture OVERVIEW BENEFITS OUR OFFICES STREET VIEW PUZZLES Join Jane Street OVERVIEW DEPARTMENTS OPEN ROLES PROGRAMS AND EVENTS INTERNSHIPS INTERVIEWING CONTACT US Disclosures & Policies Privacy Fraud and Impersonation\n              Warnings Join Jane Street Open roles Students and new grads Job description Machine Learning Researcher LOCATION NYC DEPARTMENT Trading, Research, and Machine Learning TEAM Machine Learning Apply Share this job About the Position Weâre looking for smart and curious individuals to join our growing team and drive our ML work. On our Machine Learning team, you'll build the deep learning models that power our trading strategies, supported by our rapidly growing computing cluster with tens of thousands of high-end GPUs. Trading poses unusual challengesâlarge models and nonstationary datasets in a competitive multi-agent environmentâthat force us to search for novel techniques. At Jane Street, our researchers, engineers, and traders sit a few feet away from each other and work together to train models, architect systems, and run trading strategies. Depending on the day, we might be diving deep into market data, tuning hyperparameters, debugging distributed training performance, or studying how our model likes to trade in production. Weâll rely on your in-depth knowledge of the machine learning landscape and understanding of a variety of approachesâdrawn from LLMs, image models, RL agents, recommendation systems, or classical ML methodsâto shape the future of ML at Jane Street. Youâll train models for the next generation of our deep learning-based trading strategies, and build the fundamental understanding we need to tackle new markets and situations. Youâll also be hiring new colleagues, attending conferences, and teaching techniques to teammatesâall of which we consider to be real and impactful parts of the job. About You If youâve never thought about a career in finance, youâre in good company. Many of us were in the same position before working here. If you have a curious mind and a passion for solving interesting problems, we have a feeling youâll fit right in. Thereâs no fixed set of skills we are looking for, but you should bring: Practical experience working on empirical ML problems The ability to apply logical and mathematical thinking to all kinds of problems Intellectual curiosity and excitement about state-of-the-art research across many ML problem domains Fluency with a versatile set of models and tricks The hands-on coding skills needed to rapidly implement and iterate on your ideas, in Python and your favorite ML framework An eagerness to ask questions, admit mistakes, and learn new things If youâd like to learn more, you can read about our interview process and meet some of the team . If you're a recruiting agency and want to partner with us, please reach out to agency-partnerships@janestreet.com. Base salary is $300,000. Base salary is only one part of Jane Street total compensation, which includes an annual discretionary bonus. Jane Street is an Equal Opportunity Employer Apply Share this job Helpful Links web page Machine Learning at Jane Street Learn how Machine Learning is a part of our work and explore open roles, programs, and fellowships. podcast episode Finding Signal in the Noise: Machine Learning and the Markets podcast episode The Uncertain Art of Accelerating ML Models GTKU Get to Know Us: JP talks Machine Learning GTKU Get to Know Us: Matt talks Machine Learning Our office in New York Who We Are What We Do The Latest Culture Join Jane Street Contact Us ç®ä½ä¸­æ | Disclosures and Policies | Privacy | Cookies | Fraud and Impersonation Warnings Jane Street is an Equal Opportunity Employer © 2026 Jane Street Group, LLC. All rights reserved. Services are provided in the U.S. by Jane Street Capital, LLC and Jane Street Execution Services, LLC, each of which is a SEC-registered broker\n          dealer and member of FINRA ( www.finra.org ). Regulated activities are undertaken in Europe by Jane Street Financial Limited, an investment firm authorized and regulated by the U.K. Financial\n          Conduct Authority, and Jane Street Netherlands B.V., an investment firm authorized and regulated by the Netherlands Authority for the ",
-      "application_match": "Company-only possible",
-      "application_note": "⚠ Possible prior application at this company; verify the applicant portal before applying.",
-      "review_status": "Needs semantic review + application check"
     },
     {
       "machine_rank": 19,
@@ -513,6 +513,31 @@
     },
     {
       "machine_rank": 20,
+      "machine_score": 75,
+      "machine_tier": "Strong",
+      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
+      "category": "Software Engineering",
+      "location": "Boston, MA, United States",
+      "salary": "$129K/yr - $129K/yr",
+      "salary_max_annual": 129000,
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-10",
+      "source": "GitHub:jobright-ai/2026-Software-Engineer-New-Grad:README.md",
+      "official_source": false,
+      "url": "https://jobright.ai/jobs/info/6b1a1a23857c8513ea4d35a8",
+      "jd_excerpt": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027 @ Amazon | Jobright.ai SIGN IN JOIN NOW Forward Deployed Engineer, AWS SDE Early Career (US) 2027 jobs in United States Overview Company Apply on Employer Site APPLY NOW Amazon · 20 hours ago Forward Deployed Engineer, AWS SDE Early Career (US) 2027 Boston, MA +3 more Full-time Onsite New Grad $129K/yr - $129K/yr Amazon is hiring an early-career Forward Deployed Engineer to design, build, and deploy generative AI solutions in customer environments. The role involves delivering production-quality software, working with customer engineers and senior FDEs, and adapting solutions based on customer feedback. Advertising Artificial Intelligence (AI) Cloud Computing Consumer Goods E-Commerce Telecom & Communications Payments Retail Video AI Infrastructure B2B Consumer Electronics E-Commerce Platforms Internet Video Streaming H1B Sponsor Likely Responsibilities Work directly in customer environments to design, build and deploy generative AI solutions Build, test and deploy production-quality code in live customer environments to high standards for security, reliability and operations Execute well-defined tasks within larger AI-enabled production systems. and improve solutions based on customer feedback Work alongside senior FDEs and customer engineers to understand the customer's technical architecture and business context. Requires up to 25% travel Learn new technologies, domains and customer environments quickly, with mentoring and structured training Qualification Java Python C++ C# Go Rust TypeScript Data Structures and Algorithms Object-Oriented Design AI-Powered Application Development Retrieval-Augmented Generation (RAG) Prompt Engineering AWS Software Development Lifecycle (SDLC) Written and Verbal Communication Required Are 18 years of age or older Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript Experience with data structure implementation, basic algorithm development, and/or object-oriented design principles Experience using AI-assisted development tools in academic or professional settings Currently has, or is in the process of obtaining, a Bachelor's degree in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields Preferred Experience from previous technical internship(s) or demonstrated project experience Experience with one or more of the following: building and deploying AI-powered applications, such as LLM-based agents, retrieval-augmented generation (RAG) or prompt engineering, cloud technologies or in cloud support roles on any provider (preferably AWS), working at a startup or accelerator participant, partnering directly with customers or end users to deliver technical solutions in a fast-paced environment Demonstrated ability to learn and adapt to new technologies quickly Basic understanding of software development lifecycle (SDLC) Strong problem-solving and analytical skills Excellent written and verbal communication skills Benefits Starting Day 1 of employment: EAP Starting Day 1 of employment: Mental Health Support Starting Day 1 of employment: Medical Advice Line Starting Day 1 of employment: 401(k) matching Company Amazon Glassdoor 3.7 Online retail and cloud computing services. Founded in 1994 Seattle, Washington, USA 10001+ employees https://amazon.com H1B Sponsorship Amazon has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 74 % Represents job field similar to this job Engineering and Development Management and Executive Product Management Customer Service and Support Accounting and Finance Sales Creatives and Design Marketing Human Resources Legal and Compliance Education and Training Public Sector and Government Arts and Entertainment Trends of Total Sponsorships *2026 ( 19841 ) 2025 ( 22803 ) 2024 ( 21175 ) 2023 ( 19057 ) 2022 ( 24088 ) 2021 ( 12233 ) 2020 ( 14881 ) Funding Current Stage Public Company Total Funding $81.24B Key Investors Thrive Capital Amazon Kleiner Perkins 2026-12-01 Post Ipo Debt· $13B 2026-09-09 Post Ipo Debt· $5.76B 2026-08-14 Post Ipo Equity· $215M Leadership Team Andrew Jassy President and CEO Werner Vogels VP & CTO Recent News Taiwan Sun Amazon to appeal as EU brings AWS, Azure under Big Tech rules 2026-12-10 PocketGamer.biz PG Connects London indie expo tickets absurd value offer alert 2026-12-10 PocketGamer.biz Survey: 21% of German games companies expect workforce to grow in 2027 2026-12-10 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Java Python C++ C# Go Optimize my Resume Get Referral Via linkedIn FREE 3× Higher Response ",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 21,
       "machine_score": 77,
       "machine_tier": "Strong",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -537,7 +562,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 21,
+      "machine_rank": 22,
       "machine_score": 79,
       "machine_tier": "Strong",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Tier A watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
@@ -562,7 +587,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 22,
+      "machine_rank": 23,
       "machine_score": 76,
       "machine_tier": "Strong",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -587,7 +612,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 23,
+      "machine_rank": 24,
       "machine_score": 80,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -612,7 +637,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 24,
+      "machine_rank": 25,
       "machine_score": 79,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, profiling / performance modeling; skills: C++, Python",
@@ -637,7 +662,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 25,
+      "machine_rank": 26,
       "machine_score": 78,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed",
@@ -662,7 +687,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 26,
+      "machine_rank": 27,
       "machine_score": 75,
       "machine_tier": "Strong",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; role shape: systems/performance role; new-grad: confirmed",
@@ -687,7 +712,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 27,
+      "machine_rank": 28,
       "machine_score": 75,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -712,7 +737,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 28,
+      "machine_rank": 29,
       "machine_score": 75,
       "machine_tier": "Strong",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; role shape: systems/performance role; new-grad: likely",
@@ -737,7 +762,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 29,
+      "machine_rank": 30,
       "machine_score": 75,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: likely",
@@ -757,31 +782,6 @@
       "official_source": false,
       "url": "https://www.akunacapital.com/careers/job/7863348?gh_jid=7863348",
       "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 30,
-      "machine_score": 66,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; new-grad: likely",
-      "company_priority": "",
-      "company": "Artefact",
-      "role": "AI Applied Engineer Jr",
-      "category": "Other",
-      "location": "New York City, NY",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Likely",
-      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-10",
-      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://job-boards.greenhouse.io/artefactlinkedin/jobs/8977340002",
-      "jd_excerpt": "Job Application for AI Applied Engineer Jr at LinkedIn Job Wrapping Back to jobs New AI Applied Engineer Jr 135 W 26th Street, New York, NY 10001 Apply Location: Onsite at Client (at one of our technology partners, a global leader in AI-powered data platforms) Mandatory: Fluent French speaker. Artefact is a next-generation data and AI consulting firm dedicated to accelerating the adoption of data and AI to create measurable business impact across the full enterprise value chain. We sit at the intersection of consulting, data science, AI technologies, data engineering, and digital transformation. We do not just advise — we build, implement, and deliver results our clients can measure. Our teams bring together consultants, data scientists, data engineers, AI engineers, analysts, and digital experts to solve complex business challenges with pragmatic, production-ready solutions. As we continue to grow in the US, we are building a team of entrepreneurial data and AI talent who can help clients move beyond experimentation and into scalable, governed, value-generating AI adoption. Mission Make AI work, beyond the prototype. You build the AI applications, platforms and data that the world's leading companies use every day, and you keep them running in production. Our clients work in retail, luxury, healthcare, financial services and manufacturing. For example, a customer advisor gets a drafted answer with its sources. An analyst asks a question in plain words and gets the same figure as the finance team. A client team launches a new agent on a platform that already handles access rights and monitoring. Activities & Responsibilities Who you work with You work in project teams with AI Product Managers, who manage the product with the client, and AI Architects, who design the end-to-end solution. Every day, you work with engineers from the other archetypes and with the client's business and IT teams. You review code with your peers, pair on hard problems and help newer colleagues learn the job. Each archetype has its own community, with representatives who share practices across projects. One title, four archetypes Everyone in the chapter has the same title and the same foundation skills. Each person also has one main archetype, defined by the layer of the system they build, with skills specific to that archetype. Archetype What you build For whom Typical projects Product Engineer Applications and agents used in business processes The business and its end users Business applications (front end, back end, APIs); assistants embedded in a process; process automation Platform Engineer Infrastructure and AI platforms that run products and agents at scale Engineers and agents Cloud and infrastructure as code; CI/CD, MLOps and LLMOps; agent runtime and observability; security foundations Context & Analytics Engineer Data and knowledge that products and agents rely on The business and its agents Ingestion pipelines and data models; data quality; semantic layer and metrics; knowledge pipelines for RAG ML & AI Applied Scientist (AI Engineer in the global JD) The LLM part of applications and agents: context, retrieval, tool use, evaluation, model choice The business and its end users LLM assistants and agents; document processing; evaluation pipelines; fine-tuning a smaller model Your main archetype follows your projects of the last 12 months, so it can change when your work changes. You don't need to choose an archetype before applying: the hiring process assesses which one fits your experience. What you do Whatever your archetype, you practise the foundation skills: Software craft: write code that is tested, reviewed and documented. Production ownership: own what you ship after launch, including monitoring, incidents and fixes. AI evaluation: define and run evaluations for AI features, and say when AI is not the right tool. AI system security basics: manage access rights and secrets, and guard against prompt injection. AI-assisted development: write the specification, delegate to coding agents, review the result and keep token costs under control. Product and business sense: build for users, ship a first version, measure adoption, improve it. Client relationship: explain your choices to clients and manage your part of the project. Required Skills Must-haves: You build software in Python, TypeScript, SQL or another language, and you can explain how it works as a whole, including the parts a coding agent wrote. You have built something people use in one of these areas: applications, infrastructure, data or LLM applications. Work, internships and study projects all count. You treat monitoring, incidents, costs and security as part of the job. You explain technical choices clearly to people who are not engineers. Bonus, not required: Experience evaluating AI or machine learning systems. Client-facing experience. You don't need to tick every box to apply. If you match most must-haves and want to learn the rest, we want to hear fro",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -1813,31 +1813,6 @@
     },
     {
       "machine_rank": 72,
-      "machine_score": 73,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Python, Networking; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Anduril",
-      "role": "2027 Early Career Flight Software Engineer",
-      "category": "Infrastructure / Systems",
-      "location": "Costa Mesa, California, United States",
-      "salary": "$112,000–$149,000",
-      "salary_max_annual": "149000",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-09-02",
-      "source": "Greenhouse:andurilindustries",
-      "official_source": true,
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5228868007?gh_jid=5228868007",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 73,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Compilers; role shape: early-career SWE; new-grad: confirmed",
@@ -1860,6 +1835,31 @@
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 73,
+      "machine_score": 68,
+      "machine_tier": "Consider",
+      "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
+      "company_priority": "Quant",
+      "company": "Jane Street",
+      "role": "Machine Learning Researcher Full-Time: New Grad",
+      "category": "AI / Machine Learning",
+      "location": "New York City, NY",
+      "salary": "$398k/yr",
+      "salary_max_annual": "398000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says New Grad",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.janestreet.com/join-jane-street/position/8576928002",
+      "jd_excerpt": "",
+      "application_match": "Company-only possible",
+      "application_note": "⚠ Possible prior application at this company; verify the applicant portal before applying.",
+      "review_status": "Needs semantic review + application check"
     },
     {
       "machine_rank": 74,
