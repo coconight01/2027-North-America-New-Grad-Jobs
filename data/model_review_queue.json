@@ -26,12 +26,15 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 554,
-    "new_job_candidates": 144,
-    "high_potential_title_candidates": 562
+    "priority_company_candidates": 564,
+    "new_job_candidates": 157,
+    "high_potential_title_candidates": 566
   },
-  "veto_counts": {},
-  "exact_tracked_jobs_removed": 0,
+  "veto_counts": {
+    "explicit 2026-only title": 4,
+    "non-full-time program title": 9
+  },
+  "exact_tracked_jobs_removed": 19,
   "candidates": [
     {
       "machine_rank": 1,
@@ -60,6 +63,31 @@
     },
     {
       "machine_rank": 2,
+      "machine_score": 92,
+      "machine_tier": "Top",
+      "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, PyTorch, JAX; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "",
+      "company": "Atoms",
+      "role": "New Grad: AI Researcher",
+      "category": "Other",
+      "location": "San Francisco, CA +2",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says New Grad",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-12",
+      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
+      "official_source": false,
+      "url": "https://go.vansh.nyc/1Yu",
+      "jd_excerpt": "Job Application for AI Researcher - New Grad (BS/MS) at Atoms Back to jobs AI Researcher - New Grad (BS/MS) San Francisco, CA Apply Who we are Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more scalable, and more productive. This work requires more than robotics. It requires deep integration across AI, hardware, software, operations, manufacturing, and real estate. We don’t just build machines in a lab. We deploy them into real environments, operate them, learn from them, and improve them until they work at scale. We are researchers, roboticists, engineers, and builders. We believe the next great technology companies will not only transform information, but the physical systems that shape everyday life. If you want to work on hard problems with real-world impact, join us. About the role We are seeking a full-time AI Researcher (New Grad) to join our founding team and bridge the gap between high-level AI research and real-world physical actuation for our next-generation autonomous transport platforms. In this role, you will contribute directly to core research initiatives on Perception, World Models, and Action models. You will help translate cutting-edge theoretical breakthroughs into scalable, real-world deployment on physical autonomous systems, driving how our platforms perceive, simulate, and navigate complex environments. What you’ll do Train, evaluate, and fine-tune multimodal models that map real-time sensor inputs and behavioral goals to vehicle actuation. Experiment with generative world model architectures using multi-sensor log data to improve simulation fidelity and trajectory querying. Prototype, benchmark, and scale reinforcement learning (RL), trajectory planning, and model distillation algorithms based on state-of-the-art literature. Integrate emerging AI research models into internal training and deployment pipelines, optimizing for latency and physical vehicle constraints. Systematically analyze edge cases and failure modes in novel, unstructured operating environments to iterate on model performance and stability. Design and run rigorous closed-loop simulation benchmarks alongside engineering and validation teams to identify bottlenecks and guide model improvements. Collaborate with cross-functional teams across hardware, systems, and robotics software to test and validate models on physical fleets. What we're looking for Education: Recent graduate or completing a Bachelor’s or Master’s degree in Computer Science, EECS, Robotics, AI, or a closely related quantitative field. Core Expertise: Coursework, substantial project experience, or research background focused on at least one of the following domains: Generative World Models / Video Generation / Diffusion Models Vision-Language-Action (VLA) models or embodied AI Reinforcement Learning (RL), trajectory optimization, or decision-making systems Large-scale multimodal Transformer architectures applied to robotics or spatio-temporal data Framework Fluency: Advanced hands-on proficiency with PyTorch or JAX for training, fine-tuning, and evaluating neural network architectures. Programming: Strong programming skills in Python and working knowledge of C++ (C++14 or newer). Preferred qualifications Prior internship, co-op, or published academic research experience in autonomous driving, mobile robotics, computer vision, or spatial AI. Experience working with simulation environments (e.g., Isaac Sim, CARLA) or robotic hardware platforms. Familiarity with model optimization techniques (e.g., quantization, TensorRT, ONNX) for edge compute deployment. Why join us At Atoms, you’ll work on one of the defining challenges of our time bringing automation into the physical world to drive real, lasting impact. We exist to uncover valuable unknown truths and turn them into progress, which means constantly pushing beyond what’s known and building what doesn’t yet exist. The work is ambitious and often challenging, but it’s grounded in a shared sense of purpose and a team committed to seeing it through together. Our work only matters if it serves others, and we know that meaningful progress depends on the trust of the people we serve and the strength of our team so we invest in both, creating an environment where you can do your best work and grow. What else you need to know This role is based in our Mountain View or San Francisco office. Atoms is a company driven by invention and con",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 3,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -84,7 +112,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 3,
+      "machine_rank": 4,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Performance / Runtime; resume overlap: LLM inference / serving, systems scheduling / planning; skills: C++, Python, Compilers; role shape: systems/performance role; new-grad: confirmed",
@@ -109,7 +137,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 4,
+      "machine_rank": 5,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Kubernetes; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -134,7 +162,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 5,
+      "machine_rank": 6,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, distributed training / parallelism; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -159,7 +187,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 6,
+      "machine_rank": 7,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; new-grad: likely",
@@ -184,7 +212,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 7,
+      "machine_rank": 8,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: LLM inference / serving, profiling / performance modeling; skills: Python, Linux, Networking, Kubernetes; role shape: systems/performance role",
@@ -209,7 +237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 8,
+      "machine_rank": 9,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; role shape: early-career SWE",
@@ -234,7 +262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 9,
+      "machine_rank": 10,
       "machine_score": 95,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: profiling / performance modeling, production LLM agents / tools; skills: C++, Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -259,7 +287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 10,
+      "machine_rank": 11,
       "machine_score": 95,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Tier A watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
@@ -284,7 +312,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 11,
+      "machine_rank": 12,
       "machine_score": 94,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: Linux, Networking; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -309,7 +337,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 12,
+      "machine_rank": 13,
       "machine_score": 92,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; resume overlap: GPU communication / performance, production LLM agents / tools; skills: C++, Python, CUDA, Compilers; role shape: systems/performance role; new-grad: confirmed; PhD requirement penalty",
@@ -334,7 +362,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 13,
+      "machine_rank": 14,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -359,7 +387,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 14,
+      "machine_rank": 15,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -384,7 +412,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 15,
+      "machine_rank": 16,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -409,7 +437,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 16,
+      "machine_rank": 17,
       "machine_score": 84,
       "machine_tier": "Strong",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -434,7 +462,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 17,
+      "machine_rank": 18,
       "machine_score": 88,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: profiling / performance modeling; skills: Linux; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -459,7 +487,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 18,
+      "machine_rank": 19,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -484,7 +512,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 19,
+      "machine_rank": 20,
       "machine_score": 88,
       "machine_tier": "Top",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -509,7 +537,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 20,
+      "machine_rank": 21,
       "machine_score": 83,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python; new-grad: confirmed",
@@ -534,7 +562,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 21,
+      "machine_rank": 22,
       "machine_score": 82,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, profiling / performance modeling; skills: Python; new-grad: likely",
@@ -554,31 +582,6 @@
       "official_source": false,
       "url": "https://www.akunacapital.com/careers/job/8036541?gh_jid=8036541",
       "jd_excerpt": "Akuna Capital Analytics cookies We use analytics cookies to improve the site and a security cookie to protect it. Change your analytics choice anytime in Cookie Preferences. About cookies Accept Accept once Decline About cookies We use analytics cookies to improve the site. We never use them for advertising. A security cookie protects the site and runs whatever you choose. Accept Analytics on. We remember your choice for six months. Accept once Analytics for this visit only. We'll ask again next time. Decline No analytics for six months. The security cookie still runs. Change your choice anytime in Cookie Preferences. See our Privacy Policy . Back WHO WE ARE WHAT WE DO WORK WITH US EXPLORE CAREERS TECHNOLOGY TRADING QUANT OPERATIONS Akuna Capital is a leading proprietary trading firm specializing in options market making. WHAT WE DO → EXPERIENCED EARLY CAREERS INTERNSHIPS LIFE AT AKUNA OPTIONS 101 TALENT COMMUNITY We provide our employees with endless opportunities for individual growth and ownership. WORK WITH US → Who We Are What We Do What Akuna Does Technology Trading Quant Operations Work With Us Work With Akuna Experienced Early Careers Internships Life at Akuna Options 101 Talent Community EXPLORE CAREERS // Quant Junior Quantitative Researcher Chicago About Akuna: Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions, and automation. We specialize in providing liquidity as an options market-maker – meaning we are committed to providing competitive quotes that we are willing to both buy and sell. To do this successfully, we design and implement our own low latency technologies, trading strategies and mathematical models. Our Founding Partners first conceptualized Akuna in their hometown of Sydney. They opened the firm’s first office in 2011 in the heart of the derivatives industry and the options capital of the world – Chicago. Today, Akuna is proud to operate from additional offices in Sydney, Shanghai, London, and Singapore. What you’ll do as a Junior Quantitative Researcher at Akuna: Akuna’s Quant team is looking to add Junior Quant Researchers to a team of mathematicians, statisticians, and technologists. This team creates trading strategies scientifically by combining its quantitative expertise with sophisticated understanding of derivatives and financial markets. We are looking for talented researchers who can apply and develop machine learning algorithms to contribute to Akuna’s strategy portfolio. In this role you will: Develop trading strategies using statistical and machine learning algorithms. Design and implement optimization algorithms for portfolio construction. Develop quantitative models describing market behavior. Advance existing initiatives and explore opportunities for new research topics. Qualities that make great candidates: Bachelors, masters, or PhD in a technical field – Engineering, Statistics, Computer Science, Mathematics, Physics (or a related subject) must be completed upon employment Expertise in statistics and machine learning Experience building mathematical models for complex real-world problems Intermediate programming skills in Python The ability to react quickly and accurately to rapidly changing market conditions, including the ability to quickly and accurately respond and/or solve math and coding problems are essential functions of the role Financial experience is not a requirement Must be graduating August 2027 or prior GPA of 3.5 or above Legal authorization to work in the U.S. is required on the first day of employment including F-1 students using OPT or STEM **Resumes must be submitted in PDF format. In addition to technical skillsets, Akuna values the unique perspectives people can bring to the table to collaboratively solve complex problems and drive Akuna forward. We want everyone to feel empowered to apply. We welcome your application and encourage you to take the first steps toward your future with us! Please note: By submitting an application for this role, you are indicating this is your top preference and acknowledge you will not be considered for other Quant and/or Tech roles at Akuna this recruiting season. This acknowledgement does not limit applications to Trading roles - in addition to this role, you may apply to any Trader roles of interest. In accordance with Illinois Equal Pay Act, the minimum base salary starts at $145,000. Exact compensation offered may vary based on many factors including, but not limited to, the candidate’s experience, qualifications, and skill set. This role is also eligible for a discretionary performance bonus as part of the total compensation package and includes a comprehensive benefits package that may encompass employer-paid medical, dental, vision, retirement contributions, paid time off, and other benefits. The minimum base salary herein was determined in good faith by Akuna Capital LLC. >_ Apply Now Who We Are What We Do Technology Tradin",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 22,
-      "machine_score": 78,
-      "machine_tier": "Strong",
-      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027",
-      "category": "Software Engineering",
-      "location": "New York, NY, United States",
-      "salary": "$129K/yr - $148K/yr",
-      "salary_max_annual": 148000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-11",
-      "source": "GitHub:jobright-ai/2026-Software-Engineer-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6b1bd8cb75a7562d0085aa8c",
-      "jd_excerpt": "Forward Deployed Engineer, AWS SDE Early Career (US) 2027 @ Amazon | Jobright.ai SIGN IN JOIN NOW Forward Deployed Engineer, AWS SDE Early Career (US) 2027 jobs in United States Overview Company Apply on Employer Site APPLY NOW Amazon · 3 days ago Forward Deployed Engineer, AWS SDE Early Career (US) 2027 New York, NY Full-time Onsite Entry Level $129K/yr - $148K/yr Amazon is hiring a Forward Deployed Engineer to design, build, and deploy generative AI solutions in customer environments. The role involves developing production-quality code, working with senior engineers and customers, and adapting solutions based on customer feedback. Advertising Artificial Intelligence (AI) Cloud Computing Consumer Goods E-Commerce Telecom & Communications Payments Retail Video AI Infrastructure B2B Consumer Electronics E-Commerce Platforms Internet Video Streaming H1B Sponsor Likely Responsibilities Work directly in customer environments to design, build and deploy generative AI solutions Build, test and deploy production-quality code in live customer environments to high standards for security, reliability and operations Execute well-defined tasks within larger AI-enabled production systems. and improve solutions based on customer feedback Work alongside senior FDEs and customer engineers to understand the customer's technical architecture and business context Learn new technologies, domains and customer environments quickly, with mentoring and structured training Qualification Java Python C++ C# Go Rust TypeScript Data Structures Algorithm Development Object-Oriented Design AI-Powered Application Development Large Language Model (LLM) Agents Retrieval-Augmented Generation (RAG) Prompt Engineering AWS Software Development Life Cycle (SDLC) Required Are 18 years of age or older Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript Experience with data structure implementation, basic algorithm development, and/or object-oriented design principles Experience using AI-assisted development tools in academic or professional settings Currently has, or is in the process of obtaining, a Bachelor's degree in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields Preferred Experience from previous technical internship(s) or demonstrated project experience Experience with one or more of the following: building and deploying AI-powered applications, such as LLM-based agents, retrieval-augmented generation (RAG) or prompt engineering, cloud technologies or in cloud support roles on any provider (preferably AWS), working at a startup or accelerator participant, partnering directly with customers or end users to deliver technical solutions in a fast-paced environment Demonstrated ability to learn and adapt to new technologies quickly Basic understanding of software development lifecycle (SDLC) Strong problem-solving and analytical skills Excellent written and verbal communication skills Benefits Starting Day 1 of employment: EAP Starting Day 1 of employment: Mental Health Support Starting Day 1 of employment: Medical Advice Line Starting Day 1 of employment: 401(k) matching Mentoring and structured training Company Amazon Glassdoor 3.7 Online retail and cloud computing services. Founded in 1994 Seattle, Washington, USA 10001+ employees https://amazon.com H1B Sponsorship Amazon has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 74 % Represents job field similar to this job Engineering and Development Management and Executive Product Management Customer Service and Support Accounting and Finance Sales Creatives and Design Marketing Human Resources Legal and Compliance Education and Training Public Sector and Government Arts and Entertainment Trends of Total Sponsorships *2026 ( 19841 ) 2025 ( 22803 ) 2024 ( 21175 ) 2023 ( 19057 ) 2022 ( 24088 ) 2021 ( 12233 ) 2020 ( 14881 ) Funding Current Stage Public Company Total Funding $81.24B Key Investors Thrive Capital Amazon Kleiner Perkins 2026-12-01 Post Ipo Debt· $13B 2026-09-09 Post Ipo Debt· $5.76B 2026-08-14 Post Ipo Equity· $215M Leadership Team Andrew Jassy President and CEO Werner Vogels VP & CTO Recent News The Motley Fool Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today 2026-12-11 MacRumors Amazon Planning New Mobile Devices Powered by Alexa for 2027 and Beyond 2026-12-11 9to5Google Deals: Pixel Watch 5 $170 off, Galaxy Watch 9 up to $117 off, Echo Spot 60% off, Amazon Android Alexa Tablet, more 2026-12-11 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Java Python C++ C# Go Op",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -810,25 +813,25 @@
     },
     {
       "machine_rank": 32,
-      "machine_score": 63,
+      "machine_score": 65,
       "machine_tier": "Consider",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Deloitte",
-      "role": "Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations",
-      "category": "Other",
-      "location": "Ottawa, ON, Canada",
-      "salary": "$65K/yr - $122K/yr",
-      "salary_max_annual": 122000,
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
       "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
+      "ng_evidence": "title says Early Career",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-11",
-      "source": "GitHub:jobright-ai/2026-Software-Engineer-New-Grad:README.md",
+      "posted_date": "2026-12-10",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6b1b33354bab701e690cc9ce",
-      "jd_excerpt": "Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations @ Deloitte | Jobright.ai SIGN IN JOIN NOW Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations jobs in United States Overview Company Apply on Employer Site APPLY NOW Deloitte · 1 day ago Tech & Transformation - Engineering - New Grad 2027 - Multiple Locations Ottawa, ON +2 more Full-time Hybrid New Grad $65K/yr - $122K/yr 0+ years exp Start in 2027 Fall Graduate by Fall 2027 Deloitte is hiring a 2027 new graduate for its Engineering practice. The role works with teammates and clients to improve business performance and create efficiencies through engineering practices, including cloud, platform, product, and quality engineering. Accounting Consulting Finance Legal Professional Services Property & Casualty Insurance Financial Services Innovation Management Risk Management Growth Opportunities Responsibilities As a Practitioner in Engineering, you will work with teammates and clients to help organizations transform their business performance and creating new efficiencies through engineering practices The Cloud Strategy & Architecture sub-offering assists clients with accelerating the adoption of cloud and other emerging technologies by advising on how to align technology innovation and cloud strategy with business priorities, quantify the business case, architect the applications landscape, and drive large-scale modernizations. Works with clients to shift their enterprise operating models to be more cloud-centric and technology innovation oriented The Platform Development & Integration sub-offering architects, designs, implements, and supports scalable cloud native and on-premises applications using modern delivery methods for clients. Delivers services enabled by infrastructure solutions to connect, deploy, optimize, and operate public and hybrid-cloud solutions across market-leading platforms such as AWS, Azure, GCP, etc. Provides solutions that span the transformation lifecycle from identification and analysis through solution design and implementation. Assists clients with the architecture, design, development, and operating of flexible, reusable, and scalable integration solutions The Product Engineering & Development sub-offering optimizes product attributes and offerings to drive growth and improve cost. Improves product development processes and delivers product lifecycle management (PLM) solutions to enable digital lifecycle management of products The Quality Engineering sub-offering provides clients with automation and DevOps-led, high-quality, and cost-efficient testing services to measure and maximize systems and application quality for cloud, digital, mobile, enterprise applications, and custom developed solutions. Supports clients across the end-to-end delivery lifecycle by advising on test quality optimization, strategy and center of excellence (CoE) enablement, and providing execution and foundry services support in test management and test case execution The Cloud Migration sub-offering helps clients realize the transformational capabilities of cloud as an opportunity for business enablement and competitive advantage through the migration and appropriate architecture of workloads for the cloud Qualification Java C# Bash PowerShell Python Ruby Solution Architecture Cloud Infrastructure Engineering Design Patterns Object-Oriented Design Microsoft Office Required Have completed or are currently working towards completing a post-secondary degree or graduate degree program, pursuing Computer Science, Engineering, Math/Statistics, Business/ Commerce or another relevant degree Are graduating by September 2027 Proficiency with modern programming languages/frameworks and scripting (e.g., Java, C#, Bash, Powershell, Python, Ruby, etc.) Exposure to architecting solutions for systems and applications, including knowledge of cloud infrastructure and engineering and/or experience with design patterns and object-oriented design to architect systems and application Quick to learn new technologies, easy to adapt to new environments, thrive on solving challenging problems with technical solutions / OR / Able to work in multiple technical environments and able to work with peers and business stakeholders to collect and document assessment needs Enjoy working in teams, facilitating discussions, and co-creating practical solutions with others Display initiative, creativity, enjoy problem solving and are looking to make an impact Can demonstrate strong technical proficiency in MS Office Suite (Word, PowerPoint, Excel, Visio, Project) and interested in using dashboards and tools to turn risk data into clear insights Curiosity – You are eager to learn, ask thoughtful questions, and are always connecting the dots Analytical Thinking – You can dissect problems to uncover insights with strong attention to detail Teamwork – You work collaboratively with others to deliver on team goals and client outcomes Adaptability – You are ",
+      "url": "https://www.amazon.jobs/jobs/10624863/apply",
+      "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -860,31 +863,6 @@
     },
     {
       "machine_rank": 34,
-      "machine_score": 60,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-10",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.amazon.jobs/jobs/10624863/apply",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 35,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -909,7 +887,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 36,
+      "machine_rank": 35,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -934,7 +912,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 37,
+      "machine_rank": 36,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -959,7 +937,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 38,
+      "machine_rank": 37,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -984,7 +962,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 39,
+      "machine_rank": 38,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1009,7 +987,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 40,
+      "machine_rank": 39,
       "machine_score": 60,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -1034,7 +1012,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 41,
+      "machine_rank": 40,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1054,6 +1032,31 @@
       "official_source": false,
       "url": "https://job-boards.greenhouse.io/talkdesk2/jobs/8400416",
       "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 41,
+      "machine_score": 71,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux, Distributed Systems, Networking; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "ADC Engineer I - Amazon Dedicated Cloud Engineering - Support Engineering",
+      "category": "Infrastructure / Systems",
+      "location": "Seattle, WA",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Engineer I",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-11-13",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10592209/apply",
+      "jd_excerpt": "ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering - Job ID: 10592209 | Amazon.jobs Skip to main content × Home Teams Locations Job categories My career My applications My profile Account security Settings Sign out Resources Accommodations Benefits Inclusive experiences How We Hire Leadership principles Working at Amazon FAQ ADC Engineer I, Amazon Dedicated Cloud Engineering - Support Engineering Job ID: 10592209 | Amazon Web Services, Inc. Apply now Description AWS Applied AI Solutions (AAIS) is building toward a future where every business innovates with Amazon AI teammates. To get there, we build AI solutions that improve human capabilities and transform entire business functions. We create end-to-end products that surprise and delight out-of-the-box, making complex things easy and hard things possible, with no cloud experience required. We start with customers who embrace the future and build bridges to meet the rest where they are. We pursue ambitious opportunities with conviction, and we are looking for builders who share that mindset. Would you like to implement innovative cloud computing solutions and solve the world's most complex technical problems? Do you have a deep passion and desire to engineer and operate the world's largest cloud computing infrastructure to build a better world for future generations? This is an exciting opportunity to use the latest cloud computing technologies to help U.S. Government agencies implement innovative cloud computing solutions and solve technical problems. AWS established a specialized group of service teams responsible for the work we are doing with the U.S. Intelligence Community. We are building some of the largest and most complex distributed systems in the world, and we need adaptable people to help us implement and operate them. The AWS Intelligence team is seeking highly motivated engineers who are focused on operational excellence and troubleshooting complex system operations, have a good understanding of Linux, networking and general knowledge of cloud services. We need engineers who understand how to think big, and simplify solutions to complex problems; all the while ensuring that our customers continue to have the best experience possible. In this role, you are able to take a defined set of tasks and execute it on schedule. You identify ineffective processes. You may identify when technical implementations have defects or are not highly available, performant, or maintainable. You understand operational risk and avoid taking unnecessary risks. You identify operational concerns and resolve, mitigate, or escalate the concerns in a timely manner. This is a shift work position. This team works 24/7 operations, and may require you to work some nights and/or weekends. This position requires that the candidate selected must currently possess and maintain an active TS/SCI security clearance. The position further requires that, after start, the selected candidate obtain and maintain an active TS/SCI security clearance with polygraph or commensurate clearance for each government agency for which they perform AWS work. A day in the life On a typical day, our engineers may dive deep to find the root cause of a customer issue, investigate why a metric is trending in the wrong direction, or discuss radical new approaches to automate operational processes. As a member of our team you will join a dedicated group of engineers who provide troubleshooting and operations support, and innovate to automate operational tasks. About the team About AWS AWS values diverse experiences. Even if you do not meet all of the preferred qualifications and skills listed in the job description, we encourage candidates to apply. If your career is just starting, hasn’t followed a traditional path, or includes alternative experiences, don’t let it stop you from applying. Why AWS? Amazon Web Services (AWS) is the world’s most comprehensive and broadly adopted cloud platform. We pioneered cloud computing and never stopped innovating — that’s why customers from the most successful startups to Global 500 companies trust our robust suite of products and services to power their businesses. Inclusive Team Culture Here at AWS, it’s in our nature to learn and be curious. Our employee-led affinity groups foster a culture of inclusion that empower us to be proud of our differences. Ongoing events and learning experiences, including our Conversations on Race and Ethnicity (CORE) and AmazeCon  conferences, inspire us to never stop embracing our uniqueness. Mentorship & Career Growth We’re continuously raising our performance bar as we strive to become Earth’s Best Employer. That’s why you’ll find endless knowledge-sharing, mentorship and other career-advancing resources here to help you develop into a better-rounded professional. Work/Life Balance We value work-life harmony. Achieving success at work should never come at the expense of sacrifices at home, which is why we strive f",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -1212,31 +1215,6 @@
       "machine_rank": 48,
       "machine_score": 63,
       "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux, Distributed Systems, Networking; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "ADC Engineer I - Amazon Dedicated Cloud Engineering - Support Engineering",
-      "category": "Infrastructure / Systems",
-      "location": "Seattle, WA",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Engineer I",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-11-13",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.amazon.jobs/jobs/10592209/apply",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 49,
-      "machine_score": 63,
-      "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
       "company_priority": "",
       "company": "Headlands Technologies",
@@ -1259,7 +1237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 50,
+      "machine_rank": 49,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1284,7 +1262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 51,
+      "machine_rank": 50,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1309,7 +1287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 52,
+      "machine_rank": 51,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1334,7 +1312,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 53,
+      "machine_rank": 52,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1359,7 +1337,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 54,
+      "machine_rank": 53,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1384,7 +1362,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 55,
+      "machine_rank": 54,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Distributed / Systems; role shape: systems/performance role; new-grad: confirmed",
@@ -1409,7 +1387,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 56,
+      "machine_rank": 55,
       "machine_score": 60,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1434,7 +1412,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 57,
+      "machine_rank": 56,
       "machine_score": 60,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1459,7 +1437,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 58,
+      "machine_rank": 57,
       "machine_score": 60,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role",
@@ -1484,7 +1462,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 59,
+      "machine_rank": 58,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; resume overlap: systems scheduling / planning; new-grad: confirmed; $200k+ stated ceiling",
@@ -1509,7 +1487,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 60,
+      "machine_rank": 59,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; resume overlap: production LLM agents / tools; role shape: systems/performance role",
@@ -1534,7 +1512,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 61,
+      "machine_rank": 60,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1559,7 +1537,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 62,
+      "machine_rank": 61,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1584,7 +1562,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 63,
+      "machine_rank": 62,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1609,7 +1587,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 64,
+      "machine_rank": 63,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1634,7 +1612,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 65,
+      "machine_rank": 64,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1659,7 +1637,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 66,
+      "machine_rank": 65,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role",
@@ -1684,7 +1662,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 67,
+      "machine_rank": 66,
       "machine_score": 73,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, PyTorch; role shape: entry-level ML role; new-grad: confirmed",
@@ -1709,7 +1687,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 68,
+      "machine_rank": 67,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Compilers; role shape: early-career SWE; new-grad: confirmed",
@@ -1728,13 +1706,13 @@
       "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
       "url": "https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac",
-      "jd_excerpt": "A World-Changing Company\n \nPalantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more.\n\n\nThe Role\nWe are a software engineering team applying open-source data technologies to some of the world's hardest and most important problems. We build the data processing infrastructure that underpins Palantir Foundry, supporting applications that help hospitals care for more patients, help clinical teams coordinate timely diagnoses, and keep essential supplies moving through global disruption.\n \nYou will work deep inside the systems that make this possible: how computations are represented, how query plans are optimized, how operators execute, and how data is read and written efficiently. We build on and extend Apache Spark, Apache DataFusion, and Apache Iceberg, bringing advances in open-source engines and table formats into the demanding environments our customers operate in. Our work serves many products and workloads across Foundry, including no-code pipelines, interactive analysis, and the processing that keeps the Ontology up to date.\n \nWorking alongside experienced engineers, you will take on real problems in our production systems. That could mean writing a new planning rule, adding a capability to a native execution engine, or making large tables faster to scan. You will see your work through design, code review, testing, and release. Correctness, compatibility, and predictable performance are central to everything we build, and you will learn how to deliver all three.\n \nJoin us if you want to learn how modern data systems work from the inside and apply that knowledge to consequential problems. A World-Changing Company Palantir builds the world’s leading software for data-driven decisions and operations. By bringing the right data to the people who need it, our platforms empower our partners to develop lifesaving drugs, forecast supply chain disruptions, locate missing children, and more. The Role We are a software engineering team applying open-source data technologies to some of the world's hardest and most important problems. We build the data processing infrastructure that underpins Palantir Foundry, supporting applications that help hospitals care for more patients, help clinical teams coordinate timely diagnoses, and keep essential supplies moving through global disruption. You will work deep inside the systems that make this possible: how computations are represented, how query plans are optimized, how operators execute, and how data is read and written efficiently. We build on and extend Apache Spark, Apache DataFusion, and Apache Iceberg, bringing advances in open-source engines and table formats into the demanding environments our customers operate in. Our work serves many products and workloads across Foundry, including no-code pipelines, interactive analysis, and the processing that keeps the Ontology up to date. Working alongside experienced engineers, you will take on real problems in our production systems. That could mean writing a new planning rule, adding a capability to a native execution engine, or making large tables faster to scan. You will see your work through design, code review, testing, and release. Correctness, compatibility, and predictable performance are central to everything we build, and you will learn how to deliver all three. Join us if you want to learn how modern data systems work from the inside and apply that knowledge to consequential problems. Salary\n \nThe salary range for this position is estimated to be $145,000 - $155,000/year. Total compensation for this position may also include Restricted Stock units, sign-on bonus and other potential future incentives. Further note that total compensation for this position will be determined by each individual's relevant qualifications, work experience, skills, and other factors. This estimate excludes the value of any potential sign-on bonus; the value of any benefits offered; and the potential future value of any long-term incentives.\n\n\nOur benefits aim to promote health and wellbeing across all areas of Palantirians’ lives. We work to continuously improve our offerings and listen to our community as we design and update them. The list below details our available benefits and some of the perks that can be enjoyed as an employee of Palantir Technologies.\n \nBenefits\n \n•  Employees (and their eligible dependents) can enroll in medical, dental, and vision insurance as well as voluntary life insurance\n•  Employees are automatically covered by Palantir’s basic life, AD&D and disability insurance\n•  Commuter benefits\n•  Relocation assistance\n•  Take what you need paid time off, not accrual based\n•  2 weeks paid time off built into the end of each year (subject to team and business needs)\n•  10 paid holidays throughout the ",
+      "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 69,
+      "machine_rank": 68,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1759,7 +1737,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 70,
+      "machine_rank": 69,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1784,7 +1762,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 71,
+      "machine_rank": 70,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1809,7 +1787,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 72,
+      "machine_rank": 71,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1834,7 +1812,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 73,
+      "machine_rank": 72,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Linux, Distributed Systems; new-grad: confirmed",
@@ -1859,7 +1837,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 74,
+      "machine_rank": 73,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1884,7 +1862,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 75,
+      "machine_rank": 74,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -1909,7 +1887,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 76,
+      "machine_rank": 75,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1934,7 +1912,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 77,
+      "machine_rank": 76,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1959,7 +1937,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 78,
+      "machine_rank": 77,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Performance / Runtime; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1984,7 +1962,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 79,
+      "machine_rank": 78,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -2009,7 +1987,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 80,
+      "machine_rank": 79,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed",
@@ -2034,7 +2012,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 81,
+      "machine_rank": 80,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Performance / Runtime; skills: Python, Linux, Compilers; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -2059,7 +2037,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 82,
+      "machine_rank": 81,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; new-grad: confirmed",
@@ -2084,7 +2062,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 83,
+      "machine_rank": 82,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -2109,7 +2087,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 84,
+      "machine_rank": 83,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, Linux; role shape: entry-level ML role",
@@ -2134,7 +2112,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 85,
+      "machine_rank": 84,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -2159,7 +2137,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 86,
+      "machine_rank": 85,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: systems/performance role; PhD requirement penalty; $200k+ stated ceiling",
@@ -2184,7 +2162,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 87,
+      "machine_rank": 86,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2209,7 +2187,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 88,
+      "machine_rank": 87,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
@@ -2234,7 +2212,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 89,
+      "machine_rank": 88,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -2259,7 +2237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 90,
+      "machine_rank": 89,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2284,7 +2262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 91,
+      "machine_rank": 90,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2309,7 +2287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 92,
+      "machine_rank": 91,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: likely; $200k+ stated ceiling",
@@ -2328,6 +2306,31 @@
       "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
       "url": "https://www.hudsonrivertrading.com/careers/job?gh_jid=7364943",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 92,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: C++, Python, Networking",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Software Development Engineer - Platform Engineering & Emerging Technology",
+      "category": "Infrastructure / Systems",
+      "location": "Seattle, WA",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-11-11",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10597677/apply",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",

@@ -944,7 +944,7 @@
     "salary_max_annual": "",
     "reject_reason": "",
     "source_fetched": true,
-    "checked_at": "2026-11-08",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://account.amazon.jobs/jobs/10567489/apply": {
@@ -1089,6 +1089,22 @@
     "reject_reason": "",
     "source_fetched": true,
     "checked_at": "2026-12-10",
+    "parser_version": 4
+  },
+  "https://account.amazon.jobs/jobs/10624551/apply": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://account.amazon.jobs/jobs/10625163/apply": {
@@ -6077,8 +6093,8 @@
     "salary_min_annual": "",
     "salary_max_annual": "",
     "reject_reason": "non-entry title/level: Data Engineer II",
-    "source_fetched": false,
-    "checked_at": "2026-12-04",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://bcbst.wd1.myworkdayjobs.com/en-US/external/job/USA-TN-Chattanooga-Remote/Associate-Data-Engineer-I_R-52187": {
@@ -8702,7 +8718,7 @@
     "salary_max_annual": "345000",
     "reject_reason": "senior-level title: Senior",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://boards.greenhouse.io/andurilindustries/jobs/5252502007?gh_jid=5252502007": {
@@ -8974,7 +8990,7 @@
     "salary_max_annual": "154000",
     "reject_reason": "appears to require 4+ years prior work experience",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://boards.greenhouse.io/andurilindustries/jobs/5271811007?gh_jid=5271811007": {
@@ -9153,6 +9169,38 @@
     "checked_at": "2026-12-05",
     "parser_version": 4
   },
+  "https://boards.greenhouse.io/andurilindustries/jobs/5314354007?gh_jid=5314354007": {
+    "ng_confidence": "Not NG",
+    "ng_evidence": "senior-level title: Senior",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$147,000\u2013$196,000",
+    "salary_min_annual": "147000",
+    "salary_max_annual": "196000",
+    "reject_reason": "senior-level title: Senior",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://boards.greenhouse.io/andurilindustries/jobs/5320313007?gh_jid=5320313007": {
+    "ng_confidence": "Not NG",
+    "ng_evidence": "senior-level title: Senior",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$147,000\u2013$196,000",
+    "salary_min_annual": "147000",
+    "salary_max_annual": "196000",
+    "reject_reason": "senior-level title: Senior",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://boards.greenhouse.io/andurilindustries/jobs/5323334007?gh_jid=5323334007": {
     "ng_confidence": "Uncertain",
     "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
@@ -9327,6 +9375,22 @@
     "reject_reason": "non-entry title/level: Manager",
     "source_fetched": false,
     "checked_at": "2026-10-20",
+    "parser_version": 4
+  },
+  "https://boards.greenhouse.io/flagshippioneeringinc/jobs/8961944002?gh_jid=8961944002": {
+    "ng_confidence": "Not NG",
+    "ng_evidence": "appears to require 10+ years prior work experience",
+    "experience_requirement": "10 years of experience",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$132,000 - $209,000",
+    "salary_min_annual": 132000,
+    "salary_max_annual": 209000,
+    "reject_reason": "appears to require 10+ years prior work experience",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://boards.greenhouse.io/flowcode/jobs/4753182005": {
@@ -12993,6 +13057,22 @@
     "checked_at": "2026-12-08",
     "parser_version": 4
   },
+  "https://careers-veroscredit.icims.com/jobs/3398/job?in_iframe=1": {
+    "ng_confidence": "Not NG",
+    "ng_evidence": "appears to require 3+ years prior work experience",
+    "experience_requirement": "3 years of experience in",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$87,500 - $115,000 annually",
+    "salary_min_annual": 87500,
+    "salary_max_annual": 115000,
+    "reject_reason": "appears to require 3+ years prior work experience",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://careers-viasat.icims.com/jobs/8658/job": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says Early Career",
@@ -13473,6 +13553,22 @@
     "checked_at": "2026-12-10",
     "parser_version": 4
   },
+  "https://careers.qualcomm.com/careers/job/446718541124": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://careers.qualcomm.com/careers/job/446718593091": {
     "ng_confidence": "Uncertain",
     "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
@@ -13822,7 +13918,7 @@
     "salary_max_annual": "",
     "reject_reason": "senior-level title: Senior",
     "source_fetched": false,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://careers.roblox.com/jobs/8315883?gh_jid=8315883": {
@@ -15183,6 +15279,22 @@
     "reject_reason": "",
     "source_fetched": false,
     "checked_at": "2026-12-11",
+    "parser_version": 4
+  },
+  "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-I--Full-Time----United-States_2023935-1": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://cisco.wd5.myworkdayjobs.com/en-US/cisco_careers/job/San-Jose-California-US/Software-Engineer-Full-Stack---Backend-II--Full-Time----United-States_2023953": {
@@ -20367,6 +20479,22 @@
     "checked_at": "2026-12-10",
     "parser_version": 4
   },
+  "https://go.vansh.nyc/1Yu": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://go.vansh.nyc/1nj": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says New Grad",
@@ -22076,7 +22204,7 @@
     "salary_max_annual": "",
     "reject_reason": "non-entry title/level: Software Engineer II",
     "source_fetched": false,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://homedepot.wd5.myworkdayjobs.com/en-US/careerdepot/job/GEORGIA---VIRTUAL---GA01/Software-Engineer-II--Remote-_Req196927": {
@@ -24966,7 +25094,7 @@
     "salary_max_annual": 75000,
     "reject_reason": "maximum stated annual salary below $100k",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://job-boards.greenhouse.io/chicagotradingcampus/jobs/4716507005": {
@@ -25334,7 +25462,7 @@
     "salary_max_annual": 158000,
     "reject_reason": "requires 2+ years professional/work experience",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://job-boards.greenhouse.io/drweng/jobs/8189760": {
@@ -28082,7 +28210,7 @@
     "salary_max_annual": 126000,
     "reject_reason": "appears to require 4+ years prior work experience",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://job-boards.greenhouse.io/schonfeld/jobs/8172064": {
@@ -28183,18 +28311,18 @@
   },
   "https://job-boards.greenhouse.io/selffinancial/jobs/6252143004": {
     "ng_confidence": "Uncertain",
-    "ng_evidence": "no explicit new-grad language; retained for review",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
     "experience_requirement": "",
     "citizenship_required": "Unknown",
-    "sponsorship": "No",
-    "visa_evidence": "unable to offer visa sponsorship",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
     "phd_required": "No",
-    "salary": "$85,000 \u2013 $110,000 annually",
-    "salary_min_annual": 85000,
-    "salary_max_annual": 110000,
-    "reject_reason": "no sponsorship",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://job-boards.greenhouse.io/selffinancial/jobs/6255478004": {
@@ -42074,19 +42202,19 @@
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6a9831c2def18223c854de48": {
-    "ng_confidence": "Confirmed",
-    "ng_evidence": "title says New Graduate",
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
     "experience_requirement": "",
     "citizenship_required": "Unknown",
-    "sponsorship": "Unknown",
-    "visa_evidence": "",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
     "phd_required": "No",
-    "salary": "Not listed",
-    "salary_min_annual": "",
-    "salary_max_annual": "",
-    "reject_reason": "",
+    "salary": "$130K/yr - $135K/yr",
+    "salary_min_annual": 130000,
+    "salary_max_annual": 135000,
+    "reject_reason": "no sponsorship",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6a98359ec8ed473c5c762912": {
@@ -52294,7 +52422,7 @@
     "salary_max_annual": 106000,
     "reject_reason": "citizenship/security-clearance requirement",
     "source_fetched": true,
-    "checked_at": "2026-11-19",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6abac1f21acb8fc6f09c15e0": {
@@ -64457,6 +64585,22 @@
     "checked_at": "2026-12-11",
     "parser_version": 4
   },
+  "https://jobright.ai/jobs/info/6b1b5bd71cfd1407e7fe273f": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "$165K/yr - $312K/yr",
+    "salary_min_annual": 165000,
+    "salary_max_annual": 312000,
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://jobright.ai/jobs/info/6b1b8292b035ba903038760e": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says Early Career",
@@ -64487,6 +64631,150 @@
     "reject_reason": "",
     "source_fetched": true,
     "checked_at": "2026-12-11",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c540c49b4975ff6bde35f": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "No",
+    "salary": "$88K/yr - $98K/yr",
+    "salary_min_annual": 88000,
+    "salary_max_annual": 98000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c540d8765b02ed79b6c2f": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "no sponsorship",
+    "phd_required": "No",
+    "salary": "$87500-$97500/yr",
+    "salary_min_annual": 87500,
+    "salary_max_annual": 97500,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c541b959ce4f699bfadba": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "No",
+    "salary": "$88K/yr - $98K/yr",
+    "salary_min_annual": 88000,
+    "salary_max_annual": 98000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c541c90b92e4d0cd56dca": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "No",
+    "salary": "$88K/yr - $98K/yr",
+    "salary_min_annual": 88000,
+    "salary_max_annual": 98000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c541e959ce4f699bfadbc": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "No",
+    "salary": "$88K/yr - $98K/yr",
+    "salary_min_annual": 88000,
+    "salary_max_annual": 98000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c5426ca2a1f46a59442ba": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "No",
+    "salary": "$88K/yr - $98K/yr",
+    "salary_min_annual": 88000,
+    "salary_max_annual": 98000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c542b90b92e4d0cd56dd1": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "No",
+    "salary": "$88K/yr - $98K/yr",
+    "salary_min_annual": 88000,
+    "salary_max_annual": 98000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1c542c959ce4f699bfadc3": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "no sponsorship",
+    "phd_required": "No",
+    "salary": "$87500-$97500/yr",
+    "salary_min_annual": 87500,
+    "salary_max_annual": 97500,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1ca3e190b92e4d0cd583f7": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "no sponsorship",
+    "phd_required": "No",
+    "salary": "$76200-$114400/yr",
+    "salary_min_annual": 76200,
+    "salary_max_annual": 114400,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobs-bylight.icims.com/jobs/11799/software-engineer-i/job": {
@@ -65317,6 +65605,22 @@
     "reject_reason": "",
     "source_fetched": false,
     "checked_at": "2026-12-07",
+    "parser_version": 4
+  },
+  "https://jobs.ashbyhq.com/Crusoe/2729de87-1483-4ed3-9cab-4557e57f2aaf": {
+    "ng_confidence": "Not NG",
+    "ng_evidence": "senior-level title: Vice President",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "senior-level title: Vice President",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobs.ashbyhq.com/Crusoe/3cc4bc08-0b4c-4a58-a8ad-2395d1d47a2b": {
@@ -67972,7 +68276,7 @@
     "salary_max_annual": "",
     "reject_reason": "non-entry title/level: Software Engineer II",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobs.ashbyhq.com/iambic-therapeutics/35fa46c2-1cd5-4222-88f5-987e7bf26db7": {
@@ -68980,7 +69284,7 @@
     "salary_max_annual": "",
     "reject_reason": "",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobs.ashbyhq.com/notion/e32799d2-8ef8-4803-8189-c72514afa816/application": {
@@ -71767,6 +72071,22 @@
     "checked_at": "2026-12-06",
     "parser_version": 4
   },
+  "https://jobs.bytedance.com/en/position/7709968441256888629/detail": {
+    "ng_confidence": "Likely",
+    "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$162000 - $316800 annually",
+    "salary_min_annual": 162000,
+    "salary_max_annual": 316800,
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://jobs.bytedance.com/en/position/7716613823698241797/detail": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says New Grad",
@@ -72084,7 +72404,7 @@
     "salary_max_annual": "",
     "reject_reason": "citizenship/security-clearance requirement",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobs.jobvite.com/monarchinvestment/job/o6WKAfw6": {
@@ -74281,6 +74601,22 @@
     "reject_reason": "",
     "source_fetched": true,
     "checked_at": "2026-12-11",
+    "parser_version": 4
+  },
+  "https://jobs.smartrecruiters.com/AbbVie/3743990017403526": {
+    "ng_confidence": "Not NG",
+    "ng_evidence": "appears to require 3+ years prior work experience",
+    "experience_requirement": "3 years of experience",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "USD 65500 - USD 125500",
+    "salary_min_annual": 65500,
+    "salary_max_annual": 125500,
+    "reject_reason": "appears to require 3+ years prior work experience",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://jobs.smartrecruiters.com/CRB/744000151124346-control-systems-developer-i?oga=true": {
@@ -78242,7 +78578,7 @@
     "salary_max_annual": 316800,
     "reject_reason": "",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://lifeattiktok.com/search/7670876337129425205": {
@@ -78706,7 +79042,7 @@
     "salary_max_annual": "202000",
     "reject_reason": "non-entry title/level: Manager",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://lifeattiktok.com/search/7714600765092022581": {
@@ -78722,7 +79058,7 @@
     "salary_max_annual": "202000",
     "reject_reason": "non-entry title/level: Manager",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://lifeattiktok.com/search/7716707959732881669": {
@@ -79906,7 +80242,7 @@
     "salary_max_annual": 95000,
     "reject_reason": "citizenship/security-clearance requirement",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://nb.wd1.myworkdayjobs.com/en-US/nbcareers/job/New-York-NY/Quantitative-Investment-Risk-Analyst_R0012815": {
@@ -81701,6 +82037,22 @@
     "checked_at": "2026-08-17",
     "parser_version": 4
   },
+  "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Advanced-Packaging---PhD-New-College-Grad-2027_JR2031378": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/System-Software-Engineer--Dynamo-Triton-Inference-Server---New-College-Grad-2026_JR2020767": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says New College Grad",
@@ -82517,6 +82869,22 @@
     "checked_at": "2026-12-07",
     "parser_version": 4
   },
+  "https://paycomonline.net/v4/ats/web.php/portal/153dfb7cdc49638ccb5563f9a82777dd/jobs/356911": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://paycomonline.net/v4/ats/web.php/portal/5ad026b572360c389220b208d63c6b33/jobs/428181": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says Software Engineer I",
@@ -83090,7 +83458,7 @@
     "salary_max_annual": "",
     "reject_reason": "senior-level title: Architect",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://phoenixtechsol.bamboohr.com/careers/476": {
@@ -83106,7 +83474,7 @@
     "salary_max_annual": "",
     "reject_reason": "senior-level title: Architect",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://pnc.wd5.myworkdayjobs.com/en-US/external/job/PA---Pittsburgh-15219/Software-Engineer-Associate---Business-Intelligence-Enablement_R232352-1": {
@@ -87285,6 +87653,38 @@
     "checked_at": "2026-12-08",
     "parser_version": 4
   },
+  "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Research-Engineer---AI-ML-Assurance_R3002210": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says Entry-Level",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://trinzic.wd115.myworkdayjobs.com/Trinzic_Careers/job/Moffett-Field-California/Entry-Level-Software-Engineer---Flight-Software-and-Computer-Vision_R3002155-1": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says Entry Level",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://truist.wd1.myworkdayjobs.com/en-US/Careers/job/Atlanta-GA/Data-Scientist-I_R0119840": {
     "ng_confidence": "Uncertain",
     "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
@@ -87538,7 +87938,7 @@
     "salary_max_annual": "",
     "reject_reason": "",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://us-careers-rivian.icims.com/jobs/34315/job": {
@@ -88546,7 +88946,7 @@
     "salary_max_annual": "",
     "reject_reason": "no sponsorship",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://walmart.wd504.myworkdayjobs.com/en-US/walmartexternal/job/Sunnyvale-CA/Software-Engineer_R-2673868-1": {
@@ -92828,7 +93228,7 @@
     "salary_max_annual": "",
     "reject_reason": "non-entry title/level: Software Dev Engineer II",
     "source_fetched": true,
-    "checked_at": "2026-12-04",
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://www.amazon.jobs/jobs/10607724/apply": {
@@ -95373,6 +95773,22 @@
     "reject_reason": "",
     "source_fetched": false,
     "checked_at": "2026-12-07",
+    "parser_version": 4
+  },
+  "https://www.hudsonrivertrading.com/careers/job?gh_jid=8447676": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
     "parser_version": 4
   },
   "https://www.imc.com/us/careers/jobs/4907368101": {
@@ -100495,6 +100911,22 @@
     "checked_at": "2026-11-09",
     "parser_version": 4
   },
+  "https://zapply.jobs/l/d/amazon-430987ea-05fb-4b94-b24a-8518d49f50bf?s=gh-new-grad-software-engineering-jobs-2027": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says Early Career",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://zapply.jobs/l/d/amazon-5f03fd3d-d569-4493-90ea-31858026c3a8?s=gh-new-grad-jobs-2027": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says Early Career",
@@ -101839,6 +102271,22 @@
     "checked_at": "2026-12-09",
     "parser_version": 4
   },
+  "https://zapply.jobs/l/d/bytedance-7709968441256888629?s=gh-new-grad-jobs-2027": {
+    "ng_confidence": "Likely",
+    "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
   "https://zapply.jobs/l/d/bytedance-7714132455716948277?s=gh-new-grad-jobs-2027": {
     "ng_confidence": "Likely",
     "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
@@ -101895,6 +102343,22 @@
     "sponsorship": "Unknown",
     "visa_evidence": "",
     "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-12",
+    "parser_version": 4
+  },
+  "https://zapply.jobs/l/d/bytedance-7714979794139597109?s=gh-new-grad-data-science-jobs-2027": {
+    "ng_confidence": "Likely",
+    "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
     "salary": "Not listed",
     "salary_min_annual": "",
     "salary_max_annual": "",
