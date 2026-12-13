@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-13** · Open roles: **4229**
+> Last automated update: **2026-12-13** · Open roles: **4231**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -22,8 +22,8 @@ The README is intentionally company-diverse: at most two active roles per compan
 | **AI Infra / Systems** | 22 |
 | **Quant / HFT** | 133 |
 | **Other high-value tech** | 44 |
-| **ByteDance / TikTok** (separate) | 548 |
-| Other companies | 3174 |
+| **ByteDance / TikTok** (separate) | 547 |
+| Other companies | 3177 |
 
 ### Big Tech & Frontier AI
 
@@ -123,7 +123,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 ## ByteDance / TikTok
 
-<details><summary><b>548 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>547 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
@@ -140,13 +140,13 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-09 | **TikTok** | [Machine Learning Engineer - Multiple Positions](https://lifeattiktok.com/search/7716707959732881669) | $171414 - $316800 per year | San Jose, CA | ❔ | ❔ Review | — |
 | 2026-12-09 | **TikTok** | [Algorithm Engineer - Multiple Positions](https://lifeattiktok.com/search/7716723516015823157) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
 
-_Showing 12 of 548 active roles. Use the Job Radar for all roles._
+_Showing 12 of 547 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4229 active roles**. Featured groups account for **507** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4231 active roles**. Featured groups account for **507** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
