@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-17** · Open roles: **4279**
+> Last automated update: **2026-12-17** · Open roles: **4282**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,21 +18,21 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 315 |
+| **Big Tech & Frontier AI** | 318 |
 | **AI Infra / Systems** | 22 |
 | **Quant / HFT** | 136 |
 | **Other high-value tech** | 49 |
-| **ByteDance / TikTok** (separate) | 546 |
-| Other companies | 3211 |
+| **ByteDance / TikTok** (separate) | 545 |
+| Other companies | 3212 |
 
 ### Big Tech & Frontier AI
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
+| 2026-12-17 | **NVIDIA** | [Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027](https://jobright.ai/jobs/info/6b22603b665b591caac39aea) | $165K/yr - $312K/yr | Santa Clara, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-17 | **NVIDIA** | [Research Scientist - Autonomous Systems and Physical AI Research - PhD New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) | Not listed | Santa Clara, CA / US, CA, Santa Clara | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-17 | **Amazon** | [Data Scientist II - AMZ10618354](https://account.amazon.jobs/jobs/10631091/apply) | Not listed | Arlington, Virginia, USA | ❔ | ❔ Review | — |
 | 2026-12-17 | **Apple** | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Not listed | Cupertino, CA | ❔ | ❔ Review | — |
-| 2026-12-16 | **NVIDIA** | [Research Scientist New Grad - Autonomous Systems and Physical AI Research](https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Research-Scientist--Autonomous-Systems-and-Physical-AI-Research---PhD-New-College-Grad-2027_JR2031336-1) | Not listed | Canada +2 | ❔ | ✅ Confirmed | — |
 | 2026-12-16 | **Amazon** | [Applied Scientist](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) | Not listed | Boston, MA +5 | ❔ | ❔ Review | — |
 | 2026-12-16 | **Meta** | [Software Engineer - Product](https://www.metacareers.com/jobs/1412629094407475) | Not listed | New York City, NY | ❔ | ❔ Review | — |
 | 2026-12-15 | **Google** | [Research Engineer - Polaris](https://www.google.com/about/careers/applications/jobs/results/93417524359504582) | $147000 - $210000 | Mountain View, CA | ❔ | ❔ Review | — |
@@ -122,11 +122,11 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 ## ByteDance / TikTok
 
-<details><summary><b>546 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>545 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
-| 2026-12-17 | **TikTok** | [Research Engineer Graduate (Privacy Innovation Lab) - 2027 Start (PhD)](https://lifeattiktok.com/search/7720069798315804933) | $162000 - $387600 annually | San Jose, California, United States of America | ❔ | ◐ Likely | PhD only |
+| 2026-12-17 | **TikTok** | [Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933) | $162000 - $387600 annually | San Jose, CA / San Jose, California, United States of America | ❔ | ◐ Likely | PhD only |
 | 2026-12-15 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b21357c1622c669628f870a) | $162K/yr - $317K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-14 | **ByteDance** | [Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start](https://jobright.ai/jobs/info/6b1fc7d2b85f755e2216c030) | $218K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-12 | **ByteDance** | [Research Scientist Graduate - AI-Native Database Systems](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | $162000 - $316800 annually | San Jose, CA | ❔ | ◐ Likely | — |
@@ -139,13 +139,13 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-09 | **ByteDance** | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://zapply.jobs/l/d/bytedance-7717151597931776309?s=gh-new-grad-software-engineering-jobs-2027) | Not listed | Seattle, Washington | ❔ | ◐ Likely | — |
 | 2026-12-09 | **TikTok** | [Machine Learning Engineer - Multiple Positions](https://lifeattiktok.com/search/7716707959732881669) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
 
-_Showing 12 of 546 active roles. Use the Job Radar for all roles._
+_Showing 12 of 545 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4279 active roles**. Featured groups account for **522** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4282 active roles**. Featured groups account for **525** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 

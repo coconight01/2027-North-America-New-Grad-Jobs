@@ -8062,7 +8062,7 @@
     "salary_max_annual": "196000",
     "reject_reason": "senior-level title: Senior",
     "source_fetched": true,
-    "checked_at": "2026-12-09",
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://boards.greenhouse.io/andurilindustries/jobs/5171141007?gh_jid=5171141007": {
@@ -8206,7 +8206,7 @@
     "salary_max_annual": "194000",
     "reject_reason": "senior-level title: Senior",
     "source_fetched": true,
-    "checked_at": "2026-12-09",
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://boards.greenhouse.io/andurilindustries/jobs/5201494007?gh_jid=5201494007": {
@@ -36810,8 +36810,8 @@
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6a7ae184b17cba5690368479": {
-    "ng_confidence": "Likely",
-    "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "posting says New Grad",
     "experience_requirement": "",
     "citizenship_required": "Unknown",
     "sponsorship": "Unknown",
@@ -36821,7 +36821,7 @@
     "salary_min_annual": "154000",
     "salary_max_annual": "301000",
     "reject_reason": "",
-    "source_fetched": false,
+    "source_fetched": true,
     "checked_at": "2026-12-17",
     "parser_version": 4
   },
@@ -41494,7 +41494,7 @@
     "salary_max_annual": 123000,
     "reject_reason": "citizenship/security-clearance requirement",
     "source_fetched": true,
-    "checked_at": "2026-12-06",
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6a95fac0cabc9f6703e1b565": {
@@ -41574,7 +41574,7 @@
     "salary_max_annual": 149000,
     "reject_reason": "citizenship/security-clearance requirement",
     "source_fetched": true,
-    "checked_at": "2026-11-04",
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6a9624594c22023a079385e1": {
@@ -53546,8 +53546,8 @@
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6abc38ee7119e56191cec261": {
-    "ng_confidence": "Uncertain",
-    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "posting says New Grad",
     "experience_requirement": "",
     "citizenship_required": "Unknown",
     "sponsorship": "Unknown",
@@ -53557,7 +53557,7 @@
     "salary_min_annual": "75000",
     "salary_max_annual": "130000",
     "reject_reason": "",
-    "source_fetched": false,
+    "source_fetched": true,
     "checked_at": "2026-12-17",
     "parser_version": 4
   },
@@ -56630,7 +56630,7 @@
     "salary_max_annual": 90000,
     "reject_reason": "no sponsorship",
     "source_fetched": true,
-    "checked_at": "2026-11-26",
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6acf8e70c9f40bec907fcb3d": {
@@ -63337,6 +63337,22 @@
     "checked_at": "2026-12-10",
     "parser_version": 4
   },
+  "https://jobright.ai/jobs/info/6b04c0cf7fd2e33bde09717d": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "Yes",
+    "salary": "$98K/yr - $98K/yr",
+    "salary_min_annual": 98000,
+    "salary_max_annual": 98000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
+    "parser_version": 4
+  },
   "https://jobright.ai/jobs/info/6b04cb9013646880439e58b5": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "posting says New Grad",
@@ -65014,7 +65030,7 @@
     "salary_max_annual": 98800,
     "reject_reason": "no sponsorship",
     "source_fetched": true,
-    "checked_at": "2026-12-10",
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6b1837f22577beec1bc1495c": {
@@ -65175,6 +65191,38 @@
     "reject_reason": "",
     "source_fetched": true,
     "checked_at": "2026-12-10",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1b05d7e958dcd034886ae2": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
+    "phd_required": "No",
+    "salary": "$76K/yr - $114K/yr",
+    "salary_min_annual": 76000,
+    "salary_max_annual": 114000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b1b067f8a4d453428afeff6": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "posting says New Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$68K/yr - $93K/yr",
+    "salary_min_annual": 68000,
+    "salary_max_annual": 93000,
+    "reject_reason": "maximum stated annual salary below $100k",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6b1b08c133da2cbc90ec4f05": {
@@ -65577,6 +65625,54 @@
     "checked_at": "2026-12-16",
     "parser_version": 4
   },
+  "https://jobright.ai/jobs/info/6b22603b665b591caac39aea": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "$165K/yr - $312K/yr",
+    "salary_min_annual": 165000,
+    "salary_max_annual": 312000,
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b23113e93b485be543442f4": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "$165K/yr - $312K/yr",
+    "salary_min_annual": 165000,
+    "salary_max_annual": 312000,
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b23114493b485be543442f9": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "$165K/yr - $312K/yr",
+    "salary_min_annual": 165000,
+    "salary_max_annual": 312000,
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
+    "parser_version": 4
+  },
   "https://jobright.ai/jobs/info/6b232324714c4b0694cf2595": {
     "ng_confidence": "Likely",
     "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
@@ -65621,6 +65717,22 @@
     "salary_min_annual": 100000,
     "salary_max_annual": 130000,
     "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b23cbe8155d4348d2e2a10f": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$76K/yr - $94K/yr",
+    "salary_min_annual": 76000,
+    "salary_max_annual": 94000,
+    "reject_reason": "maximum stated annual salary below $100k",
     "source_fetched": true,
     "checked_at": "2026-12-17",
     "parser_version": 4
@@ -69829,6 +69941,22 @@
     "reject_reason": "",
     "source_fetched": false,
     "checked_at": "2026-12-15",
+    "parser_version": 4
+  },
+  "https://jobs.ashbyhq.com/mistral.ai/992cfe47-486d-419d-8e73-baf78b34e48d/application?embed=true": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://jobs.ashbyhq.com/miter/f4567649-a0eb-445d-bd00-a0673a26ec6d": {
@@ -107471,6 +107599,22 @@
     "checked_at": "2026-12-11",
     "parser_version": 4
   },
+  "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-data-science-jobs-2027": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says University Graduate",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-17",
+    "parser_version": 4
+  },
   "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173582?s=gh-new-grad-jobs-2027": {
     "ng_confidence": "Confirmed",
     "ng_evidence": "title says University Graduate",
@@ -107549,6 +107693,22 @@
     "reject_reason": "",
     "source_fetched": false,
     "checked_at": "2026-12-03",
+    "parser_version": 4
+  },
+  "https://zapply.jobs/l/d/workday-adobe-external-experienced-R173591?s=gh-new-grad-jobs-2027": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says University Graduate",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-17",
     "parser_version": 4
   },
   "https://zapply.jobs/l/d/workday-aero-external-R016630?s=gh-new-grad-software-engineering-jobs-2027": {
