@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-17** · Open roles: **4198**
+> Last automated update: **2026-12-17** · Open roles: **4319**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,27 +18,26 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 314 |
-| **AI Infra / Systems** | 22 |
-| **Quant / HFT** | 133 |
-| **Other high-value tech** | 48 |
-| **ByteDance / TikTok** (separate) | 472 |
-| Other companies | 3209 |
+| **Big Tech & Frontier AI** | 323 |
+| **AI Infra / Systems** | 23 |
+| **Quant / HFT** | 138 |
+| **Other high-value tech** | 49 |
+| **ByteDance / TikTok** (separate) | 544 |
+| Other companies | 3242 |
 
 ### Big Tech & Frontier AI
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
-| 2026-12-17 | **NVIDIA** | [Research Scientist, Autonomous Systems and Physical AI Research - PhD New College Grad 2027](https://jobright.ai/jobs/info/6b22603b665b591caac39aea) | $165K/yr - $312K/yr | Santa Clara, CA, United States | ❔ | ✅ Confirmed | PhD only |
-| 2026-12-17 | **NVIDIA** | [Research Scientist, LLM and Foundation Model - PhD New College Grad 2027](https://jobright.ai/jobs/info/6b23114493b485be543442f9) | $165K/yr - $312K/yr | Santa Clara, CA, United States | ❔ | ✅ Confirmed | PhD only |
-| 2026-12-17 | **Google LLC** | [AI/ML Research Engineer — Build Next-Gen Systems / 2027](https://www.jobleads.com/us/job/ai-ml-research-engineer-build-next-gen-systems-2027--mountain-view--e12040f841d197c1b5dfb9ce3ccf304e0) | Not listed | Mountain View, CA | ❔ | ❔ Review | — |
+| 2026-12-17 | **NVIDIA** | [Software Verification Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b2439b8426e365208324f9b) | $109K/yr - $214K/yr | Westford, MA, United States | ❔ | ✅ Confirmed | — |
+| 2026-12-17 | **NVIDIA** | [Software Verification Engineer - New College Grad 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031657?s=gh-new-grad-jobs-2027) | Not listed | US, MA, Westford | ❔ | ✅ Confirmed | — |
+| 2026-12-17 | **Amazon** | [Data Scientist II](https://account.amazon.jobs/jobs/10631566/apply) | Not listed | Arlington, Virginia, USA | ❔ | ❔ Review | — |
 | 2026-12-17 | **Amazon** | [Data Scientist II - AMZ10618354](https://account.amazon.jobs/jobs/10631091/apply) | Not listed | Arlington, Virginia, USA | ❔ | ❔ Review | — |
 | 2026-12-17 | **Apple** | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Not listed | Cupertino, CA | ❔ | ❔ Review | — |
+| 2026-12-17 | **Google LLC** | [AI/ML Research Engineer — Build Next-Gen Systems / 2027](https://www.jobleads.com/us/job/ai-ml-research-engineer-build-next-gen-systems-2027--mountain-view--e12040f841d197c1b5dfb9ce3ccf304e0) | Not listed | Mountain View, CA | ❔ | ❔ Review | — |
 | 2026-12-16 | **Meta** | [Software Engineer - Product](https://www.metacareers.com/jobs/1412629094407475) | Not listed | New York City, NY | ❔ | ❔ Review | — |
-| 2026-12-16 | **Amazon** | [Applied Scientist](https://amazon.jobs/en/jobs/10630464/applied-scientist-amazon-cryptographic-libraries-amazon-cryptographic-libraries) | Not listed | Boston, MA +5 | ❔ | ❔ Review | — |
+| 2026-12-15 | **Google** | [Research Engineer - Polaris](https://www.google.com/about/careers/applications/jobs/results/93417524359504582) | $147000 - $210000 | Mountain View, CA | ❔ | ❔ Review | — |
 | 2026-12-15 | **Apple** | [Embedded Systems Engineer](https://jobs.apple.com/en-us/details/200698884-0157) | $153k/yr | Austin, TX | ❔ | ❔ Review | — |
-| 2026-12-11 | **Google LLC** | [PhD AI/ML Software Engineer - Early Career (2027 Start)](https://www.jobleads.com/us/job/phd-ai-ml-software-engineer-early-career-2027-start--new-york--e31392d2d2a10bcc84ae665c94730316c) | Not listed | New York, NY | ❔ | ✅ Confirmed | — |
-| 2026-12-11 | **Anthropic** | [Anthropic Fellows Program, The Anthropic Institute (Economics & Policy)](https://www.daybook.com/job/anthropic-fellows-program-the-anthropic-institute-economics-policy-QxATNzKAvfLCWyeFC) | Not listed | United States | ❔ | ❔ Review | — |
 | 2026-12-11 | **Meta** | [Software Engineer - Machine Learning](https://www.metacareers.com/jobs/1411980221041400) | Not listed | Seattle, WA | ❔ | ❔ Review | — |
 | 2026-12-11 | **Microsoft** | [Software Engineer - Engineering Operations](https://apply.careers.microsoft.com/careers/job/1970393557113270) | $168k/yr | Atlanta, GA | ❔ | ❔ Review | — |
 | 2026-12-11 | **Microsoft** | [AI Model Security Researcher](https://apply.careers.microsoft.com/careers/job/1970393557109488) | $168k/yr | Redmond, WA | ❔ | ❔ Review | — |
@@ -61,6 +60,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-10-27 | **CoreWeave** | [Software Engineer - Inference](https://coreweave.com/careers/job?4703438006=&board=coreweave&gh_jid=4703438006) | Not listed | Bellevue, WA +2 | ❔ | ❔ Review | — |
 | 2026-10-23 | **Scale AI** | [Machine Learning Research Scientist, ...](https://job-boards.greenhouse.io/scaleai/jobs/4728014005) | $165,600 - $207,000 | San Francisco, CA | ❔ | ❔ Review | — |
 | 2026-10-23 | **CoreWeave** | [Software and AI Engineer](https://coreweave.com/careers/job?4720302006=&board=coreweave&gh_jid=4720302006) | Not listed | Sunnyvale, CA / Bellevue, WA / Dallas, TX | ❔ | ❔ Review | — |
+| 2026-10-03 | **Cerebras** | [AI Inference Core - Software Integration Engineer](https://jobs.ashbyhq.com/cerebras/90879967-1071-4d05-9180-6e18023ed887) | Unknown | Sunnyvale, CA; Toronto, ON | ❔ | ❔ Review | — |
 | 2026-09-23 | **Scale AI** | [Software Engineer, Public Sector - New Grad](https://job-boards.greenhouse.io/scaleai/jobs/4736426005) | $124,000–$162,000 | San Francisco, CA | ❔ | ✅ Confirmed | — |
 | 2026-08-30 | **Together AI** | [GTM Data Analytics Engineer](https://job-boards.greenhouse.io/togetherai/jobs/5223190007) | $ 120K - $150K | San Francisco, CA | ❔ | ❔ Review | — |
 | 2026-08-20 | **Crusoe** | [Software Engineer I - Network](https://jobs.ashbyhq.com/crusoe/9a5223c4-9eb7-4fdb-b97c-f43525df35ed) | Not listed | San Francisco, CA +1 | ❔ | ✅ Confirmed | — |
@@ -112,40 +112,40 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-04 | **Coinbase** | [Software Engineer](https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792) | Not listed | Remote - USA | ❔ | ❔ Review | — |
 | 2026-12-03 | **Reddit** | [Machine Learning Engineer](https://job-boards.greenhouse.io/reddit/jobs/8433778) | $216,700.00 - $303,400.00 | San Francisco, CA | ❔ | ❔ Review | — |
 | 2026-11-11 | **Pinterest** | [New Grad 2027: Machine Learning Engineer (Master's)](https://go.vansh.nyc/1uk) | $146,000—$196,000 | San Francisco, CA +3 | ❔ | ✅ Confirmed | — |
-| 2026-11-11 | **Stripe** | [Software Engineer, New Grad](https://stripe.com/careers/listing/software-engineer-new-grad/8128744) | $122,100–$134,400 | Seattle, WA (+2 others) | ❔ | ✅ Confirmed | — |
 | 2026-11-04 | **LinkedIn** | [Data Scientist](https://jobs.smartrecruiters.com/LinkedIn3/744000159509679) | $101,000 to 167,000 | Mountain View, CA | ❔ | ❔ Review | — |
 | 2026-10-22 | **Palantir** | [Forward Deployed Software Engineer, New Grad - Warp Speed](https://jobs.lever.co/palantir/66b495eb-aaf9-4bf9-a759-41854534add7) | $135,000–$145,000/year | New York, NY | ❔ | ✅ Confirmed | — |
 | 2026-10-19 | **Palantir** | [Software Engineer - New Grad - Query Engines](https://jobs.lever.co/palantir/90329118-d9b7-4b96-acdf-13377e3196ac) | $145,000–$155,000/year | New York City, NY | ❔ | ✅ Confirmed | — |
-| 2026-10-02 | **Pinterest** | [PhD University Grad Data Scientist 2027 (USA)](https://www.pinterestcareers.com/jobs?gh_jid=8157351) | $147,000—$194,000 | San Francisco, CA, US +3 | ❔ | ✅ Confirmed | — |
+| 2026-10-02 | **Pinterest** | [Master's University Grad Machine Learning Engineer 2027 (USA) · 2027](https://www.pinterestcareers.com/jobs?gh_jid=8140219) | Not listed | San Francisco, CA, US, Palo Alto, CA, US +2 | ❔ | ✅ Confirmed | — |
 | 2026-09-23 | **Figma** | [Early Career, Product Designer (2027)](https://zapply.jobs/l/d/greenhouse-figma-6180053004?s=gh-new-grad-jobs-2027) | Not listed | San Francisco, CA • New York, NY | ❔ | ✅ Confirmed | — |
+| 2026-09-01 | **Stripe** | [Software Engineer - New Grad](https://stripe.com/jobs/search?gh_jid=8128744) | $122,100–$134,400 | San Francisco, CA | ❔ | ✅ Confirmed | — |
 | 2026-07-31 | **Discord** | [Software Engineer - Developer Success](https://job-boards.greenhouse.io/discord/jobs/8609250002) | $160,000–$180,000 | San Francisco, CA | ❔ | ❔ Review | — |
 
 ## ByteDance / TikTok
 
-<details><summary><b>472 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>544 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
-| 2026-12-17 | **TikTok Inc.** | [Multi-Cloud CDN Data Platform Engineer Graduate (CDN Platform) - 2027 Start](https://careers.rhsmith.umd.edu/jobs/tiktok-inc-multi-cloud-cdn-data-platform-engineer-graduate-cdn-platform-2027-start-3) | $121600 – $243200 annually | United States | ❔ | ❔ Review | — |
-| 2026-12-17 | **TikTok Inc.** | [Software Engineer Graduate (AML-Engine-Forge Platform) - 2027 Start](https://career.babson.edu/jobs/tiktok-inc-software-engineer-graduate-aml-engine-forge-platform-2027-start) | $128000 – $256000 annually | United States | ❔ | ❔ Review | — |
+| 2026-12-17 | **TikTok** | [Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933) | $162000 - $387600 annually | San Jose, CA / San Jose, California, United States of America | ❔ | ◐ Likely | PhD only |
 | 2026-12-15 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b21357c1622c669628f870a) | $162K/yr - $317K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-14 | **ByteDance** | [Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start](https://jobright.ai/jobs/info/6b1fc7d2b85f755e2216c030) | $218K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | — |
+| 2026-12-12 | **ByteDance** | [Research Scientist Graduate - AI-Native Database Systems](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | $162000 - $316800 annually | San Jose, CA | ❔ | ◐ Likely | — |
 | 2026-12-12 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://zapply.jobs/l/d/bytedance-7709968441256888629?s=gh-new-grad-jobs-2027) | Not listed | San Jose, California | ❔ | ◐ Likely | PhD only |
 | 2026-12-11 | **ByteDance** | [Research Scientist, AI Factory - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://jobright.ai/jobs/info/6ad8eb5454bbabbab0709fa1) | $218K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-11 | **TikTok Inc.** | [Software Engineer Graduate (AI Infra Compute) - 2027 Start](https://app.joinhandshake.com/public/jobs/11469478) | Not listed | Seattle, WA | ❔ | ❔ Review | — |
 | 2026-12-10 | **TikTok** | [Data Engineer - Multiple Positions](https://lifeattiktok.com/search/7716973657507203381) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
+| 2026-12-09 | **ByteDance** | [Research Scientist New Grad - Multiple Teams](https://jobs.bytedance.com/en/position/7716613823698241797/detail) | $162000 - $387600 annually | San Jose, CA | ❔ | ✅ Confirmed | — |
 | 2026-12-09 | **ByteDance** | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://zapply.jobs/l/d/bytedance-7717152533458979125?s=gh-new-grad-software-engineering-jobs-2027) | Not listed | San Jose, California | ❔ | ◐ Likely | — |
 | 2026-12-09 | **ByteDance** | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://zapply.jobs/l/d/bytedance-7717151597931776309?s=gh-new-grad-software-engineering-jobs-2027) | Not listed | Seattle, Washington | ❔ | ◐ Likely | — |
 | 2026-12-09 | **TikTok** | [Machine Learning Engineer - Multiple Positions](https://lifeattiktok.com/search/7716707959732881669) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
-| 2026-12-09 | **TikTok** | [Algorithm Engineer - Multiple Positions](https://lifeattiktok.com/search/7716723516015823157) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
 
-_Showing 12 of 472 active roles. Use the Job Radar for all roles._
+_Showing 12 of 544 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4198 active roles**. Featured groups account for **517** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4319 active roles**. Featured groups account for **533** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 

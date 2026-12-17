@@ -26,15 +26,16 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 587,
-    "new_job_candidates": 124,
-    "high_potential_title_candidates": 576
+    "priority_company_candidates": 596,
+    "new_job_candidates": 144,
+    "high_potential_title_candidates": 578
   },
   "veto_counts": {
-    "non-full-time program title": 3,
-    "explicit 2026-only title": 1
+    "explicit 2026-only title": 5,
+    "pure hardware role": 1,
+    "non-full-time program title": 9
   },
-  "exact_tracked_jobs_removed": 3,
+  "exact_tracked_jobs_removed": 16,
   "candidates": [
     {
       "machine_rank": 1,
@@ -63,6 +64,31 @@
     },
     {
       "machine_rank": 2,
+      "machine_score": 98,
+      "machine_tier": "Top",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: GPU communication / performance, systems scheduling / planning; skills: Python, PyTorch, Kubernetes; role shape: entry-level ML role",
+      "company_priority": "",
+      "company": "Infosys",
+      "role": "GenAI Engineer",
+      "category": "Other",
+      "location": "Charlotte, NC, Dallas, TX, Houston, TX, Raleigh, NC, Richardson, TX",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-17",
+      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
+      "official_source": false,
+      "url": "https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25633&siteid=5439&pagetype=jobdetails&jobid=2255350",
+      "jd_excerpt": "GenAI Engineer | Infosys Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously. We are not using any statistic cookies. https://sjobs.brassring.com/tgnewui/search/home/homewithpreload?partnerid=25633&siteid=5439&pagetype=jobdetails&jobid=2255350 Skip to main content Loading We're sorry, this link is no longer valid. Close Your session has expired due to inactivity. Close the session expired notification {{bellNumber}} notifications and messages {{bellNumber}} new notifications or messages ❮ ❯ {{welcomeTitle.replace('[FIRSTNAME]',( !(ProfileDetails.PreferredName == '' || ProfileDetails.PreferredName == null) ? ProfileDetails.PreferredName : (ProfileDetails.FirstName!=null?ProfileDetails.FirstName:\"\"))).replace('[LASTNAME]',(ProfileDetails.LastName!=null?ProfileDetails.LastName:\"\"))}} {{nonLoggedInWelcomeTitle}} Welcome {{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? Back Save this search {{refineResultsText}} Clear Jobs Map {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} matched for resume {{selectedResume}} List Layout Card Layout Table Layout {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : {{op}} None Location Criterion : {{op}} None {{ dynamicStrings.Lbl_RefineSearch.replace('[jobcount]', JobListCount) }} {{tgSettings.SortTextLabel}} {{option.LocalizedString}} Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading Jump to selected job details Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Close Return to selected search result Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Recommended Jobs for You Featured Job Allows Referral View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Quick Apply Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs Featured Job Allows Referral GenAI Engineer | Infosys Quick Apply Close {{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? Back Save this search {{refineResultsText}} Clear Jobs Map {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} and matched for resume {{selectedResume}} List Layout Card Layout Table Layout {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : {{op}} None Location Criterion : {{op}} None {{dynamicStrings.Lbl_RefineSearch.replace('[jobcount]',JobListCount)}} {{tgSettings.SortTextLabel}} {{option.LocalizedString}} Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Back You have already applied for this job. Check application status Check you",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 3,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: production LLM agents / tools, systems scheduling / planning; skills: C++, Python, Linux, Networking; role shape: entry-level ML role; $200k+ stated ceiling",
@@ -87,7 +113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 3,
+      "machine_rank": 4,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -112,7 +138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 4,
+      "machine_rank": 5,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Kubernetes; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -137,7 +163,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 5,
+      "machine_rank": 6,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, distributed training / parallelism; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -162,7 +188,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 6,
+      "machine_rank": 7,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; new-grad: likely",
@@ -187,7 +213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 7,
+      "machine_rank": 8,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: LLM inference / serving, profiling / performance modeling; skills: Python, Linux, Networking, Kubernetes; role shape: systems/performance role",
@@ -212,7 +238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 8,
+      "machine_rank": 9,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; role shape: early-career SWE",
@@ -237,7 +263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 9,
+      "machine_rank": 10,
       "machine_score": 95,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Tier A watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
@@ -262,7 +288,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 10,
+      "machine_rank": 11,
       "machine_score": 94,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: Linux, Networking; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -287,7 +313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 11,
+      "machine_rank": 12,
       "machine_score": 92,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; resume overlap: GPU communication / performance, production LLM agents / tools; skills: C++, Python, CUDA, Compilers; role shape: systems/performance role; new-grad: confirmed; PhD requirement penalty",
@@ -312,7 +338,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 12,
+      "machine_rank": 13,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -337,7 +363,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 13,
+      "machine_rank": 14,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -362,7 +388,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 14,
+      "machine_rank": 15,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -382,31 +408,6 @@
       "official_source": false,
       "url": "http://metecs.applytojob.com/apply/WykvenszhG/Junior-Simulation-Software-Engineer",
       "jd_excerpt": "Junior Simulation Software Engineer - METECS - Career Page Skip To Job Description View All Jobs View Our Website Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Junior Simulation Software Engineer Houston, TX Full Time Entry Level Share METECS is seeking an entry-level Simulation Software Engineer to support NASA’s simulation efforts as part of the Robotics, Simulations, and Graphics Support (RSGS) team. This role is ideal for candidates with a strong foundation in computer science and software engineering who are interested in applying those skills to challenging problems in aerospace, robotics, human spaceflight, and physics-based simulation. In this role, you will contribute to the design, development, integration, testing, and maintenance of high-fidelity simulation software that supports engineering analysis across a wide range of human spaceflight programs, including the International Space Station (ISS), Orion, Moon Base, Space Reactor-1 Freedom (SR-1), Human Landing System (HLS), and other advanced exploration initiatives. Projects may include development and enhancement of core dynamics and simulation tools, investigations of crew member stability in lunar and microgravity environments, lunar vehicle simulations, and support of ISS training simulation systems. Successful candidates will be active contributors to a modern software development environment. Responsibilities include implementing and maintaining features from Git-managed work items, participating in peer code reviews, contributing to automated testing efforts, and helping maintain and improve continuous integration and deployment (CI/CD) pipelines. Candidates should be comfortable working within large, collaborative codebases and applying software engineering best practices to ensure reliability, maintainability, and performance. Simulation development at METECS is a highly multidisciplinary effort, requiring close collaboration with experts in software engineering, physics, robotics, biomechanics, computer graphics, and aerospace systems. You will work alongside NASA engineers and mission stakeholders to develop simulation capabilities that are accurate, robust, and relevant to real-world mission scenarios. Required Qualifications: Bachelor’s degree in Computer Science, Aerospace Engineering, Physics, or a related field. Experience in simulations, software development, or a related technical field. Proficiency in C++. Experience working in Linux-based environments. Familiarity with Git for version control. Strong communication skills and a collaborative mindset. Familiarity with scripting languages such as Python. Solid foundation in physics and mathematics. Ability to work independently while contributing to a team-oriented environment. Desired Qualifications: Exposure to AI/ML concepts and applications. Understanding of the software development life cycle (SDLC). Experience with CI/CD pipelines and automated testing. Familiarity with the Trick simulation framework. Unity, Unreal Engine, EDGE or similar graphics engines. Citizenship or lawful permanent resident required due to federal position. About METECS: We are a high-performance team providing advanced engineering, software, and analysis solutions for human space flight and terrestrial applications. We develop and integrate custom software for NASA and other government and commercial customers utilizing a wide variety of in-house, commercial, and open-source technologies. Our specialties include robotics automation, embedded systems, hardware/software integration, multibody dynamics simulations, immersive computer graphics, XR systems and advanced web-based tools. METECS is an Equal Opportunity Employer, including veterans and individuals with disabilities. Share Apply Apply for this position Required * First Name * Last Name * Email Address * Phone * Address * Resume * We've received your resume. Click here to update it. Attach resume or Paste resume Attach resume as .pdf, .doc, .docx, .odt, .txt, or .rtf (limit 5MB) or Paste resume Paste your resume here or Attach resume file Desired salary Are you a US citizen or lawful permanent resident (green card holder)? * -- No answer -- YES NO Date available to start? * What's your Bachelor's GPA (or your current GPA if you're still in undergrad)? * -- No answer -- >=3.7 3.4-3.6 3.0-3.3 2.5-3.0 <2.5 I don't have an undergraduate degree This is an on-site role in the Clear Lake area (20 miles south of Houston). Would you plan to commute or relocate to the Clear Lake area? * -- No answer -- Commute Relocate Why do you think you would be a good fit for this position? Is there anything else we should know? (Please limit your response to 80 words or less.) Are you currently employed? * -- No answer -- YES NO Reason for leaving (or considering to leave) most recent/current employer. * Reason for leaving second most recent employer. * How much do/would you enjoy ",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 15,
-      "machine_score": 85,
-      "machine_tier": "Strong",
-      "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, profiling / performance modeling; skills: C++, Python, CUDA, PyTorch; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
-      "company_priority": "Tier A",
-      "company": "NVIDIA",
-      "role": "Research Scientist, Robotics Research -  PhD New College Grad 2027",
-      "category": "Other",
-      "location": "Seattle, WA, United States",
-      "salary": "$165K/yr - $312K/yr",
-      "salary_max_annual": 312000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New College Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "Yes",
-      "posted_date": "2026-12-17",
-      "source": "GitHub:jobright-ai/2026-Engineering-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6b23113e93b485be543442f4",
-      "jd_excerpt": "Research Scientist, Robotics Research -  PhD New College Grad 2027 @ NVIDIA | Jobright.ai SIGN IN JOIN NOW Research Scientist, Robotics Research -  PhD New College Grad 2027 jobs in United States Overview Company Apply on Employer Site APPLY NOW NVIDIA · 6 hours ago Research Scientist, Robotics Research -  PhD New College Grad 2027 Seattle, WA Full-time Onsite New Grad $165K/yr - $312K/yr NVIDIA is hiring a PhD new college graduate Research Scientist for its Seattle Robotics Lab. The role develops and integrates robotics research for manipulation and loco-manipulation, contributes to publications and collaborative research, and transfers research into NVIDIA products. Artificial Intelligence (AI) Transportation Cloud Computing Embedded Software Gaming Hardware Quantum Computing Semiconductor Software AI Infrastructure Autonomous Vehicles Embedded Systems Foundational AI Growth Opportunities H1B Sponsor Likely Responsibilities Developing algorithms, models, and methods for robotic manipulation and loco-manipulation, for industrial, scientific, and household applications Integrating these methods into real-world robotic manipulation systems, including those consisting of collaborative robot arms, industrial robot arms, mobile manipulators, humanoids, and dexterous hands Contributing to multi-person research projects that require a diverse set of skills across the robotics and machine learning stack Engaging with the academic community through high-impact publications, conferences, workshops, and code releases Collaborating with product managers and engineering teams to transfer your research into NVIDIA products that deliver immediate real-world impact Mentoring interns joining NVIDIA during their PhD programs Qualification Python PyTorch JAX ROS ROS2 Isaac Sim Isaac Lab MuJoCo AI Agents for Robotics Development and Deployment Robotics Manipulation C++ CUDA Warp Required Completing a PhD in Robotics, Machine Learning, Computer Science, Electrical Engineering, Mechanical Engineering, or a related field (or equivalent experience) A strong research track record, with work published in top robotics and AI conferences and journals such as RSS, CoRL, ICRA, IROS, IJRR, T-RO, NeurIPS, ICML, ICLR, CVPR, ICCV, and ECCV Exceptional programming skills in Python, as well as proficiency in modern deep learning frameworks (PyTorch or JAX), robotics frameworks (ROS or ROS2), and physics simulation frameworks (Isaac Sim/Lab or MuJoCo) Exceptional proficiency in using AI agents for high-accuracy, high-efficiency robotics development and deployment, including implementation, debugging, validation, automated research workflows, and robot control through generated code (e.g., code-as-policies) Exceptional communication, collaboration, and interpersonal skills, with significant experience working on teams Comfort in working through the complexities of simulation and real-world robotics, including debugging physics simulators and renderers under rapid development; selecting, setting up, maintaining, and enhancing complex robotics hardware; debugging real-world communication systems; and designing robust workflows for model training and evaluation Preferred Familiarity with C++, CUDA, and Warp is a plus Benefits Eligible for equity Company NVIDIA Glassdoor 4.5 Accelerated computing platforms for AI and compute-intensive workloads. Founded in 1993 Santa Clara, California, USA 10001+ employees https://www.nvidia.com H1B Sponsorship NVIDIA has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 89 % Represents job field similar to this job Engineering and Development Management and Executive Product Management Marketing Sales Accounting and Finance Customer Service and Support Creatives and Design Human Resources Arts and Entertainment Legal and Compliance Trends of Total Sponsorships *2026 ( 2427 ) 2025 ( 1865 ) 2024 ( 1352 ) 2023 ( 975 ) 2022 ( 835 ) 2021 ( 601 ) 2020 ( 529 ) Funding Current Stage Public Company Total Funding $29.09B Key Investors ARPA-E ARK Investment Management SoftBank Vision Fund 2026-06-15 Post Ipo Debt· $25B 2023-05-09 Grant· $5M 2022-08-09 Post Ipo Equity· $65M Leadership Team Colette Kress CEO (Interim); EVP/CFO Jensen Huang Founder and CEO Recent News Level Up Coding If the AI Bubble Pops, the Debt Decides Who Survives 2026-12-17 PYMNTS.com AI Deals Give Wall Street a Record $4.9 Trillion Year 2026-12-17 Investing.com Trading Day: Stocks bounce back, dollar surges 2026-12-17 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Python PyTorch JAX ROS ROS2 Optimize my Resume Get Referral Via linkedIn FREE 3× Higher Response via Email Outreach Y Yilin W. Research",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -590,6 +591,31 @@
       "machine_rank": 23,
       "machine_score": 78,
       "machine_tier": "Strong",
+      "machine_reason": "Tier A watchlist; best track: Distributed / Systems; skills: C++, Python, Linux, Networking; new-grad: confirmed; $200k+ stated ceiling",
+      "company_priority": "Tier A",
+      "company": "NVIDIA",
+      "role": "Software Verification Engineer - New College Grad 2027",
+      "category": "Hardware Engineering",
+      "location": "Westford, MA, United States",
+      "salary": "$109K/yr - $214K/yr",
+      "salary_max_annual": 214000,
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says New College Grad",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-17",
+      "source": "GitHub:jobright-ai/2026-Software-Engineer-New-Grad:README.md",
+      "official_source": false,
+      "url": "https://jobright.ai/jobs/info/6b2439b8426e365208324f9b",
+      "jd_excerpt": "Software Verification Engineer - New College Grad 2027 @ NVIDIA | Jobright.ai SIGN IN JOIN NOW Software Verification Engineer - New College Grad 2027 jobs in United States Overview Company Apply on Employer Site APPLY NOW NVIDIA · 6 days ago Software Verification Engineer - New College Grad 2027 Westford, MA Full-time Onsite New Grad $109K/yr - $214K/yr NVIDIA is hiring a new college graduate Software Verification Engineer for its BlueField SmartNIC OS and software stack team. The role develops and executes automated and manual verification tests for BlueField SoC and Data Processing Unit software, investigates failures, and improves verification infrastructure and product quality. Artificial Intelligence (AI) Transportation Cloud Computing Embedded Software Gaming Hardware Quantum Computing Semiconductor Software AI Infrastructure Autonomous Vehicles Embedded Systems Foundational AI Growth Opportunities H1B Sponsor Likely Responsibilities Develop an understanding of BlueField SoC architecture, build, and implementation while contributing to verification strategies, test coverage, and product quality Collaborate with expert engineers to define, document, and complete comprehensive verification plans for BlueField SoC platform functionality Build, develop, and complete automated and manual test cases to validate system functionality, reliability, and stability Contribute to the development, maintenance, and improvement of verification infrastructure, automation frameworks, and regression test suites Analyze test results, investigate failures, reproduce issues, and assist in identifying root causes across hardware, firmware, and software components Document defects, communicate findings, and collaborate with cross-functional engineering teams to drive issues to resolution Participate in Agile development processes, including daily stand-ups, sprint planning, reviews, and retrospectives Continuously develop technical expertise in new technologies, system architecture, and verification methodologies Qualification Python C/C++ Bash Linux Computer Architecture Operating Systems Virtualization Software Verification Test Automation Embedded Systems Git IP Networking Required Bachelor's degree or equivalent practical experience in Computer Engineering, Electrical Engineering, Computer Science, or a related technical field Strong programming fundamentals, including object-oriented programming, data structures, and problem-solving techniques as well as analytical and debugging skills Applied programming or scripting skills in Python, Bash, C/C++, or other applicable programming languages developed through coursework, internships, or personal projects Basic understanding of computer architecture, operating systems, IP networking, and virtualization technologies, familiarity with Linux operating systems and command-line environments Familiarity with software development lifecycles, testing methodologies, and fundamental verification concepts Self-motivated with a strong desire to learn, explore new technologies, and take ownership of technical assignments Preferred Verified experience in preparing test plans, test cases, or automated testing approaches through academic projects, internships, or personal projects Familiarity with embedded systems, SoC architecture, firmware, or hardware-software interactions Knowledge of networking, storage, virtualization, or system-level performance testing Familiarity with Git, CI/CD pipelines, and Agile development methodologies Benefits Eligible for equity Company NVIDIA Glassdoor 4.5 Accelerated computing platforms for AI and compute-intensive workloads. Founded in 1993 Santa Clara, California, USA 10001+ employees https://www.nvidia.com H1B Sponsorship NVIDIA has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 89 % Represents job field similar to this job Engineering and Development Management and Executive Product Management Marketing Sales Accounting and Finance Customer Service and Support Creatives and Design Human Resources Arts and Entertainment Legal and Compliance Trends of Total Sponsorships *2026 ( 2427 ) 2025 ( 1865 ) 2024 ( 1352 ) 2023 ( 975 ) 2022 ( 835 ) 2021 ( 601 ) 2020 ( 529 ) Funding Current Stage Public Company Total Funding $29.09B Key Investors ARPA-E ARK Investment Management SoftBank Vision Fund 2026-06-15 Post Ipo Debt· $25B 2023-05-09 Grant· $5M 2022-08-09 Post Ipo Equity· $65M Leadership Team Colette Kress CEO (Interim); EVP/CFO Jensen Huang Founder and CEO Recent News Level Up Coding If the AI Bubble Pops, the Debt Decides Who Survives 2026-12-17 PYMNTS.com AI Deals Give Wall Street a Record $4.9 Trillion Year 2026-12-17 Investing.com Trading Day: Stocks bounce back, dollar surges 2026-12-17 Company data ",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 24,
+      "machine_score": 78,
+      "machine_tier": "Strong",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role; new-grad: likely",
       "company_priority": "",
       "company": "VA",
@@ -607,31 +633,6 @@
       "official_source": false,
       "url": "https://vitaverstaffing.catsone.com/careers/5543-General/jobs/16881383",
       "jd_excerpt": "Junior AI Engineer  (onsite) Visit our website Register with us Vitaver and Associates, Inc. View all jobs Junior AI Engineer  (onsite) Austin, TX 15067 – Junior AI Engineer (Onsite) – Austin, TX Start Date: ASAP Type: Contract: Temporary Project Estimated Duration: 12+ months with possible extensions Work Setting: Onsite: 100% of the time at the Client’s site. No telecommuting or remote work. This is a non-negotiable requirement from the client. Only candidates able to relocate as required should apply to avoid removal from future consideration. Our client is filling this contract position exclusively through approved staffing partners, so this opportunity is not available by applying directly with the client. If you’re interested, we’d be happy to represent you throughout the hiring process. Required: Availability to work 100% of the time at the Client’s site in Austin, TX (required); Experience with Python or other relevant programming languages; Experience with software development fundamentals; Experience with artificial intelligence and generative AI concepts Bachelor’s degree in Computer Science; Preferred: Experience with generative AI tools such as ChatGPT, Claude, Microsoft Copilot, or Gemini; Experience developing AI applications through academic, internship, or personal projects; Experience with prompt engineering and LLM APIs; Experience with AI agents, agentic workflows, or retrieval-augmented generation (RAG); Experience with workflow automation tools such as Microsoft Power Automate or n8n; Experience with machine learning frameworks, cloud platforms, or AI development libraries; Responsibilities include but are not limited to the following: Assist with the design, development, and implementation of AI-powered applications and automation solutions; Identify opportunities to use AI to improve business processes and reduce manual work; Develop and test AI tools, intelligent assistants, chatbots, and automated workflows; Work with large language models (LLMs), generative AI tools, and APIs; Develop prototypes and proof-of-concept solutions; Collaborate with technical teams and business stakeholders to understand requirements; Test, troubleshoot, and document AI solutions. Apply Now Share This Job Powered by",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 24,
-      "machine_score": 75,
-      "machine_tier": "Strong",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Linux; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Gramian Consulting Group",
-      "role": "Software Engineers & Code Owners - AI Code Licensing Program",
-      "category": "Infrastructure / Systems",
-      "location": "Canada",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says Entry level",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-17",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://builtintoronto.com/job/software-engineers-code-owners-ai-code-licensing-program/12775924",
-      "jd_excerpt": "Software Engineers & Code Owners - AI Code Licensing Program - Gramian Consulting Group | Built In Toronto Toronto Global Tech Hub BuiltIn.com is the global destination for tech professionals. builtin.com Popular Tech Hubs United States Austin Boston Chicago Colorado Los Angeles New York City Seattle San Francisco Australia Sydney Melbourne Canada Calgary Montreal Ottawa Quebec Toronto Vancouver India Bengaluru Chennai Delhi Hyderabad Kolkata Mumbai Pune Ireland Dublin Singapore Singapore United Kingdom London Cambridge Manchester Birmingham Bristol Industries Aerospace & Defense Construction & Trades Energy & Utilities Healthcare Hospitality Life Sciences Manufacturing Retail Transportation Companies Jobs Articles View All Jobs Join Log In For Employers Hire on Built In Post a Job Gramian Consulting Group Jobs Software Engineers & Code Owners - AI Code Licensing Program Gramian Consulting Group Software Engineers & Code Owners - AI Code Licensing Program Posted 14 Days Ago Remote Hiring Remotely in Canada Entry level Remote Hiring Remotely in Canada Entry level License existing privately owned software repositories for AI training and research. Applicants must provide substantial, functional, human-written applications or systems with ownership rights, private development history, and repository access for evaluation. Priority areas include legacy systems, modern web technologies, and game development. No new development is required, and compensation is based on code and Git history token valuations. The summary above was generated by AI Software Engineers & Code Owners – AI Code Licensing Program About the Opportunity Gramian is participating in an exclusive, invite-only code licensing program with a leading AI lab. The program allows software developers, engineers, and organizations to earn compensation by licensing existing software repositories for AI training and research purposes. This is a non-exclusive licensing opportunity , meaning code owners retain their intellectual property and can continue using, maintaining, selling, or licensing their software elsewhere. Priority Technologies We are looking for high-quality, complete software projects, particularly in: Legacy Systems (Highest Priority): COBOL, Fortran, JCL — ideally 10,000+ lines of production code from banking, insurance, or scientific systems. Retired systems are welcome. Modern Development: Kotlin, OCaml, TypeScript, React, Next.js. Game Development: Three.js, React Three Fiber, WebGL, Godot 4, Unity C#, Unreal C++, Phaser 3. Compensation & Timeline Valuation: $100/M of tokens of code and $40/M tokens of Git history (offline script available so you can run evaluations without entering the program) No new development required — license your existing code. Payments expected: Before Christmas 2026, or by January 21, 2027, if QA is delayed. Future cohorts: Potential additional opportunities starting January 2027. Requirements Private codebases only: Code must never have been publicly available, including on GitHub, GitLab, npm, or PyPI. Human-written code: AI-generated code is not accepted. Projects developed before 2025 are preferred; newer projects require additional verification. Code ownership: Applicants must own the code or have full licensing rights. Client-owned projects require written authorization. Substantial, functional projects: Complete applications, SaaS platforms, backends, internal tools, or production systems. No basic templates, forks, WordPress projects, or code snippets. Git history: Repositories should include original commit history, ideally with multiple contributors, pull requests, code reviews, issues, and tests. Repository access: Code should be accessible directly through GitHub, GitLab, or Bitbucket for evaluation. Bonus: Supporting project documentation, tickets, and development records may provide additional licensing opportunities. Read Full Description Similar Jobs Dropbox Chief Of Staff An Hour Ago Remote Canada Expert/Leader Expert/Leader Artificial Intelligence • Cloud • Consumer Web • Productivity • Software • App development • Data Privacy Partner with the CTO as a strategic advisor, leading cross-functional initiatives, executive planning, decision follow-through, metrics reviews, budgeting, communications, organizational planning, and incident coordination. The role aligns Engineering, Security, Product, Finance, People, Legal, and Communications priorities; translates data into recommendations; supports AI productivity efforts; prepares executive and Board materials; and represents the CTO in leadership forums. Top Skills: Ai Tools Infrastructure Platforms SaaS CrowdStrike Technical Lead 5 Hours Ago Remote or Hybrid 6 Locations Expert/Leader Expert/Leader Cloud • Computer Vision • Information Technology • Sales • Security • Cybersecurity Leads the design and development of proactive Threat Emulation and Exposure Management capabilities. The role focuses on vulnerability management, red teaming, secu",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -788,81 +789,6 @@
     },
     {
       "machine_rank": 31,
-      "machine_score": 72,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Square Point Capital",
-      "role": "Graduate Software Developer",
-      "category": "Quantitative Finance",
-      "location": "United States",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Graduate Software",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-17",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://talents.vaia.com/companies/square-point-capital/graduate-software-developer-235823339",
-      "jd_excerpt": "Graduate Software Developer at Square Point Capital | Apply now! â Vaia â Talents Everything for your career Saved 0 Find a job Graduate Software Developer Start your application â Back to jobs Share Copy link Share via Email Share via LinkedIn Share via WhatsApp S Square Point Capital â Graduate Software Developer Full-Time On-site Start your application Job details Graduate Software Developer Job type Full-Time Workplace On-site Start your application View job description Job description Open Opportunities Our team-focused culture brings together exceptional talent in various technical disciplines and empowers everyone to perform in a truly outstanding way. Corporate Accountant Jersey, Montreal, Warsaw Apply Corporate Accounts Payable Finance Analyst Montreal, Warsaw Apply Corporate Assistant Controller - Broker Dealer London, New York, Montreal, Warsaw Apply Corporate Assistant Controller â CLO Products London, New York Apply Corporate Assistant Controller - Management Company London, Montreal, Jersey, Warsaw Apply Corporate Communications Associate London, New York Apply Investment Desk Quant Analyst London, Madrid, Montreal, Bangalore, Singapore, Hong Kong, Warsaw Apply Corporate Finance Analyst â General Ledger Bangalore Apply Corporate Financial Data Analyst Montreal, Bangalore, Warsaw Apply Investment Financial Research Analyst Bangalore Apply Corporate FP&A Manager Montreal, Bangalore, Warsaw Apply Investment Graduate Quant Developer London, Montreal, Singapore Apply Technology Graduate Software Developer London, Montreal, Singapore Apply Technology Graduate Trading Applications Specialist London, Montreal, New York, Houston, Hong Kong Apply Corporate Head of HR AMER New York Apply Investment High-Touch Execution Strategist London Apply Corporate HR Systems Associate - Workday Bangalore Apply Corporate Human Resources Manager London Apply Corporate Human Resources Manager Geneva Apply Corporate Human Resources Manager Singapore, Hong Kong Apply Technology Identity and Access Management (IAM) Engineer London Apply Technology Infrastructure Developer London, New York Apply Investment Intern Quant Researcher London, Paris, New York, Singapore, Hong Kong Apply Technology Intern Software Developer - London - 2027 London Apply Technology Intern Software Developer - Montreal - 2027 Montreal Apply Technology Intern Software Developer - Singapore - 2027 Singapore Apply Investment Junior Commodities Fundamental Analyst Geneva, London, Paris, Singapore Apply Investment Junior Credit Fundamental Research Analyst London, New York, Paris Apply Technology Junior Desktop Support Analyst London and Singapore Apply Investment Junior Discretionary Trader London Apply Technology Junior Platform Specialist Montreal, London, Singapore, Warsaw, Houston Apply Investment Junior Quant Developer London, Montreal, Singapore Apply Investment Junior Quant Researcher London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore Apply Investment Junior Quant Researcher - ML Alpha Research London, New York, Singapore, Boston, Paris, Zug, Geneva, Hong Kong, Bangalore Apply Investment Junior Risk Manager New York, London Apply Technology Junior Software Developer (C++) London, Montreal, Singapore Apply Technology Junior Software Developer - Front-end London, Montreal Apply Technology Junior Software Developer (KDB+/Q) London, Montreal, Singapore Apply Technology Junior Software Developer (Python) London, Montreal, Singapore Apply Technology Junior SRE New York, London, Singapore Apply Technology Junior UX/UI Engineer London Apply Corporate Learning & Development Coordinator London Apply Technology Network Specialist - Core Montreal, London, New York Apply Technology Network Specialist - Reliability Montreal, New York Apply Technology Network Specialist - Security Montreal, New York, Singapore Apply Technology Network Specialist - ULL Montreal, London, New York Apply Corporate Operations Analyst Bangalore Apply Corporate Operations Intern (Fall) Montreal Apply Technology Platform Application Specialist Montreal, New York, Houston, Boston, Singapore, Hong Kong, London Apply Technology Platform Compute Specialist Montreal, New York, London, Singapore, Bangalore Apply Technology Platform Specialist - PLS Montreal, London, New York, Bangalore, Singapore Apply Technology Platform Specialist - Windows and Virtualization Montreal & Houston Apply Technology Platform ULL - Colo - Reliability London, Montreal, New York, Singapore Apply Technology Platform ULL - Colo - Strategic Montreal, London, New York Apply Investment Quant Developer (KDB) London, Montreal, Singapore, Honk Kong Apply Investment Quant Developer (Python) London, Montreal, Warsaw, Hong Kong, Singapore, Madrid, Houston, Bangalore Apply Investment Quantitative Researcher - Convertible Bonds New York Apply Investment Quantitative Researcher - Data Science New York Apply Investment Quantitative Researcher - Systematic Macro New York Apply Investment Qua",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 32,
-      "machine_score": 67,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; role shape: early-career SWE; downrank: generic CRUD/backend; new-grad: confirmed",
-      "company_priority": "",
-      "company": "GuruLink",
-      "role": "Full-Stack Software Engineer – New Grad 2027",
-      "category": "Infrastructure / Systems",
-      "location": "Canada",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-17",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://www.gurulink.com/talent/browsejobs/JobID=7921",
-      "jd_excerpt": "Full-Stack Software Engineer &#8211; New Grad 2027 | GuruLink Jobs Full-Stack Software Engineer &#8211; New Grad 2027 <img src=\"https://app.gurulink.ca/img/gl_logo_112x112.jpg\" border=\"0\"><br><br><b>Location:</b> Toronto, Ontario - Canada<br><b>Job Type:</b> Permanent<br><br><b>Description:</b><p>A venture-backed, fast-growing software company is building an R&D platform for scientists and engineers developing physical products, including advanced materials and industrial formulations. The platform helps teams run, track, and learn from experiments. The technical work involves modeling data with real-world uncertainty, units, provenance, and changing scientific context, making it meaningfully different from conventional business software.<br><br>The engineering team works in an agent-forward environment. AI agents already support a significant portion of day-to-day code changes, with engineers closely reviewing the work. Much of the team&#8217;s focus is on designing, improving, and maintaining the systems and guardrails that guide AI-assisted development, rather than hand-writing every line of code. New graduates are introduced to this way of working from day one. No previous experience with AI-assisted development is required, but curiosity and a willingness to learn are important.<br><br>The company is opening a new engineering hub in Toronto and is hiring its first group of Toronto-based new graduates. As a Full-Stack Software Engineer, you will build the web application scientists use to upload, manage, and analyze experimental data. The role is approximately split between front-end and back-end development on a platform used by large enterprise customers. This is an in-person position based in the company&#8217;s Toronto office, five days per week, with a 2027 start date. There may be some flexibility for exceptional candidates.<br><br>We're also open to hiring new grads for Technical Product Management and DevOps Engineering roles on the same Toronto team, with the same in-office setup and 2027 start:<br><br>- Technical Product Manager: An engineering-first product role for someone who still wants to code. You'll own a high weekly volume of well-scoped tickets, each with an implementation plan, and write code on the same web platform and stack as the engineering team. Best suited to strong coders with 2+ software co-ops who also bring sharp communication and business sense.<br><br>- DevOps / Deployment Engineer: Deploy the company's web platform into enterprise customers' cloud environments, work directly with customer IT teams, and build internal deployment automation. Best suited to those with backend, cloud or infrastructure co-op experience and exposure to AWS, GCP or Azure, containers and CI/CD.</p><br><b>Must Have skills:</b><p>- Graduating in 2027 from the University of Waterloo or University of Toronto (Computer Science, Software/Computer Engineering, or a closely related program)<br>- Strong, relevant co-op or internship experience in software development<br>- Solid computer science and software engineering fundamentals<br>- Comfort with modern JavaScript/TypeScript practices<br>- Genuine interest in building data-analysis-driven interfaces and in working within an AI-assisted engineering workflow.</p><br><b>Nice to have skills:</b><p>- Familiarity with React and ES6 <br>- Familiarity with SQL databases, including query performance optimization<br>- Experience with Python (Flask) and Postgres<br>- Comfort working with AI coding tools.</p><br><br> Browse all jobs",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 33,
-      "machine_score": 65,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Balyasny Asset Management",
-      "role": "Quantitative Researcher - Multi-Asset Arbitrage",
-      "category": "Quantitative Finance",
-      "location": "United States",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says graduating between",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-17",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://careerservices.fas.harvard.edu/jobs/balyasny-asset-management-quantitative-researcher-multi-asset-arbitrage",
-      "jd_excerpt": "Quantitative Researcher – Multi-Asset Arbitrage – Harvard FAS | Mignone Center for Career Success Harvard College drop-ins are paused and will resume virtually January 11-22, 2027. Skip to content Skip to AI Search Skip to main nav Search Keywords Log in Guests Crimson Careers Resources For Employers Crimson Careers Resources For Employers People We Serve Audiences Harvard College Harvard Kenneth C. Griffin Graduate School of Arts & Sciences Harvard Extension School Premed / Pre-Health Alumni Employers Families & Supporters Faculty & Staff Prospective Students Identities & Affinities BGLTQ+ First Generation / Low Income International Students Students of Color Students with Disabilities Undocumented Students Varsity Athletes Veterans Women Build Career Skills Explore Interests & Make Career Decisions Create a Resume/CV or Cover Letter Expand Your Network Engage with Employers Search for a Job / Internship Summer Experiences (College) January Experiences (College) Find & Apply for Summer Opportunities Funding Prepare for an Interview Negotiate an Offer Apply to Graduate or Professional School Access Resources AI for Professional Development and Exploration Discover Career Pathways Arts & Entertainment Business & Entrepreneurship Climate, Sustainability, Environment, Energy Government, Int’l Relations, Education, Law, Nonprofits Life Sciences & Health Technology & Engineering Still Exploring Events MCS Programs & Workshops MCS Career Fairs & Expos Employer & Graduate School Events All Calendar Events Talk to an Advisor Balyasny Asset Management Visit Website Quantitative Researcher – Multi-Asset Arbitrage Share This: Share Quantitative Researcher – Multi-Asset Arbitrage on Facebook Share Quantitative Researcher – Multi-Asset Arbitrage on LinkedIn Share Quantitative Researcher – Multi-Asset Arbitrage on X Copy Link Recruitment began on August 20, 2026 and the job listing Expires on December 31, 2026 Nationwide Internship Apply Now At BAM , our Researchers collaborate across all asset classes, delivering a wide range of quantitative practices from risk management, big data analysis, AI, LLM, and more. The models built by our QR teams power our quantitative strategies and enhance our investment process. As a QR Intern , you will go through a hands-on 10-week program designed to take your research abilities to the next level. You will have the opportunity to solve complex, real-world problems and make an impact by enhancing our investment and trading frameworks and strategies. Our program offers mentorship and collaboration with senior members of the team in addition to the opportunity to expand your network with the greater intern cohort. For this role, QR interns will be hired into one of our Multi-Asset Arbitrage teams. Multi Asset Arbitrage Research interns are tasked with building, supporting, and integrating globally accessible quant trading infrastructure and interacting with Portfolio Managers and Quant Researchers to build requisite toolkits. Qualifications: ·   Bachelor’s student graduating between Winter 2027 and Spring / Summer 2028 that is pursuing a degree in Mathematics, Statistics, Computer Science, or related quantitative field. ·   Programming proficiency in Python ·   Strong knowledge of probability and stats (ML/NLP) ·   Experience working with large, complex datasets and building predictive models ·   Prior independent research experience in a data-driven environment ·   Familiarity with language models such as BERT, GPT, and XLNet, and NLP related publications is a plus ·   Outstanding analytics skills and attention to detail ·   Ability to clearly communicate complex and technical subject matters ·   Pragmatic and have a can-do attitude in approaching real-world investment problems ·   Results driven mindset, ability to work in an ambiguous environment, and work collaboratively within a team environment Symplicity #328535 Apply Now Contact & Location Phone 617-495-2595 Email mcs@fas.harvard.edu Address Harvard University 54 Dunster Street Cambridge, MA 02138 MCS Hours M Monday 9:00 am - 5:00 pm T Tuesday 9:00 am - 5:00 pm W Wednesday 9:00 am - 5:00 pm TH Thursday 9:00 am - 5:00 pm F Friday 9:00 am - 5:00 pm Blogs | Employers | Events | Jobs | Resources | Videos | Meet the Team | Maps & Directions The Mignone Center for Career Success (MCS) is committed to ensuring access to a broad range of information and opportunities across all sectors. Our website contains external content that may be useful to our learners. The inclusion of external content does not necessarily constitute endorsement, recommendation, or agreement with the information. Give A Gift Harvard Faculty of Arts & Sciences Harvard FAS Mignone Center for Career Success Instagram YouTube Harvard University 54 Dunster Street Cambridge, MA 02138 617-495-2595 mcs@fas.harvard.edu Maps & Directions uConnect Privacy Policy | Terms of Service © 2026 President and Fellows of Harvard College",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 34,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
@@ -887,7 +813,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 35,
+      "machine_rank": 32,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -912,7 +838,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 36,
+      "machine_rank": 33,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -937,7 +863,57 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 37,
+      "machine_rank": 34,
+      "machine_score": 59,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Linux, Networking; downrank: security specialization",
+      "company_priority": "Tier B",
+      "company": "Anduril",
+      "role": "Associate Systems Security Engineer, Program Protection",
+      "category": "AI / Machine Learning",
+      "location": "Costa Mesa, California, United States",
+      "salary": "$117,000–$154,000",
+      "salary_max_annual": "154000",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-17",
+      "source": "Greenhouse:andurilindustries",
+      "official_source": true,
+      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5330155007?gh_jid=5330155007",
+      "jd_excerpt": "page_title tags.new Associate Systems Security Engineer, Program Protection Costa Mesa, California, United States Apply Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st century’s most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Anduril’s family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. ABOUT THE TEAM At Anduril, we are developing cutting-edge artificial intelligence systems, command and control platforms, and autonomous systems across the air, land, maritime, and space domains. The Systems Security Engineering team takes a mission-focused, threat-informed approach to Anti-Tamper (AT) and Program Protection to ensure the survivability and resilience of Anduril’s next-generation technology. As an Associate Systems Security Engineer, you will work alongside senior engineers to embed security into the core design of our products from day one. You will have a hands-on contributor mindset, bridging the gap between hardware, firmware, software, and systems engineering. This role offers an accelerated path to learning how to defend advanced autonomous systems against reverse engineering and exploitation across the entire product lifecycle—from early concept through operational deployment. WHAT YOU’LL DO Assist in identifying Critical Program Information (CPI) across autonomous platforms in air, land, maritime, and space domains. Support the design, implementation, and lab testing of Anti-Tamper mitigations built to deter, detect, delay, and react to physical and logical reverse-engineering attempts. Contribute technical inputs, analyses, and documentation toward Anti-Tamper Plans and Program Protection Implementation Plans (PPIP). Collaborate with multi-disciplinary hardware, electrical, RF, and software teams to translate system security requirements into actionable engineering designs. Develop internal tools, automated test scripts, and test benches to support security demonstrations, vulnerability assessments, and customer evaluations. Conduct trade studies and threat analyses balancing system security posture against performance, cost, and SWaP-C (Size, Weight, Power, and Cost). Support the preparation of technical artifacts and presentations for major program milestones (e.g., SRR, PDR, CDR, TRR). REQUIRED QUALIFICATIONS Must be pursuing or have recently completed a bachelor’s or master’s degree in Computer Engineering, Electrical Engineering, Computer Science, Systems Engineering, Cybersecurity, or a related technical discipline. Able to start full-time in 2027. Strong technical fundamentals in computer architecture, embedded systems, or hardware/software interfaces. Demonstrated passion for security, reverse engineering concepts, or hardware/embedded hacking through coursework, personal projects, research, or CTF competitions. Excellent written and verbal communication skills, with the ability to articulate technical security concepts clearly. Thrives in a fast-paced, high-ownership, and collaborative engineering culture. Must be a U.S. Person due to required access to U.S. export-controlled information; must possess or be eligible to obtain and maintain a U.S. Secret clearance, with future eligibility for Top Secret and Special Access Programs (SAP). PREFERRED QUALIFICATIONS Academic, project, or internship experience in embedded systems security, FPGA security, microelectronics, or hardware-based root-of-trust solutions. Familiarity with foundational cryptographic concepts, key management architectures, and secure boot chains. Hands-on experience with hardware lab equipment (e.g., oscilloscopes, logic analyzers, multimeters) or hardware debug interfaces (JTAG, SWD, UART, SPI, I2C). Proficiency in C/C++, Python, or Bash for scripting, testing, and tool development. Experience working with embedded Linux or Real-Time Operating Systems (RTOS). Familiarity with Model-Based Systems Engineering (MBSE) concepts or tools such as No Magic Cameo. Active U.S. Secret or Top Secret security clearance. US Salary Range $117,000 - $154,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, An",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 35,
+      "machine_score": 65,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-10",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10624863/apply",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 36,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -962,7 +938,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 38,
+      "machine_rank": 37,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -987,32 +963,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 39,
-      "machine_score": 60,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-10",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.amazon.jobs/jobs/10624863/apply",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 40,
+      "machine_rank": 38,
       "machine_score": 71,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; new-grad: confirmed; $200k+ stated ceiling",
@@ -1037,7 +988,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 41,
+      "machine_rank": 39,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python, PyTorch; role shape: early-career SWE; new-grad: confirmed",
@@ -1062,32 +1013,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 42,
-      "machine_score": 65,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Networking; role shape: systems/performance role",
-      "company_priority": "Tier B",
-      "company": "Anduril",
-      "role": "EMC Systems Engineer, Air Dominance and Strike",
-      "category": "Infrastructure / Systems",
-      "location": "Costa Mesa, California, United States",
-      "salary": "$132,000–$175,000",
-      "salary_max_annual": "175000",
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-11-20",
-      "source": "Greenhouse:andurilindustries",
-      "official_source": true,
-      "url": "https://boards.greenhouse.io/andurilindustries/jobs/5303884007?gh_jid=5303884007",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 43,
+      "machine_rank": 40,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role, entry-level ML role",
@@ -1112,7 +1038,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 44,
+      "machine_rank": 41,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1137,7 +1063,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 45,
+      "machine_rank": 42,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1162,7 +1088,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 46,
+      "machine_rank": 43,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -1187,7 +1113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 47,
+      "machine_rank": 44,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1212,7 +1138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 48,
+      "machine_rank": 45,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1237,7 +1163,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 49,
+      "machine_rank": 46,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1262,7 +1188,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 50,
+      "machine_rank": 47,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1287,7 +1213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 51,
+      "machine_rank": 48,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1312,7 +1238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 52,
+      "machine_rank": 49,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1337,7 +1263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 53,
+      "machine_rank": 50,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; resume overlap: systems scheduling / planning; new-grad: confirmed; $200k+ stated ceiling",
@@ -1362,7 +1288,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 54,
+      "machine_rank": 51,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1387,7 +1313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 55,
+      "machine_rank": 52,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; resume overlap: production LLM agents / tools; role shape: systems/performance role",
@@ -1412,7 +1338,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 56,
+      "machine_rank": 53,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1437,7 +1363,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 57,
+      "machine_rank": 54,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1462,7 +1388,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 58,
+      "machine_rank": 55,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1487,7 +1413,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 59,
+      "machine_rank": 56,
       "machine_score": 73,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, PyTorch; role shape: entry-level ML role; new-grad: confirmed",
@@ -1512,7 +1438,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 60,
+      "machine_rank": 57,
       "machine_score": 72,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role; new-grad: confirmed",
@@ -1537,7 +1463,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 61,
+      "machine_rank": 58,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Compilers; role shape: early-career SWE; new-grad: confirmed",
@@ -1562,7 +1488,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 62,
+      "machine_rank": 59,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1587,7 +1513,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 63,
+      "machine_rank": 60,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1612,7 +1538,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 64,
+      "machine_rank": 61,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1637,7 +1563,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 65,
+      "machine_rank": 62,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1662,7 +1588,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 66,
+      "machine_rank": 63,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Linux, Distributed Systems; new-grad: confirmed",
@@ -1687,7 +1613,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 67,
+      "machine_rank": 64,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1712,7 +1638,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 68,
+      "machine_rank": 65,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -1737,7 +1663,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 69,
+      "machine_rank": 66,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -1762,7 +1688,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 70,
+      "machine_rank": 67,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python",
@@ -1787,7 +1713,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 71,
+      "machine_rank": 68,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1812,7 +1738,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 72,
+      "machine_rank": 69,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1837,7 +1763,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 73,
+      "machine_rank": 70,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1862,7 +1788,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 74,
+      "machine_rank": 71,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1887,7 +1813,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 75,
+      "machine_rank": 72,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Performance / Runtime; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1912,7 +1838,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 76,
+      "machine_rank": 73,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1937,7 +1863,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 77,
+      "machine_rank": 74,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed",
@@ -1962,7 +1888,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 78,
+      "machine_rank": 75,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Performance / Runtime; skills: Python, Linux, Compilers; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1987,7 +1913,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 79,
+      "machine_rank": 76,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; new-grad: confirmed",
@@ -2012,7 +1938,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 80,
+      "machine_rank": 77,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -2037,7 +1963,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 81,
+      "machine_rank": 78,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, Linux; role shape: entry-level ML role",
@@ -2062,7 +1988,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 82,
+      "machine_rank": 79,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -2087,7 +2013,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 83,
+      "machine_rank": 80,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: systems/performance role; PhD requirement penalty; $200k+ stated ceiling",
@@ -2112,7 +2038,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 84,
+      "machine_rank": 81,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux, Distributed Systems, Networking; new-grad: confirmed",
@@ -2137,7 +2063,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 85,
+      "machine_rank": 82,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2162,7 +2088,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 86,
+      "machine_rank": 83,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2187,7 +2113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 87,
+      "machine_rank": 84,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
@@ -2212,7 +2138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 88,
+      "machine_rank": 85,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -2237,7 +2163,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 89,
+      "machine_rank": 86,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2262,7 +2188,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 90,
+      "machine_rank": 87,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2287,7 +2213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 91,
+      "machine_rank": 88,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: likely; $200k+ stated ceiling",
@@ -2312,7 +2238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 92,
+      "machine_rank": 89,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role",
@@ -2337,7 +2263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 93,
+      "machine_rank": 90,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: ML Systems / LLM Infrastructure; resume overlap: LLM inference / serving; role shape: entry-level ML role",
@@ -2362,7 +2288,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 94,
+      "machine_rank": 91,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -2387,7 +2313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 95,
+      "machine_rank": 92,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role; new-grad: confirmed",
@@ -2412,7 +2338,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 96,
+      "machine_rank": 93,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -2431,6 +2357,81 @@
       "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
       "url": "https://apply.workable.com/bask-health-1/j/B5B71C8A22",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 94,
+      "machine_score": 62,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
+      "company_priority": "",
+      "company": "Guidewire",
+      "role": "Junior AI Engineer- Applied AI",
+      "category": "AI / Machine Learning",
+      "location": "Remote - USA",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Likely",
+      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-10-22",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---Remote/Junior-AI-Engineer--Applied-AI_JR_15319-1",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 95,
+      "machine_score": 62,
+      "machine_tier": "Consider",
+      "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; skills: Python; role shape: systems/performance role, entry-level ML role",
+      "company_priority": "",
+      "company": "Amira Learning",
+      "role": "Machine Learning Engineer / AI Systems Engineer",
+      "category": "AI / Machine Learning",
+      "location": "Remote - Texas, USA",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-08-06",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://job-boards.greenhouse.io/amiralearning/jobs/4333066009",
+      "jd_excerpt": "",
+      "application_match": "Company-only possible",
+      "application_note": "⚠ Possible prior application at this company; verify the applicant portal before applying.",
+      "review_status": "Needs semantic review + application check"
+    },
+    {
+      "machine_rank": 96,
+      "machine_score": 61,
+      "machine_tier": "Consider",
+      "machine_reason": "Quant watchlist; best track: Distributed / Systems; role shape: systems/performance role; new-grad: confirmed",
+      "company_priority": "Quant",
+      "company": "Jump Trading",
+      "role": "Campus Systems Engineer (Full-Time)",
+      "category": "Infrastructure / Systems",
+      "location": "Chicago",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "posting says New Grad",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-11-13",
+      "source": "GitHub:quant-scraper/Quant-Internships-New-Grad-2027:README.md",
+      "official_source": false,
+      "url": "https://www.jumptrading.com/hr/job?gh_jid=8008112",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
