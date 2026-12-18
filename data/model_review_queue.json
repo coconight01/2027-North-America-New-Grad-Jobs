@@ -26,34 +26,38 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 594,
-    "new_job_candidates": 143,
-    "high_potential_title_candidates": 580
+    "priority_company_candidates": 604,
+    "new_job_candidates": 163,
+    "high_potential_title_candidates": 582
   },
-  "veto_counts": {},
-  "exact_tracked_jobs_removed": 0,
+  "veto_counts": {
+    "explicit 2026-only title": 5,
+    "pure hardware role": 1,
+    "non-full-time program title": 9
+  },
+  "exact_tracked_jobs_removed": 15,
   "candidates": [
     {
       "machine_rank": 1,
-      "machine_score": 99,
+      "machine_score": 90,
       "machine_tier": "Top",
-      "machine_reason": "best track: Distributed / Systems; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python, Linux, Distributed Systems, PyTorch; new-grad: confirmed; $200k+ stated ceiling",
-      "company_priority": "",
-      "company": "IBM",
-      "role": "Data Scientist & AI ELH - RTP 2027",
+      "machine_reason": "Tier A watchlist; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; role shape: entry-level ML role",
+      "company_priority": "Tier A",
+      "company": "Anthropic",
+      "role": "Associate Applied AI, Rotational Program",
       "category": "AI / Machine Learning",
-      "location": "North Carolina",
-      "salary": "$150,000.00\n            -\n            $250,000.00",
-      "salary_max_annual": 250000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says Entry level",
+      "location": "San Francisco, CA",
+      "salary": "$190,000–$190,000",
+      "salary_max_annual": "190000",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-17",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": false,
-      "url": "https://www.linkedin.com/jobs/view/data-scientist-ai-elh-rtp-2027-at-ibm-4499988669",
-      "jd_excerpt": "Data Scientist & AI ELH - RTP 2027 at IBM — Triangle, NC | LinkedIn Jobs Skip to main content LinkedIn Data Scientist & AI ELH - RTP 2027 in Des Moines, IA Expand search This button displays the currently selected search type. When expanded it provides a list of search options that will switch the search inputs to match the current selection. Jobs People Learning Clear text Clear text Clear text Clear text Clear text Sign in Join now Data Scientist & AI ELH - RTP 2027 IBM Triangle, NC Apply Join or sign in to find your next job Join to apply for the Data Scientist & AI ELH - RTP 2027 role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Data Scientist & AI ELH - RTP 2027 IBM Triangle, NC 3 days ago 183 applicants See who IBM has hired for this role Apply Join or sign in to find your next job Join to apply for the Data Scientist & AI ELH - RTP 2027 role at IBM Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Save Report this job Use AI to assess how you fit Get AI-powered advice on this job and more exclusive features. Am I a good fit for this job? Tailor my resume Sign in to access AI-powered advices Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to evaluate your skills Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . Sign in to tailor your resume Email or phone Password Show Forgot password? Sign in Sign in with Email or New to LinkedIn? Join now By clicking Continue to join or sign in, you agree to LinkedIn’s User Agreement , Privacy Policy , and Cookie Policy . IBM provided pay range This range is provided by IBM. Your actual pay will be based on your skills and experience — talk with your recruiter to learn more. Base pay range $88,800.00/yr - $133,200.00/yr Introduction At IBM, work is more than a job - it's a calling: To build. To design. To code. To consult. To think along with clients and sell. To make markets. To invent. To collaborate. Not just to do something better, but to attempt things you've never thought possible. Are you ready to lead in this new era of technology and solve some of the world's most challenging problems? If so, lets talk Your Role And Responsibilities We are seeking a motivated and technically skilled early-career professional to join our AI and Data Science development team. As a Junior Developer, you will contribute to the design, development, and implementation of AI solutions and look for ways to efficiently collect, clean, analyze, and visualize data to support business decisions that support real-world applications across enterprise systems. This role is ideal for someone with a strong foundation in machine learning and software engineering who is eager to grow in a collaborative, innovation-driven environment. You will work with Senior Developers to build models helping to create predictive models, generate insights and help optimize company performance Required Technical And Professional Expertise Proficiency in Python and experience with libraries such as NumPy, pandas, scikit-learn. Solid understanding of machine learning algorithms and model evaluation techniques. Experience with Git and collaborative development workflows. Ability to work with structured and unstructured data, including preprocessing and transformation. Familiarity with software engineering principles and debugging practices. Strong analytical and problem-solving skills. Preferred Technical And Professional Experience Experience with deep learning frameworks (e.g., PyTorch, TensorFlow, Keras). Exposure to model deployment using Docker, REST APIs, or cloud platforms (AWS, Azure, GCP). Understanding of MLOps tools and practices (e.g., MLflow, Kubeflow, CI/CD pipelines). Knowledge of distributed systems, storage architectures (e.g., IBM Storage Scale), and performance optimization. Familiarity with Linux environments and container orchestration (e.g., Kubernetes, OpenShift). Awareness of ethical AI principles, including fairness, transparency, and bias mitigation. Show more Show less Seniority level Entry level Employment type Full-time Industries IT Services and IT Consulting Referrals increase your chances of interviewing at IBM by 2x See who you know Get notified when a new job is posted. Set alert Sign in to set job alerts for “Data Scientist” roles. Email or phone Password Show Forgot password? Sign in ",
+      "posted_date": "2026-12-18",
+      "source": "Greenhouse:anthropic",
+      "official_source": true,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "jd_excerpt": "Job Application for Associate Applied AI, Rotational Program at Anthropic Back to jobs New Associate Applied AI, Rotational Program San Francisco, CA Apply About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role We’re looking for an Associate to join our Applied AI team in a rotational program designed to develop the next generation of technical leaders in AI solutions. This role combines deep technical work with customer engagement, positioning you to transition into Applied AI functions across customer segments after the program. Over 6 months, you’ll work across a variety of Applied AI segments and functions, gaining exposure to enterprise sales cycles, product development, and technical architecture while building solutions that directly impact how our customers deploy Claude. As an Associate, you’ll be a technical builder first – developing agents, creating Skills, designing internal assets, and working hands-on with Claude’s SDK and API. You’ll collaborate closely with Applied AI Architects, Account Executives, and Field Development Engineers on complex customer problems to support sales cycles. Key Responsibilities Build production-ready agents, Skills, and solutions using Claude’s SDK and API Develop scalable internal and customer-facing technical assets (code examples, architectures, integration patterns) Document and share best practices for LLM prompting, evaluation, agentic workflows, and architecture design Create demo environments and technical proof-of-concepts that showcase Claude’s capabilities Conduct technical discovery calls to understand customer requirements and development workflows Help customers design scalable architectures and develop evaluation frameworks for their AI implementations Provide technical troubleshooting and implementation support during customer evaluations Work alongside Solutions Architects and Product Engineers on complex technical requirements in sales cycles Partner with Field Development Engineers on post-deployment optimization and expansion opportunities Synthesize technical feedback from customer interactions to inform product roadmap Rotate through different Applied AI segments over the 6-month program, gaining exposure to various customer profiles and use cases Minimum qualifications Strong coding fundamentals with experience in Python, TypeScript/JavaScript, or similar languages Demonstrated ability to build functional applications, tools, or technical projects Experience with APIs, SDKs, and integration patterns Preferred qualifications 0- 2 years of experience of software engineering, technical consulting, or solutions architecture experience 0-2 years of customer-facing technical experience (sales engineering, technical support, consulting, teaching, or similar) Experience designing and building agents Understanding of software development workflows, architecture patterns, and developer productivity tools Comfort presenting technical concepts and adapting communication style for different audiences Strong problem-solving skills with ability to debug issues and troubleshoot technical challenges Self-starter mentality with bias toward action—you see problems and build solutions without waiting for direction Genuine enthusiasm for AI technology and eagerness to learn in a fast-paced environment Growth mindset with ability to take ownership of projects and drive them to completion Deadline to apply: January 3rd, 2027 The annual compensation range for this role is listed below. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $190,000 - $190,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or ",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -385,6 +389,31 @@
     },
     {
       "machine_rank": 15,
+      "machine_score": 85,
+      "machine_tier": "Strong",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Software Development Engineer, ROBOTICS, Early Career - 2027",
+      "category": "Software Engineering",
+      "location": "Toronto, ON",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-18",
+      "source": "GitHub:zapplyjobs/Canada-Jobs-2027:README.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/en/jobs/10633466/software-development-engineer-robotics-early-career-2027",
+      "jd_excerpt": "Software Development Engineer, ROBOTICS, Early Career - 2027 - Job ID: 10633466 | Amazon.jobs Skip to main content × Home Teams Locations Job categories My career My applications My profile Account security Settings Sign out Resources Accommodations Benefits Inclusive experiences How We Hire Leadership principles Working at Amazon FAQ Software Development Engineer, ROBOTICS, Early Career - 2027 Job ID: 10633466 | Amazon Development Centre Canada ULC Apply now Description Shape what comes next | Discover careers in Tech At Amazon, our tech isn't just a tool, it's your playground. Our engineers work on scalable systems, cloud services, and customer-facing products that operate at global scale. This is an environment where you learn by building. Whether you're creating cloud-native solutions, optimizing machine learning models, or building products that drive experiences for millions of customers around the globe, your work reaches the world, fast. You'll take ownership early, collaborate across teams and disciplines, and grow your skills as you tackle new problems. There's no single path forward here, with a chance to explore different directions and shape your journey as you go. This is where ambition meets opportunity and, where the impact of what you build helps define what comes next, for customers and for you. Do you want to solve real customer problems through innovative technology? Do you enjoy working on scalable services in a collaborative team environment? Do you want to see your code directly impact millions of customers worldwide? At Amazon, we hire the best minds in technology to innovate and build on behalf of our customers. Customer obsession is part of our company DNA, which has made us one of the world's most beloved brands. Our Software Development Engineers (SDEs) use modern technology to solve complex problems while seeing their work's impact first-hand. The challenges SDEs solve at Amazon are meaningful and influence millions of customers, sellers, and products globally. We seek individuals passionate about creating new products, features, and services while managing ambiguity in an environment where development cycles are measured in weeks, not years. At Amazon, we believe in ownership at every level. As an SDE-I, you'll own the entire lifecycle of your code - from design through deployment and ongoing operations. This ownership mindset, combined with our commitment to operational excellence, ensures we deliver the highest quality solutions for our customers. We're looking for curious minds who think big and want to define tomorrow's technology. At Amazon, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth. Key job responsibilities - Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward. - Design and develop scalable solutions using cloud-native architectures and microservices in a large distributed computing environment. - Participate in code reviews and contribute to technical documentation. - Build and maintain resilient distributed systems that are scalable, fault-tolerant, and cost-effective. - Leverage and contribute to the development of GenAI and AI-powered tools to enhance development productivity while staying current with emerging technologies. - Write clean, maintainable code following best practices and design patterns. - Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties. - Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues. - Design, develop and test software components that interact with fulfillment center technologies, such as robotics, material handling equipment, computer vision, and cloud services. About the team Explore Robotics Teams at Amazon At Amazon, robotics is where innovative research meets real-world deployment. There are many different specialized robotics teams, including the few highlighted below. Learn more about Robotics at Amazon here: https://www.amazon.science/research-areas/robotics Fulfillment Technologies and Robotics We build dynamic partnerships between people and intelligent machines. This intricate collaboration helps Amazon fulfill orders with unmatched accuracy. Working in symphony with our robotic technology, you’ll have the opportunity to extend your technical capabilities by working alongside some of the industry’s most advanced technologies. This includes our fleet of autonomous mobile robots, sophisticated control software, and technologies like language perception, machine learning, object recognition, and semantic understanding of commands. These technologies help us de",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 16,
       "machine_score": 82,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -409,7 +438,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 16,
+      "machine_rank": 17,
       "machine_score": 88,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: profiling / performance modeling; skills: Linux; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -434,7 +463,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 17,
+      "machine_rank": 18,
       "machine_score": 88,
       "machine_tier": "Top",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -459,7 +488,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 18,
+      "machine_rank": 19,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -484,7 +513,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 19,
+      "machine_rank": 20,
       "machine_score": 83,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python; new-grad: confirmed",
@@ -509,7 +538,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 20,
+      "machine_rank": 21,
       "machine_score": 82,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, profiling / performance modeling; skills: Python; new-grad: likely",
@@ -529,31 +558,6 @@
       "official_source": false,
       "url": "https://www.akunacapital.com/careers/job/8036541?gh_jid=8036541",
       "jd_excerpt": "Akuna Capital Analytics cookies We use analytics cookies to improve the site and a security cookie to protect it. Change your analytics choice anytime in Cookie Preferences. About cookies Accept Accept once Decline About cookies We use analytics cookies to improve the site. We never use them for advertising. A security cookie protects the site and runs whatever you choose. Accept Analytics on. We remember your choice for six months. Accept once Analytics for this visit only. We'll ask again next time. Decline No analytics for six months. The security cookie still runs. Change your choice anytime in Cookie Preferences. See our Privacy Policy . Back WHO WE ARE WHAT WE DO WORK WITH US EXPLORE CAREERS TECHNOLOGY TRADING QUANT OPERATIONS Akuna Capital is a leading proprietary trading firm specializing in options market making. WHAT WE DO → EXPERIENCED EARLY CAREERS INTERNSHIPS LIFE AT AKUNA OPTIONS 101 TALENT COMMUNITY We provide our employees with endless opportunities for individual growth and ownership. WORK WITH US → Who We Are What We Do What Akuna Does Technology Trading Quant Operations Work With Us Work With Akuna Experienced Early Careers Internships Life at Akuna Options 101 Talent Community EXPLORE CAREERS // Quant Junior Quantitative Researcher Chicago About Akuna: Akuna Capital is an innovative trading firm with a strong focus on collaboration, cutting-edge technology, data driven solutions, and automation. We specialize in providing liquidity as an options market-maker – meaning we are committed to providing competitive quotes that we are willing to both buy and sell. To do this successfully, we design and implement our own low latency technologies, trading strategies and mathematical models. Our Founding Partners first conceptualized Akuna in their hometown of Sydney. They opened the firm’s first office in 2011 in the heart of the derivatives industry and the options capital of the world – Chicago. Today, Akuna is proud to operate from additional offices in Sydney, Shanghai, London, and Singapore. What you’ll do as a Junior Quantitative Researcher at Akuna: Akuna’s Quant team is looking to add Junior Quant Researchers to a team of mathematicians, statisticians, and technologists. This team creates trading strategies scientifically by combining its quantitative expertise with sophisticated understanding of derivatives and financial markets. We are looking for talented researchers who can apply and develop machine learning algorithms to contribute to Akuna’s strategy portfolio. In this role you will: Develop trading strategies using statistical and machine learning algorithms. Design and implement optimization algorithms for portfolio construction. Develop quantitative models describing market behavior. Advance existing initiatives and explore opportunities for new research topics. Qualities that make great candidates: Bachelors, masters, or PhD in a technical field – Engineering, Statistics, Computer Science, Mathematics, Physics (or a related subject) must be completed upon employment Expertise in statistics and machine learning Experience building mathematical models for complex real-world problems Intermediate programming skills in Python The ability to react quickly and accurately to rapidly changing market conditions, including the ability to quickly and accurately respond and/or solve math and coding problems are essential functions of the role Financial experience is not a requirement Must be graduating August 2027 or prior GPA of 3.5 or above Legal authorization to work in the U.S. is required on the first day of employment including F-1 students using OPT or STEM **Resumes must be submitted in PDF format. In addition to technical skillsets, Akuna values the unique perspectives people can bring to the table to collaboratively solve complex problems and drive Akuna forward. We want everyone to feel empowered to apply. We welcome your application and encourage you to take the first steps toward your future with us! Please note: By submitting an application for this role, you are indicating this is your top preference and acknowledge you will not be considered for other Quant and/or Tech roles at Akuna this recruiting season. This acknowledgement does not limit applications to Trading roles - in addition to this role, you may apply to any Trader roles of interest. In accordance with Illinois Equal Pay Act, the minimum base salary starts at $150,000. Exact compensation offered may vary based on many factors including, but not limited to, the candidate’s experience, qualifications, and skill set. This role is also eligible for a discretionary performance bonus as part of the total compensation package and includes a comprehensive benefits package that may encompass employer-paid medical, dental, vision, retirement contributions, paid time off, and other benefits. The minimum base salary herein was determined in good faith by Akuna Capital LLC. >_ Apply Now Who We Are What We Do Technology Tradin",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 21,
-      "machine_score": 80,
-      "machine_tier": "Strong",
-      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning; skills: C++, Python; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Roblox",
-      "role": "Machine Learning Engineer – Early Career",
-      "category": "AI / Machine Learning",
-      "location": "San Mateo, CA / San Mateo, CA, United States",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-18",
-      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
-      "official_source": false,
-      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
-      "jd_excerpt": "[2027] Machine Learning Engineer, Early Career | Roblox Skip to content Careers Work At Roblox Early Career Newsroom View Jobs [2027] Machine Learning Engineer, Early Career San Mateo, CA, United States Early Career ID: 53804 Apply Now Back to search results Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. At Roblox, we believe machine learning belongs in production, driving core algorithmic advances at a global scale. In this role, you'll work alongside seasoned engineers and researchers to contribute to high-impact projects, from initial ideation to production deployment, while learning to solve complex, high-dimensional challenges at world-scale concurrency. Your curiosity, across areas including Deep Learning, Recommender Systems, Computer Vision and Graphics, Multimodality, or NLP, will help shape the experience for hundreds of millions of daily active users. Come build the AI-driven models powering the future of immersive entertainment. You Will Prototype and implement AI and machine learning solutions that support core platform features and innovation at scale. Help develop and deploy models (e.g., deep learning, generative AI, multimodal architectures) to solve complex, high-impact technical challenges. Collaborate with applied researchers, engineers, and product teams to translate research concepts into production-ready systems. Contribute to scalable, robust infrastructure that directly impacts hundreds of millions of daily active users. Work backward from user and product needs to architecture, and help deliver ML solutions that improve platform engagement, safety, and content ecosystem growth. You Are Pursuing or in possession of a Bachelor / Master in computer science, engineering, a related technical field, or an equivalent practical experience. Curious about a relevant technical domain, such as deep learning, computer vision, NLP, or reinforcement learning, with exposure through coursework, internships, personal projects, or previous roles. Proficient in one or more programming languages (e.g., Python, C++, Go, Java), with experience building systems through coursework, internships, or personal projects. For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on this page . Annual Salary Range $153,120 — $153,120 USD Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted). Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits discrimination and harassment of any type without regard to race, color, religion, age, sex, national origin, disability status, genetics, protected veteran status, sexual orientation, gender identity or expression, or any other characteristic protected by federal, state or local laws. Roblox also provides reasonable accommodations to candidates with qualifying disabilities or religious beliefs during the recruiting process. For US based roles only, please note the Company may not be able to employ candidates for this role who have United States work authorization related to certain U.S. visa categories, or support future H-1B sponsorship at this time. Related Jobs Software Engineer, Data Access San Mateo, CA, United States View Job Software Engineer, Discovery UX San Mateo, CA, United States View Job [2027] Engine Software Engineer, Early Career San Mateo, CA, United States View Job Software Engineer, Engine Infrastructure San Mateo, CA, United States View Job [2027] Security Software Engineer, Early Career San Mateo, CA, United States View Job Careers About Work At Roblox Early Career Total Rewards Newsroom Jobs About Us About Leadership Newsroom Podcast Careers Investor Relations Resources Safety Center Help Center ",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -735,6 +739,56 @@
     },
     {
       "machine_rank": 29,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Quant / Performance SWE; skills: C++, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "",
+      "company": "Twitch",
+      "role": "Software Engineer I - Creator Monetization",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "salary": "$127,100–$185,000",
+      "salary_max_annual": "185000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Software Engineer I",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-18",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+      "jd_excerpt": "Job Application for Software Engineer I, Creator Monetization at Twitch New Software Engineer I, Creator Monetization San Francisco, CA Apply About Us Twitch is the world’s biggest live streaming service, with global communities built around gaming, entertainment, music, sports, cooking, and more. It is where thousands of communities come together for whatever, every day. We’re about community, inside and out. You’ll find coworkers who are eager to team up, collaborate, and smash (or elegantly solve) problems together. We’re on a quest to empower live communities, so if this sounds good to you, see what we’re up to on LinkedIn and X ,  and discover the projects we’re solving on our Blog . Be sure to explore our Interviewing Guide to learn how to ace our interview process. About the Role We're looking for a Software Engineer to join our Creator Monetization team - the engine that helps 7+ million creators turn their passion into sustainable careers. Our team’s mission is to empower creators to continue doing what they love by building intuitive, accessible monetization tools, programs, and resources that reward authentic community engagement. You'll work on the engineering systems that directly impact creators’ livelihoods, building and scaling the platforms that enable the Twitch Partner Program, DJ Program, Plus Program, and Extensions Monetization. These are the large-scale distributed systems that allow creators to monetize, calculate creator earnings, and power revenue analytics that help creators understand and grow their income on Twitch. As part of our team, you will take ownership over our services powering creator monetization - architecting, building, and operating mission-critical systems. You will have the autonomy to work across the stack and collaborate closely with engineers throughout our larger Creator Growth organization, partnering with product managers, designers, and data analysts to deliver scalable monetization solutions that make a real difference to creators across the globe. You Will: Build systems that matter: Contribute to experiences and services that power creator earnings, payouts, and monetization programs that directly impact millions of creators’ livelihoods Deliver code with impact : Write and maintain code in Go, TypeScript, or other languages in our stack, with mentorship from senior engineers and tech leads who will help you grow Solve problems that span multiple teams : Collaborate with product managers, designers, and engineers across the organization to understand complex requirements and deliver elegant solutions Shape how we build: Improve engineering processes, participate in design discussions, and contribute to code reviews that raise the bar for the entire team You Have: Minimum of Bachelor’s degree in Computer Science or prior relevant engineering experiences 1+ years of software engineering experience Strong understanding of data structures, algorithms, data modeling and schema design Strong problem-solving skills and eagerness to learn new technologies and systems Demonstrated ability to translate business and product requirements into technical solutions, ideally in monetization or high-traffic consumer products Proficient experience level in one or more of the following language: Go, Typescript, Ruby, Java, C++ Bonus Points You’re a creator or Twitch streamer or have previous experience in the gaming industry or creator space Perks Medical, Dental, Vision & Disability Insurance 401(k) Maternity & Parental Leave Flexible PTO Amazon Employee Discount Pursuant to the San Francisco Fair Chance Ordinance, we will consider for employment qualified applicants with arrest and conviction records. Job ID: TW9355 The base salary range for this position is listed below. Your Amazon package will include sign-on payments and restricted stock units (RSUs). Final compensation will be determined based on factors including experience, qualifications, and location. Amazon also offers comprehensive benefits including health insurance (medical, dental, vision, prescription, Basic Life & AD&D insurance and option for Supplemental life plans, EAP, Mental Health Support, Medical Advice Line, Flexible Spending Accounts, Adoption and Surrogacy Reimbursement coverage), 401(k) matching, paid time off, and parental leave. Learn more about our benefits at https://amazon.jobs/en/benefits . US, CA, San Francisco $127,100 - $185,000 USD Twitch is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Twitch values your privacy. Please consult our Candidate Privacy Notice , for information about how we collect, use, and disclose personal information of our candidates. Create a Job Alert Interested in building your career at Twitch? Get future opportunities sent straight to your email. Create alert Apply for this job * indicates a required field Autofill my application or Autofill imports your profile ",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 30,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Distributed / Systems; skills: Python, Linux, PyTorch, Kubernetes; new-grad: confirmed; $200k+ stated ceiling",
+      "company_priority": "",
+      "company": "IBM",
+      "role": "Data Scientist & AI ELH - RTP 2027",
+      "category": "AI / Machine Learning",
+      "location": "North Carolina",
+      "salary": "$150,000.00\n            -\n            $250,000.00",
+      "salary_max_annual": 250000,
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "posting says Entry level",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-17",
+      "source": "Google Jobs via SerpAPI",
+      "official_source": false,
+      "url": "https://www.linkedin.com/jobs/view/data-scientist-ai-elh-rtp-2027-at-ibm-4499988669",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 31,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -759,32 +813,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 30,
-      "machine_score": 61,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Roblox",
-      "role": "Data Scientist PhD Early Career - Economy",
-      "category": "AI / Machine Learning",
-      "location": "San Mateo, CA / San Mateo, CA, United States",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-18",
-      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
-      "official_source": false,
-      "url": "https://careers.roblox.com/jobs/8379556?gh_jid=8379556",
-      "jd_excerpt": "[2027] Data Scientist - PhD Early Career - Economy | Roblox Skip to content Careers Work At Roblox Early Career Newsroom View Jobs [2027] Data Scientist - PhD Early Career - Economy San Mateo, CA, United States Early Career ID: 50504 Apply Now Back to search results Every day, tens of millions of people come to Roblox to explore, create, play, learn, and connect with friends in 3D immersive digital experiences– all created by our global community of developers and creators. At Roblox, we’re building the tools and platform that empower our community to bring any experience that they can imagine to life. Our vision is to reimagine the way people come together, from anywhere in the world, and on any device. We’re on a mission to connect a billion people with optimism and civility, and looking for amazing talent to help us get there. A career at Roblox means you’ll be working to shape the future of human interaction, solving unique technical challenges at scale, and helping to create safer, more civil shared experiences for everyone. WHY DATA SCIENCE & ANALYTICS? The Data Science & Analytics organization's mission is to increase our speed, frequency and accuracy of making decisions at scale by instilling a data-influenced approach to building products. We cover a wide area of the data spectrum including analytical data engineering, product analytics, experimentation, causal inference, statistical modeling and machine learning. Aligned and partnering with product verticals, we use this tool belt to discover new opportunities and unmet use cases, influence and shape the product roadmap and prioritization, build data products and measure impact on our community of players and developers. WHY PAYMENTS & SUBSCRIPTIONS AT ROBLOX? Roblox is innovating payment solutions and subscription offerings for our community and developers.  You will have the opportunity to shape acquisition, retention and long-term value through decisions about subscription benefits, pricing and payment experiences. You will be collaborating with engineers and product managers to develop our purchasing offerings and payment systems to advance business objectives. Key duties centered on experimental design and causal evaluation. You will evaluate feature incrementality and convert insights into actionable product priorities, while partnering with engineering and machine learning teams to expand our personalization scope.We are early in this multi- year journey, and seek a dedicated and passionate scientist to help design this vision and foster the innovation to achieve it. You will report directly to the Data Science Leader overseeing our Economy team. You Are : Highly self-driven. You are perpetually curious and consistently strive to improve your skills by learning the latest modeling techniques and data tools. You thrive with freedom and autonomy and are excited by exploring new problem spaces. A strong communicator. You understand that analysis must be presented in meaningful ways and engage in spirited discussions about the findings. You have the ability to explain technical concepts to non-technical audiences and discuss appropriate tradeoffs. Motivated by impact. You find great satisfaction in being able to point to direct contributions you've made to an organization. You recognize the inherent tradeoffs between further research/experimentation and productionization apply the appropriate methodology to maximize impact. Experienced in developing models and interest in taking work from research to production. You are capable of using machine learning and statistical techniques to model a variety of different types of data from time-series and sequential data to unstructured data like text and images. Basic Qualifications : Possess or pursuing a PhD in Computer Science, Applied Math, Physics, Engineering, Statistics, Economics or other technical field Experience in predictive modeling/causal modeling Experience with A/b testing Python/ R Statistical inference Data validation Product recommendations You may redact age, date of birth, and dates of attendance/graduation from your resume. For roles that are based at our headquarters in San Mateo, CA: The starting base pay for this position is as shown below. The actual base pay is dependent upon a variety of job-related factors such as professional background, training, work experience, location, business needs and market demand. Therefore, in some circumstances, the actual salary could fall outside of this expected range. This pay range is subject to change and may be modified in the future. All full-time employees are also eligible for equity compensation and for benefits as described on this page . Annual Salary Range $189,580 — $225,810 USD Roles that are based in an office are onsite Tuesday, Wednesday, and Thursday, with optional presence on Monday and Friday (unless otherwise noted). Roblox provides equal employment opportunities to all employees and applicants for employment and prohibits",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 31,
+      "machine_rank": 32,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -809,32 +838,57 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 32,
-      "machine_score": 60,
+      "machine_rank": 33,
+      "machine_score": 61,
       "machine_tier": "Consider",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
-      "company_priority": "",
-      "company": "DoorDash",
-      "role": "Applied Scientist New Grad - Experimentation",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Applied Scientist II - AMZ10369695",
       "category": "Other",
-      "location": "Seattle, WA +3",
-      "salary": "$130,600 - $192,000",
-      "salary_max_annual": 192000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
+      "location": "Austin, TX",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
       "sponsorship": "Unknown",
-      "phd_required": "Yes",
+      "phd_required": "No",
       "posted_date": "2026-12-18",
-      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
-      "url": "https://job-boards.greenhouse.io/doordashusa/jobs/8294468",
-      "jd_excerpt": "Job Application for Applied Scientist, Experimentation — New Graduate PhD at DoorDash USA Back to jobs Applied Scientist, Experimentation — New Graduate PhD California, CA; San Francisco, CA; Seattle, WA; New York,NY Apply About the Role We are seeking a new PhD graduate Applied Scientist to help advance our experimentation platform and develop statistical and machine learning methods that support better decisions at scale. You will partner with data scientists, engineers, and business teams to design experiments, develop trustworthy analytical methods, and bring research into production. You’re excited about this opportunity because you will… Design and analyze A/B tests and other experiments, and conduct exploratory and causal analyses. Research and develop statistical, causal inference, and machine learning methods for experimentation in high-noise environments. Contribute to the theoretical and engineering development of internal platforms for experimentation, causal inference, and adaptive learning, including reinforcement learning and multi-armed bandits. Develop and improve algorithms that support large-scale experimentation and computational workloads. Explore the use of large language models, active learning, information retrieval, and data augmentation to support hypothesis generation and experimentation workflows. Collaborate with engineers to implement, validate, and productionize analytical methods and platform capabilities. Partner with data scientists, engineers, and business partners on experimental design, interpretation of results, and adoption of experimentation tools. We’re excited about you because… Minimum Qualifications PhD, or foreign equivalent, in mathematics, statistics, econometrics, computer science, or a related field, completed by the start date. Experience developing statistical models and applying them to real-world problems. Experience may be gained through academic research, internships, coursework, or other projects. Preferred Qualifications Research or practical experience in experimentation, causal inference, or adaptive learning. Experience translating research into software used by others. Ability to communicate technical concepts and findings to both technical and nontechnical audiences. Additional preferred experience includes the following. Experience may be gained concurrently through research, internships, coursework, or other projects. Statistical analysis using Python, R, MATLAB, SAS, or a similar tool. Analysis of large-scale datasets. SQL or NoSQL databases. Statistical methods such as hypothesis testing and regression. Development of APIs using gRPC or similar technologies. Programming in languages such as Python, Java, Scala, SQL, Kotlin, or Go. Compensation The successful candidate’s starting pay will fall within the pay range listed below and is determined based on job-related factors including, but not limited to, skills, experience, qualifications, work location, and market conditions. Base salary is localized according to an employee’s work location. Ranges are market-dependent and may be modified in the future. In addition to base salary, the compensation for this role includes opportunities for equity grants. Talk to your recruiter for more information. DoorDash cares about you and your overall well-being. That’s why we offer a comprehensive benefits package to all regular employees, which includes a 401(k) plan with employer matching, 16 weeks of paid parental leave, wellness benefits, commuter benefits match, paid time off and paid sick leave in compliance with applicable laws (e.g. Colorado Healthy Families and Workplaces Act). DoorDash also offers medical, dental, and vision benefits, 11 paid holidays, disability and basic life insurance, family-forming assistance, and a mental health program, among others. To learn more about our benefits, visit our careers page here . See below for paid time off details: For salaried roles: flexible paid time off/vacation, plus 80 hours of paid sick time per year. For hourly roles: vacation accrued at about 1 hour for every 25.97 hours worked (e.g. about 6.7 hours/month if working 40 hours/week; about 3.4 hours/month if working 20 hours/week), and paid sick time accrued at 1 hour for every 30 hours worked (e.g. about 5.8 hours/month if working 40 hours/week; about 2.9 hours/month if working 20 hours/week). The national base pay range for this position within the United States, including Illinois and Colorado. $130,600 - $192,000 USD About DoorDash At DoorDash, our mission to empower local economies shapes how our team members move quickly, learn, and reiterate in order to make impactful decisions that display empathy for our range of users—from Dashers to merchant partners to consumers. We are a technology and logistics company that started by enabling door-to-door delivery, and we are looking for team members who can help us go from a company that is known as the place you order food to a company that people t",
+      "url": "https://www.amazon.jobs/jobs/10631297/apply",
+      "jd_excerpt": "Applied Scientist II - AMZ10369695 - Job ID: 10631297 | Amazon.jobs Skip to main content × Home Teams Locations Job categories My career My applications My profile Account security Settings Sign out Resources Accommodations Benefits Inclusive experiences How We Hire Leadership principles Working at Amazon FAQ Applied Scientist II - AMZ10369695 Job ID: 10631297 | Amazon.com Services LLC Apply now Description MULTIPLE POSITIONS AVAILABLE Employer: AMAZON.COM SERVICES LLC Offered Position: Applied Scientist II Job Location: Austin, Texas Job Number: AMZ10369695 Position Responsibilities: Participate in the design, development, evaluation, deployment and updating of data-driven models and analytical solutions for machine learning (ML) and/or natural language (NL) applications. Develop and/or apply statistical modeling techniques (e.g. Bayesian models and deep neural networks), optimization methods, and other ML techniques to different applications in business and engineering. Routinely build and deploy ML models on available data. Research and implement novel ML and statistical approaches to add value to the business. Mentor junior engineers and scientists. Position Requirements: Master's degree or foreign equivalent degree in Computer Science, Machine Learning, Statistics, or a related field and one year of research or work experience in the job offered or as a Research Scientist, Research Assistant, Software Engineer, or a related occupation. Employer will accept a Bachelor's degree or foreign equivalent degree in Computer Science, Machine Learning, Statistics, or a related field and five years of progressive post-baccalaureate research or work experience in the job offered or a related occupation as equivalent to the Master's degree and one year of research or work experience. Must have one year of research or work experience in the following skill(s): (1) programming in Java, C++, Python, or equivalent programming language; and (2) conducting the analysis and development of various supervised and unsupervised machine learning models for moderately complex projects in business, science, or engineering. Amazon.com is an Equal Opportunity-Affirmative Action Employer – Minority / Female / Disability / Veteran / Gender Identity / Sexual Orientation. 40 hours / week, 8:00am-5:00pm, Salary Range $142,800/year to $193,200/year. Amazon is a total compensation company. Dependent on the position offered, equity, sign-on payments, and other forms of compensation may be provided as part of a total compensation package, in addition to a full range of medical, financial, and/or other benefits. For more information, visit: https://www.aboutamazon.com/workplace/employee-benefits. #0000 Basic Qualifications Position Requirements: Master's degree or foreign equivalent degree in Computer Science, Machine Learning, Statistics, or a related field and one year of research or work experience in the job offered or as a Research Scientist, Research Assistant, Software Engineer, or a related occupation. Employer will accept a Bachelor's degree or foreign equivalent degree in Computer Science, Machine Learning, Statistics, or a related field and five years of progressive post-baccalaureate research or work experience in the job offered or a related occupation as equivalent to the Master's degree and one year of research or work experience. Must have one year of research or work experience in the following skill(s): (1) programming in Java, C++, Python, or equivalent programming language; and (2) conducting the analysis and development of various supervised and unsupervised machine learning models for moderately complex projects in business, science, or engineering. #0000 Preferred Qualifications Please see job description and the position requirements above. Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Our inclusive culture empowers Amazonians to deliver the best results for our customers. If you have a disability and need a workplace accommodation or adjustment during the application and hiring process, including support for the interview or onboarding process, please visit https://amazon.jobs/content/en/how-we-hire/accommodations for more information. If the country/region you’re applying in isn’t listed, please contact your Recruiting Partner. Job details USA, TX, Austin Corporate Operations Share this job JOIN US ON DOWNLOAD OUR APP Find Careers Job Categories Teams Locations Military careers Hourly Working At Amazon Culture Benefits Amazon Newsletter Inclusive experiences Leadership Principles Help FAQ How We Hire Application status Accommodations Legal disclosures and notices Amazon is an equal opportunity employer and does not discriminate on the basis of protected veteran status, disability, or other legally protected status. Veterans, military spouses, and people with disabilities are encouraged to apply. Privacy and ",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 33,
+      "machine_rank": 34,
+      "machine_score": 65,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-10",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10624863/apply",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 35,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -859,7 +913,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 34,
+      "machine_rank": 36,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -884,32 +938,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 35,
-      "machine_score": 60,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-10",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.amazon.jobs/jobs/10624863/apply",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 36,
+      "machine_rank": 37,
       "machine_score": 71,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; new-grad: confirmed; $200k+ stated ceiling",
@@ -934,7 +963,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 37,
+      "machine_rank": 38,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python, PyTorch; role shape: early-career SWE; new-grad: confirmed",
@@ -959,7 +988,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 38,
+      "machine_rank": 39,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Networking; role shape: systems/performance role",
@@ -984,7 +1013,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 39,
+      "machine_rank": 40,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role, entry-level ML role",
@@ -1009,7 +1038,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 40,
+      "machine_rank": 41,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1034,7 +1063,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 41,
+      "machine_rank": 42,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1059,7 +1088,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 42,
+      "machine_rank": 43,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1084,7 +1113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 43,
+      "machine_rank": 44,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1109,7 +1138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 44,
+      "machine_rank": 45,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1134,7 +1163,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 45,
+      "machine_rank": 46,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1159,7 +1188,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 46,
+      "machine_rank": 47,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1184,7 +1213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 47,
+      "machine_rank": 48,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1209,7 +1238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 48,
+      "machine_rank": 49,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; downrank: generic CRUD/backend; new-grad: confirmed; $200k+ stated ceiling",
@@ -1234,7 +1263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 49,
+      "machine_rank": 50,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; resume overlap: systems scheduling / planning; new-grad: confirmed; $200k+ stated ceiling",
@@ -1259,7 +1288,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 50,
+      "machine_rank": 51,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1284,7 +1313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 51,
+      "machine_rank": 52,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; resume overlap: production LLM agents / tools; role shape: systems/performance role",
@@ -1309,7 +1338,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 52,
+      "machine_rank": 53,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1334,7 +1363,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 53,
+      "machine_rank": 54,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1359,7 +1388,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 54,
+      "machine_rank": 55,
       "machine_score": 73,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, PyTorch; role shape: entry-level ML role; new-grad: confirmed",
@@ -1384,7 +1413,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 55,
+      "machine_rank": 56,
       "machine_score": 72,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role; new-grad: confirmed",
@@ -1409,7 +1438,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 56,
+      "machine_rank": 57,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Compilers; role shape: early-career SWE; new-grad: confirmed",
@@ -1434,7 +1463,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 57,
+      "machine_rank": 58,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1459,7 +1488,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 58,
+      "machine_rank": 59,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1484,7 +1513,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 59,
+      "machine_rank": 60,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1509,7 +1538,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 60,
+      "machine_rank": 61,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1534,7 +1563,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 61,
+      "machine_rank": 62,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Linux, Distributed Systems; new-grad: confirmed",
@@ -1559,7 +1588,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 62,
+      "machine_rank": 63,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1584,7 +1613,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 63,
+      "machine_rank": 64,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -1609,7 +1638,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 64,
+      "machine_rank": 65,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -1634,7 +1663,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 65,
+      "machine_rank": 66,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python",
@@ -1659,7 +1688,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 66,
+      "machine_rank": 67,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1684,7 +1713,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 67,
+      "machine_rank": 68,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1709,7 +1738,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 68,
+      "machine_rank": 69,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling; role shape: systems/performance role; new-grad: likely",
@@ -1734,7 +1763,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 69,
+      "machine_rank": 70,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1759,7 +1788,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 70,
+      "machine_rank": 71,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1784,7 +1813,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 71,
+      "machine_rank": 72,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Performance / Runtime; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1809,7 +1838,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 72,
+      "machine_rank": 73,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1834,7 +1863,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 73,
+      "machine_rank": 74,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed",
@@ -1859,7 +1888,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 74,
+      "machine_rank": 75,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Performance / Runtime; skills: Python, Linux, Compilers; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1884,7 +1913,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 75,
+      "machine_rank": 76,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; new-grad: confirmed",
@@ -1909,7 +1938,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 76,
+      "machine_rank": 77,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -1934,7 +1963,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 77,
+      "machine_rank": 78,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, Linux; role shape: entry-level ML role",
@@ -1959,7 +1988,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 78,
+      "machine_rank": 79,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -1984,7 +2013,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 79,
+      "machine_rank": 80,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: systems/performance role; PhD requirement penalty; $200k+ stated ceiling",
@@ -2009,7 +2038,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 80,
+      "machine_rank": 81,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2034,7 +2063,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 81,
+      "machine_rank": 82,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux, Distributed Systems, Networking; new-grad: confirmed",
@@ -2059,7 +2088,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 82,
+      "machine_rank": 83,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2084,7 +2113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 83,
+      "machine_rank": 84,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2109,7 +2138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 84,
+      "machine_rank": 85,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
@@ -2134,7 +2163,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 85,
+      "machine_rank": 86,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -2159,7 +2188,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 86,
+      "machine_rank": 87,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2184,7 +2213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 87,
+      "machine_rank": 88,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2209,7 +2238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 88,
+      "machine_rank": 89,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: likely; $200k+ stated ceiling",
@@ -2234,7 +2263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 89,
+      "machine_rank": 90,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role",
@@ -2259,7 +2288,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 90,
+      "machine_rank": 91,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: ML Systems / LLM Infrastructure; resume overlap: LLM inference / serving; role shape: entry-level ML role",
@@ -2284,7 +2313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 91,
+      "machine_rank": 92,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -2309,7 +2338,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 92,
+      "machine_rank": 93,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role; new-grad: confirmed",
@@ -2334,7 +2363,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 93,
+      "machine_rank": 94,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -2359,7 +2388,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 94,
+      "machine_rank": 95,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -2384,7 +2413,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 95,
+      "machine_rank": 96,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; skills: Python; role shape: systems/performance role, entry-level ML role",
@@ -2407,31 +2436,6 @@
       "application_match": "Company-only possible",
       "application_note": "⚠ Possible prior application at this company; verify the applicant portal before applying.",
       "review_status": "Needs semantic review + application check"
-    },
-    {
-      "machine_rank": 96,
-      "machine_score": 61,
-      "machine_tier": "Consider",
-      "machine_reason": "Quant watchlist; best track: Distributed / Systems; role shape: systems/performance role; new-grad: confirmed",
-      "company_priority": "Quant",
-      "company": "Jump Trading",
-      "role": "Campus Systems Engineer (Full-Time)",
-      "category": "Infrastructure / Systems",
-      "location": "Chicago",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-11-13",
-      "source": "GitHub:quant-scraper/Quant-Internships-New-Grad-2027:README.md",
-      "official_source": false,
-      "url": "https://www.jumptrading.com/hr/job?gh_jid=8008112",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
     }
   ]
 }
