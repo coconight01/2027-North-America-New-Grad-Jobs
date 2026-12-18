@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-17** · Open roles: **4319**
+> Last automated update: **2026-12-18** · Open roles: **4311**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -23,14 +23,14 @@ The README is intentionally company-diverse: at most two active roles per compan
 | **Quant / HFT** | 138 |
 | **Other high-value tech** | 49 |
 | **ByteDance / TikTok** (separate) | 544 |
-| Other companies | 3242 |
+| Other companies | 3234 |
 
 ### Big Tech & Frontier AI
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
 | 2026-12-17 | **NVIDIA** | [Software Verification Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b2439b8426e365208324f9b) | $109K/yr - $214K/yr | Westford, MA, United States | ❔ | ✅ Confirmed | — |
-| 2026-12-17 | **NVIDIA** | [Software Verification Engineer - New College Grad 2027](https://zapply.jobs/l/d/workday-nvidia-nvidiaexternalcareersite-JR2031657?s=gh-new-grad-jobs-2027) | Not listed | US, MA, Westford | ❔ | ✅ Confirmed | — |
+| 2026-12-17 | **NVIDIA** | [Software Verification Engineer - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657) | Not listed | US, MA, Westford | ❔ | ✅ Confirmed | — |
 | 2026-12-17 | **Amazon** | [Data Scientist II](https://account.amazon.jobs/jobs/10631566/apply) | Not listed | Arlington, Virginia, USA | ❔ | ❔ Review | — |
 | 2026-12-17 | **Amazon** | [Data Scientist II - AMZ10618354](https://account.amazon.jobs/jobs/10631091/apply) | Not listed | Arlington, Virginia, USA | ❔ | ❔ Review | — |
 | 2026-12-17 | **Apple** | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Not listed | Cupertino, CA | ❔ | ❔ Review | — |
@@ -103,7 +103,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
 | 2026-12-16 | **Roblox** | [\[2027\] Machine Learning Engineer, Early Career](https://job-boards.greenhouse.io/roblox/jobs/8486186) | Not listed | San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
-| 2026-12-16 | **Roblox** | [\[2027\] Engine Software Engineer, Early Career](https://zapply.jobs/l/d/greenhouse-roblox-8435831?s=gh-new-grad-jobs-2027) | Not listed | San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
+| 2026-12-16 | **Roblox** | [\[2027\] Engine Software Engineer, Early Career](https://careers.roblox.com/jobs/8435831?gh_jid=8435831) | Not listed | San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-13 | **Snap** | [Software Engineer - Augmented Reality - Level 3](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) | $195k/yr | Los Angeles, CA +2 | ❔ | ❔ Review | — |
 | 2026-12-10 | **Coinbase** | [Data Analytics Engineer](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) | $117,385 — $138,100 | Remote - USA | ❔ | ❔ Review | — |
 | 2026-12-09 | **Uber** | [Software Engineer I - AV Labs - Platform](https://www.uber.com/global/en/careers/list/305890) | $173k/yr | Sunnyvale, CA | ❔ | ✅ Confirmed | — |
@@ -126,11 +126,11 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
-| 2026-12-17 | **TikTok** | [Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933) | $162000 - $387600 annually | San Jose, CA / San Jose, California, United States of America | ❔ | ◐ Likely | PhD only |
+| 2026-12-17 | **TikTok** | [Research Engineer Graduate - Privacy Innovation Lab](https://lifeattiktok.com/search/7720069798315804933) | $162000 - $387600 annually | San Jose, CA +2 | ❔ | ◐ Likely | PhD only |
 | 2026-12-15 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b21357c1622c669628f870a) | $162K/yr - $317K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-14 | **ByteDance** | [Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start](https://jobright.ai/jobs/info/6b1fc7d2b85f755e2216c030) | $218K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-12 | **ByteDance** | [Research Scientist Graduate - AI-Native Database Systems](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | $162000 - $316800 annually | San Jose, CA | ❔ | ◐ Likely | — |
-| 2026-12-12 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://zapply.jobs/l/d/bytedance-7709968441256888629?s=gh-new-grad-jobs-2027) | Not listed | San Jose, California | ❔ | ◐ Likely | PhD only |
+| 2026-12-12 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://joinbytedance.com/search/7709968441256888629) | $162000 - $316800 annually | San Jose, California | ❔ | ◐ Likely | PhD only |
 | 2026-12-11 | **ByteDance** | [Research Scientist, AI Factory - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://jobright.ai/jobs/info/6ad8eb5454bbabbab0709fa1) | $218K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-11 | **TikTok Inc.** | [Software Engineer Graduate (AI Infra Compute) - 2027 Start](https://app.joinhandshake.com/public/jobs/11469478) | Not listed | Seattle, WA | ❔ | ❔ Review | — |
 | 2026-12-10 | **TikTok** | [Data Engineer - Multiple Positions](https://lifeattiktok.com/search/7716973657507203381) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
@@ -145,7 +145,7 @@ _Showing 12 of 544 active roles. Use the Job Radar for all roles._
 
 ## All roles
 
-The repository currently keeps **4319 active roles**. Featured groups account for **533** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4311 active roles**. Featured groups account for **533** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
