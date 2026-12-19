@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-19** · Open roles: **4348**
+> Last automated update: **2026-12-19** · Open roles: **4349**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -21,9 +21,9 @@ The README is intentionally company-diverse: at most two active roles per compan
 | **Big Tech & Frontier AI** | 330 |
 | **AI Infra / Systems** | 24 |
 | **Quant / HFT** | 138 |
-| **Other high-value tech** | 52 |
-| **ByteDance / TikTok** (separate) | 542 |
-| Other companies | 3262 |
+| **Other high-value tech** | 50 |
+| **ByteDance / TikTok** (separate) | 544 |
+| Other companies | 3263 |
 
 ### Big Tech & Frontier AI
 
@@ -104,8 +104,8 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 | **Roblox** | [Data Scientist PhD Early Career - Economy](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | Not listed | San Mateo, CA / San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
-| 2026-12-18 | **Roblox** | [Machine Learning Engineer – Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Not listed | San Mateo, CA / San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
+| 2026-12-18 | **Roblox** | [Data Scientist – PhD Early Career - Safety](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) | Not listed | San Mateo, CA / San Mateo, CA, United States | ❔ | ✅ Confirmed | PhD only |
+| 2026-12-16 | **Roblox** | [\[2027\] Machine Learning Engineer, Early Career](https://job-boards.greenhouse.io/roblox/jobs/8486186) | Not listed | San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-13 | **Snap** | [Software Engineer - Augmented Reality - Level 3](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) | $195k/yr | Los Angeles, CA +2 | ❔ | ❔ Review | — |
 | 2026-12-10 | **Coinbase** | [Data Analytics Engineer](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) | $117,385 — $138,100 | Remote - USA | ❔ | ❔ Review | — |
 | 2026-12-09 | **Uber** | [Software Engineer I - AV Labs - Platform](https://www.uber.com/global/en/careers/list/305890) | $173k/yr | Sunnyvale, CA | ❔ | ✅ Confirmed | — |
@@ -124,7 +124,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 ## ByteDance / TikTok
 
-<details><summary><b>542 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>544 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
@@ -132,6 +132,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-15 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b21357c1622c669628f870a) | $162K/yr - $317K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-14 | **ByteDance** | [Research Engineer Graduate - (Seed Model - AI Foundation Model Infrastructure) - 2027 Start](https://jobright.ai/jobs/info/6b1fc7d2b85f755e2216c030) | $218K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-12 | **ByteDance** | [Research Scientist Graduate - AI-Native Database Systems](https://jobs.bytedance.com/en/position/7709968441256888629/detail) | $162000 - $316800 annually | San Jose, CA | ❔ | ◐ Likely | — |
+| 2026-12-12 | **ByteDance** | [Research Scientist Graduate (AI-Native Database Systems) - 2027 Start (PhD)](https://joinbytedance.com/search/7709968441256888629) | $162000 - $316800 annually | San Jose, California | ❔ | ◐ Likely | PhD only |
 | 2026-12-11 | **ByteDance** | [Research Scientist, AI Factory - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://jobright.ai/jobs/info/6ad8eb5454bbabbab0709fa1) | $218K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-11 | **TikTok Inc.** | [Software Engineer Graduate (AI Infra Compute) - 2027 Start](https://app.joinhandshake.com/public/jobs/11469478) | Not listed | Seattle, WA | ❔ | ❔ Review | — |
 | 2026-12-10 | **TikTok** | [Data Engineer - Multiple Positions](https://lifeattiktok.com/search/7716973657507203381) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
@@ -139,15 +140,14 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-09 | **ByteDance** | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://zapply.jobs/l/d/bytedance-7717152533458979125?s=gh-new-grad-software-engineering-jobs-2027) | Not listed | San Jose, California | ❔ | ◐ Likely | — |
 | 2026-12-09 | **ByteDance** | [Software Engineer Graduate (GPU Resource Efficiency) - 2027 Start](https://zapply.jobs/l/d/bytedance-7717151597931776309?s=gh-new-grad-software-engineering-jobs-2027) | Not listed | Seattle, Washington | ❔ | ◐ Likely | — |
 | 2026-12-09 | **TikTok** | [Machine Learning Engineer - Multiple Positions](https://lifeattiktok.com/search/7716707959732881669) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
-| 2026-12-09 | **TikTok** | [Algorithm Engineer - Multiple Positions](https://lifeattiktok.com/search/7716723516015823157) | $202k/yr | San Jose, CA | ❔ | ❔ Review | — |
 
-_Showing 12 of 542 active roles. Use the Job Radar for all roles._
+_Showing 12 of 544 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4348 active roles**. Featured groups account for **544** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4349 active roles**. Featured groups account for **542** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
