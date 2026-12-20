@@ -26,12 +26,16 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 616,
-    "new_job_candidates": 172,
-    "high_potential_title_candidates": 582
+    "priority_company_candidates": 618,
+    "new_job_candidates": 175,
+    "high_potential_title_candidates": 584
   },
-  "veto_counts": {},
-  "exact_tracked_jobs_removed": 0,
+  "veto_counts": {
+    "explicit 2026-only title": 4,
+    "pure hardware role": 1,
+    "non-full-time program title": 9
+  },
+  "exact_tracked_jobs_removed": 16,
   "candidates": [
     {
       "machine_rank": 1,
@@ -60,6 +64,31 @@
     },
     {
       "machine_rank": 2,
+      "machine_score": 91,
+      "machine_tier": "Top",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools, systems scheduling / planning; skills: Python; role shape: entry-level ML role; new-grad: likely",
+      "company_priority": "",
+      "company": "Scotiabank",
+      "role": "Associate AI Engineer",
+      "category": "AI / Machine Learning",
+      "location": "(s): United States : Texas : Dallas",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Likely",
+      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-20",
+      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
+      "official_source": false,
+      "url": "https://career17.sapsf.com/career?career_ns=job_listing&company=scotiabank&career_job_req_id=282674",
+      "jd_excerpt": "Career Opportunities: Associate AI Engineer (282674) JavaScript is turned off in your web browser. Turn it on to take full advantage of this site, then refresh the page. Loading... Skip to Main Content Career Opportunities: Associate AI Engineer (282674) Requisition ID 282674 - Posted  Job Description Print Preview Apply Save Job Return to List Requisition ID: 282674 Salary Range: - Please note that the Salary Range shown is a guideline only. Salary offered may vary based on factors, including, but not limited to, the successful candidate’s relevant knowledge, skills, and experience. Join a purpose driven winning team, committed to results, in an inclusive and high-performing culture. Purpose We are looking for curious, passionate, and technically strong graduates to join our AI Engineering team. You will work alongside experienced engineers and architects to design, develop, and deploy enterprise-grade AI solutions leveraging Generative AI, Large Language Models (LLMs), Agentic AI, and modern data platforms. This role is ideal for individuals with strong engineering fundamentals, a problem-solving mindset, and a genuine passion for exploring emerging AI technologies. What You'll Do • Design, develop, and test AI-powered applications and intelligent agents. • Build solutions using LLMs, Retrieval-Augmented Generation (RAG), and agentic AI frameworks. • Develop reusable APIs, tools, and integrations to connect AI agents with enterprise systems and data platforms. • Explore Model Context Protocol (MCP), context engineering, and multi-agent orchestration. • Assist in developing data processing, embedding, and retrieval pipelines. • Participate in AI model evaluation, experimentation, performance optimization, and observability. • Contribute to secure, scalable, and responsible AI implementations. • Collaborate with AI engineers, data engineers, architects, and business stakeholders. • Continuously explore emerging AI research, technologies, and engineering patterns. What You'll Bring Required Qualification • Strong programming fundamentals, preferably in Python. • Good understanding of data structures, algorithms, and object-oriented programming. • Foundational knowledge of machine learning, deep learning, and artificial intelligence. • Basic understanding of SQL, databases, REST APIs, and software engineering principles. • Familiarity with Git and version control. • Strong analytical, logical reasoning, and problem-solving skills. • Effective communication and collaboration skills. • Demonstrated curiosity and willingness to learn new technologies Preferred Qualifications • Exposure through academic projects, internships, hackathons, certifications, or personal projects is sufficient. • Generative AI, LLMs, transformers, and prompt engineering. • AI frameworks such as LangChain, LangGraph, Google ADK, or Hugging Face. • Vector databases, embeddings, semantic search, and RAG. • Cloud platforms such as Azure, GCP, or AWS. • Databricks, Apache Spark, or modern data engineering platforms. • Docker, CI/CD, and foundational MLOps or LLMOps concepts. • Open-source contributions or a GitHub portfolio demonstrating hands-on AI development. Interested? If your experience is closely related but doesn’t align perfectly with every qualification, we do encourage you to apply - you might be the right candidate for this or other roles at Scotiabank! At Scotiabank, every employee is empowered to reach their fullest potential, respected for who they are and, embraced for their differences. That’s why we work to grow and diversify talent and engage employees in a performance-oriented culture. What's in it for you? Scotiabank wants you to be able to bring your best self to work – and life, every day. With a focus on holistic well-being, our many flexible benefit programs are designed to help support your unique family, financial, physical, mental, and social health needs. #Dallas/AI2027 Location(s):  United States : Texas : Dallas Scotiabank is a leading bank in the Americas. Guided by our purpose: \"for every future\", we help our customers, their families and their communities achieve success through a broad range of advice, products and services, including personal and commercial banking, wealth management and private banking, corporate and investment banking, and capital markets. At Scotiabank, we value the unique skills and experiences each individual brings to the Bank, and are committed to creating and maintaining an inclusive and accessible environment for everyone. If you require accommodation (including, but not limited to, an accessible interview site, alternate format documents, ASL Interpreter, or Assistive Technology) during the recruitment and selection process, please let our Recruitment team know. If you require technical assistance, please click here . Candidates must apply directly online to be considered for this role. We thank all applicants for their interest in a career at Scotiabank; however, only those ca",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 3,
       "machine_score": 90,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -84,7 +113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 3,
+      "machine_rank": 4,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: production LLM agents / tools, systems scheduling / planning; skills: C++, Python, Linux, Networking; role shape: entry-level ML role; $200k+ stated ceiling",
@@ -109,7 +138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 4,
+      "machine_rank": 5,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -134,7 +163,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 5,
+      "machine_rank": 6,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Kubernetes; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -159,7 +188,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 6,
+      "machine_rank": 7,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, distributed training / parallelism; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -184,7 +213,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 7,
+      "machine_rank": 8,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, CUDA, Compilers; role shape: systems/performance role; new-grad: confirmed; PhD requirement penalty",
@@ -209,7 +238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 8,
+      "machine_rank": 9,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; new-grad: likely",
@@ -234,7 +263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 9,
+      "machine_rank": 10,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: LLM inference / serving, profiling / performance modeling; skills: Python, Linux, Networking, Kubernetes; role shape: systems/performance role",
@@ -259,7 +288,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 10,
+      "machine_rank": 11,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; role shape: early-career SWE",
@@ -284,7 +313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 11,
+      "machine_rank": 12,
       "machine_score": 95,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Tier A watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
@@ -309,7 +338,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 12,
+      "machine_rank": 13,
       "machine_score": 94,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: Linux, Networking; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -334,7 +363,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 13,
+      "machine_rank": 14,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -359,7 +388,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 14,
+      "machine_rank": 15,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -384,7 +413,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 15,
+      "machine_rank": 16,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -404,31 +433,6 @@
       "official_source": false,
       "url": "http://metecs.applytojob.com/apply/WykvenszhG/Junior-Simulation-Software-Engineer",
       "jd_excerpt": "Junior Simulation Software Engineer - METECS - Career Page Skip To Job Description View All Jobs View Our Website Thanks for visiting our Career Page. Please review our open positions and apply to the positions that match your qualifications. Junior Simulation Software Engineer Houston, TX Full Time Entry Level Share METECS is seeking an entry-level Simulation Software Engineer to support NASA’s simulation efforts as part of the Robotics, Simulations, and Graphics Support (RSGS) team. This role is ideal for candidates with a strong foundation in computer science and software engineering who are interested in applying those skills to challenging problems in aerospace, robotics, human spaceflight, and physics-based simulation. In this role, you will contribute to the design, development, integration, testing, and maintenance of high-fidelity simulation software that supports engineering analysis across a wide range of human spaceflight programs, including the International Space Station (ISS), Orion, Moon Base, Space Reactor-1 Freedom (SR-1), Human Landing System (HLS), and other advanced exploration initiatives. Projects may include development and enhancement of core dynamics and simulation tools, investigations of crew member stability in lunar and microgravity environments, lunar vehicle simulations, and support of ISS training simulation systems. Successful candidates will be active contributors to a modern software development environment. Responsibilities include implementing and maintaining features from Git-managed work items, participating in peer code reviews, contributing to automated testing efforts, and helping maintain and improve continuous integration and deployment (CI/CD) pipelines. Candidates should be comfortable working within large, collaborative codebases and applying software engineering best practices to ensure reliability, maintainability, and performance. Simulation development at METECS is a highly multidisciplinary effort, requiring close collaboration with experts in software engineering, physics, robotics, biomechanics, computer graphics, and aerospace systems. You will work alongside NASA engineers and mission stakeholders to develop simulation capabilities that are accurate, robust, and relevant to real-world mission scenarios. Required Qualifications: Bachelor’s degree in Computer Science, Aerospace Engineering, Physics, or a related field. Experience in simulations, software development, or a related technical field. Proficiency in C++. Experience working in Linux-based environments. Familiarity with Git for version control. Strong communication skills and a collaborative mindset. Familiarity with scripting languages such as Python. Solid foundation in physics and mathematics. Ability to work independently while contributing to a team-oriented environment. Desired Qualifications: Exposure to AI/ML concepts and applications. Understanding of the software development life cycle (SDLC). Experience with CI/CD pipelines and automated testing. Familiarity with the Trick simulation framework. Unity, Unreal Engine, EDGE or similar graphics engines. Citizenship or lawful permanent resident required due to federal position. About METECS: We are a high-performance team providing advanced engineering, software, and analysis solutions for human space flight and terrestrial applications. We develop and integrate custom software for NASA and other government and commercial customers utilizing a wide variety of in-house, commercial, and open-source technologies. Our specialties include robotics automation, embedded systems, hardware/software integration, multibody dynamics simulations, immersive computer graphics, XR systems and advanced web-based tools. METECS is an Equal Opportunity Employer, including veterans and individuals with disabilities. Share Apply Apply for this position Required * First Name * Last Name * Email Address * Phone * Address * Resume * We've received your resume. Click here to update it. Attach resume or Paste resume Attach resume as .pdf, .doc, .docx, .odt, .txt, or .rtf (limit 5MB) or Paste resume Paste your resume here or Attach resume file Desired salary Are you a US citizen or lawful permanent resident (green card holder)? * -- No answer -- YES NO Date available to start? * What's your Bachelor's GPA (or your current GPA if you're still in undergrad)? * -- No answer -- >=3.7 3.4-3.6 3.0-3.3 2.5-3.0 <2.5 I don't have an undergraduate degree This is an on-site role in the Clear Lake area (20 miles south of Houston). Would you plan to commute or relocate to the Clear Lake area? * -- No answer -- Commute Relocate Why do you think you would be a good fit for this position? Is there anything else we should know? (Please limit your response to 80 words or less.) Are you currently employed? * -- No answer -- YES NO Reason for leaving (or considering to leave) most recent/current employer. * Reason for leaving second most recent employer. * How much do/would you enjoy ",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 16,
-      "machine_score": 89,
-      "machine_tier": "Top",
-      "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: Python, Networking, Kubernetes; new-grad: likely",
-      "company_priority": "Tier A",
-      "company": "CoreWeave",
-      "role": "Associate AI Operations Engineer",
-      "category": "Other",
-      "location": "Sunnyvale, CA",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Likely",
-      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-19",
-      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://coreweave.com/careers/job?4736351006=&board=coreweave&gh_jid=4736351006",
-      "jd_excerpt": "Explore Our Open Positions | CoreWeave Announcement Webinar Podcast GTC 2026 CoreWeave Forge is here: connect your AI loop and compound every improvement. Read more ←  Main menu CoreWeave Cloud Main menu The CoreWeave Cloud Platform CoreWeave Cloud Platform → The AI cloud purpose-built for training and serving models at scale Why CoreWeave Why CoreWeave What sets our AI cloud apart CoreWeave ARENA Benchmark and showcase AI workloads on CoreWeave CoreWeave Partner Network Integrations, solutions, and expertise to accelerate production AI Global AI data centers Purpose-built AI data centers around the world About us Our company, mission, and leadership CoreWeave Direct-to-Expert Work directly with the engineers behind the platform Trust Center Security on every layer of your compute experience Programs and Services CoreWeave Ventures Backing the next generation of AI companies Physical AI Field Engineering Embedded engineers, building physical AI with your team Academic Research Supporting researchers with access to GPU cloud and AI tooling Zero Egress Migration ([0]EM) Move your data to CoreWeave with zero egress fees Infrastructure Main menu Infrastructure Compute GPU compute The latest NVIDIA GPUs at cluster scale NVIDIA Vera Rubin NVIDIA Blackwell NVIDIA Hopper CPU compute General-purpose compute for supporting workloads Bare Metal Compute Direct hardware access, no virtualization overhead Networking Networking High-bandwidth, low-latency fabric for AI clusters Storage AI Object Storage Object storage tuned for AI training and inference Dedicated Storage Dedicated VAST clusters for demanding data needs Zero Egress Migration ([0]EM) Move your data to CoreWeave with zero egress fees Infrastructure Control CoreWeave Kubernetes Service (CKS) Managed Kubernetes built for AI workloads SUNK Slurm on Kubernetes for AI training Mission Control Mission Control Fleet health, monitoring, and control in one place Fleet Lifecycle Controller Automated lifecycle management for your fleet Node Lifecycle Controller Keep every node healthy and current Observability Metrics, logs, and traces across your clusters Security Protection built into every layer of the stack Tensorizer Load models faster with optimized serialization Infrastructure Pricing › Log in CoreWeave Forge Main menu CoreWeave Forge CoreWeave Forge → Models, agents, training, and inference Training Weights & Biases Models Track, compare, and reproduce every experiment Serverless SFT Fine-tune open models with nothing to provision Serverless RL Managed reinforcement learning, no stack to operate Model Distillation Preview A smaller model, scored against the one you run Inference Serverless Inference Open models on one API, billed per token Dedicated Inference Your weights on GPUs you choose, managed for you Agent Development Agent Lens Preview Observability that turns agent traces into fixes Sandboxes Isolated execution for agent and RL code Tools ARIA A research agent that analyzes your runs Registry System of record for models, agents, and datasets Notebooks Reactive Python notebooks, connected to your runs Forge Pricing › Log in Solutions Main menu Solutions by use case Solutions by use case Training AI model training Train large-scale AI models with purpose-built GPU infrastructure Reinforcement learning Post-train and optimize agents using reinforcement learning Agentic AI and Inference Agentic AI Close the loop between training and inference to improve agent reliability AI inference Run low-latency AI inference with high-performance compute Agent development Develop, evaluate, and refine AI agents with confidence Specialized Workloads VFX rendering Accelerate VFX and rendering with scalable GPU power Solutions by industry Federal Secure AI infrastructure for government missions Media and entertainment Rendering and AI pipelines for studios Physical AI Compute for robotics and real-world AI systems Resources Main menu Resources Learn Resource center Explore whitepapers, briefs, videos and more Customer stories See how leading teams build and scale with CoreWeave Webinars and events Join live events and watch on-demand sessions Blog Insights on AI cloud, infrastructure, and innovation Topics Explore foundational concepts in AI, cloud infrastructure, and emerging technologies Newsroom Company news, announcements, and press For Developers Builder resource center Guides, samples, and tools for builders GitHub library Open-source repos, SDKs, and examples Support Documentation Technical documentation and implementation guides Status Real-time platform availability and system updates Direct-to-Expert Work directly with the engineers behind the platform Log in Main menu Log in CoreWeave Forge Models, agents, training, and inference CoreWeave Infrastructure AI Cloud compute, storage, and observability | Sign up Contact us Contact us Clear Openings in the US → Openings in Europe → Openings in Canada → Contact us Login Products GPU Compute CPU Compute Storage Servic",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -760,31 +764,6 @@
     },
     {
       "machine_rank": 30,
-      "machine_score": 64,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role; downrank: generic CRUD/backend",
-      "company_priority": "",
-      "company": "Ryan",
-      "role": "Full Stack AI Engineer - May 2027 Grads",
-      "category": "AI / Machine Learning",
-      "location": "New York, NY, United States",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-19",
-      "source": "GitHub:jobright-ai/2026-Engineering-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6b25b7218adab3bec560bb79",
-      "jd_excerpt": "Full Stack AI Engineer - May 2027 Grads @ Ryan | Jobright.ai SIGN IN JOIN NOW Full Stack AI Engineer - May 2027 Grads jobs in United States Overview Company Apply on Employer Site APPLY NOW Ryan · 6 hours ago Full Stack AI Engineer - May 2027 Grads New York, NY Full-time Onsite New Grad $150K/yr - $255K/yr Graduate by Spring 2028 Ryan is hiring an entry-level Full Stack AI Engineer to build and deploy end-to-end applications that incorporate generative AI, large language models, and AI agents. The role works with clients and business stakeholders across the development lifecycle to deliver practical software solutions and measurable business value. Legal Consulting Finance Property & Casualty Insurance Accounting Compliance Financial Services Risk Management Tax Consulting Growth Opportunities H1B Sponsor Likely Responsibilities Delivers AI-powered, full-stack software solutions in coordination with end users and business professionals Serves as a technical point of contact for clients, building strong relationships with both technical and non-technical stakeholders Shares insights and best practices from client engagements to improve internal tools, playbooks, and direction Collaborates with business professionals and customers to understand their needs and challenges, and to help identify high-value use cases for AI-powered software Contributes to the end-to-end delivery of AI-powered, full-stack software solutions, including discovery, scoping, system design, development, and rollout to real users Builds and deploys full-stack applications with generative AI engineered into the software, such as LLM-based workflows and agent-based systems within client infrastructure Works within client and business environments to support successful adoption, performance, and measurable business outcomes Delivers AI-powered software that serves real users, addresses real-world problems, and generates tangible ROI Supports continuous improvement by iterating on deployed solutions and optimizing performance and user adoption Balances speed, scope, and quality to ensure timely and effective delivery of high-impact projects Makes extensive use of AI-assisted coding and engineering workflows to deliver scalable, performant software Qualification Python TypeScript JavaScript Full-Stack Development React Node.js FastAPI Generative AI Large Language Models (LLMs) Agent Frameworks LangChain Agent Frameworks LangGraph Agent Frameworks AutoGen Vector Databases HTTP/REST APIs Data Modeling Git Cloud Platforms AWS Cloud Platforms Azure Cloud Platforms GCP System Architecture Claude Code Codex Required The Full Stack AI Engineer is an entry-level role designed for recent graduates with a strong foundation in software engineering and an interest in building real-world applications powered by generative AI This role is ideal for recent graduates who are curious, self-motivated, and excited to work with emerging technologies in a fast-paced, collaborative environment Successful candidates will bring strong programming fundamentals, a problem-solving mindset, and an eagerness to learn A bachelor's or master's degree in computer science, Engineering, AI/ML, or a related field Graduation within May 2027-May 2028 GPA: 3.75+ A foundation in software engineering, with exposure to machine learning or solutions engineering environments Exposure to, or strong interest in, integrating generative AI including large language models and agent frameworks into applications that serve users Familiarity with, or demonstrated interest in, building agent-based solutions using frontier language models Proficiency in at least one general-purpose programming language, such as Python or TypeScript/JavaScript Demonstrated experience building a full-stack application end to end—for example, a component-based front end (such as React) backed by an API service (such as a Node/TypeScript or Python/FastAPI backend) A solid grasp of engineering fundamentals: HTTP/REST APIs, data modeling and databases, version control (Git), testing, and debugging Conceptual familiarity with system architecture and cloud platforms (e.g., AWS, Azure, or GCP), and a general understanding of what it takes to make an application available to real users - that is, serving people other than yourself, not just running on your own machine Experience integrating, or a strong interest in integrating, generative AI into applications, including large language models, agent frameworks (e.g., LangChain, LangGraph, AutoGen, or similar), and vector databases Familiarity with AI-assisted (“agentic”) coding tools such as Claude Code or Codex Valid driver's license required Preferred Client-facing or consulting-style experience is a plus Benefits Hybrid work options, depending on the role Health, dental, and vision coverage effective on your first day for you and your eligible dependents 14 weeks of 100% paid leave for new parents, including adoption Access to a fertility assistance program Generous p",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 31,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -809,7 +788,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 32,
+      "machine_rank": 31,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Linux, PyTorch, Kubernetes; new-grad: confirmed; $200k+ stated ceiling",
@@ -834,7 +813,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 33,
+      "machine_rank": 32,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; resume overlap: GPU communication / performance, profiling / performance modeling; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
@@ -859,7 +838,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 34,
+      "machine_rank": 33,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -884,25 +863,50 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 35,
-      "machine_score": 61,
+      "machine_rank": 34,
+      "machine_score": 59,
       "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
       "company_priority": "Tier B",
-      "company": "Roblox",
-      "role": "Machine Learning Engineer – Early Career",
-      "category": "AI / Machine Learning",
-      "location": "San Mateo, CA / San Mateo, CA, United States",
+      "company": "Amazon",
+      "role": "Software Engineer I - Product Engineering - Discovery & Recommendations",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
       "salary": "Not listed",
-      "salary_max_annual": "",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Software Engineer I",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-19",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10633738/apply",
+      "jd_excerpt": "Server Busy Click the button below to continue shopping Continue shopping © 1996-2025, Amazon.com, Inc. or its affiliates",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 35,
+      "machine_score": 65,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
       "ng_confidence": "Confirmed",
       "ng_evidence": "title says Early Career",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-18",
-      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
+      "posted_date": "2026-12-10",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
-      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+      "url": "https://www.amazon.jobs/jobs/10624863/apply",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
@@ -960,31 +964,6 @@
     },
     {
       "machine_rank": 38,
-      "machine_score": 60,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-10",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.amazon.jobs/jobs/10624863/apply",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 39,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Networking; role shape: systems/performance role",
@@ -1009,7 +988,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 40,
+      "machine_rank": 39,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1034,7 +1013,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 41,
+      "machine_rank": 40,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1053,6 +1032,31 @@
       "source": "Greenhouse:imc",
       "official_source": true,
       "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5039502101",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 41,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; downrank: generic CRUD/backend; new-grad: confirmed; $200k+ stated ceiling",
+      "company_priority": "",
+      "company": "Ryan",
+      "role": "Full Stack AI Engineer - May 2027 Grads",
+      "category": "AI / Machine Learning",
+      "location": "Washington, DC, United States",
+      "salary": "$150K/yr - $255K/yr",
+      "salary_max_annual": "255000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "posting says New Grad",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-11-24",
+      "source": "GitHub:jobright-ai/2026-Engineering-New-Grad:README.md",
+      "official_source": false,
+      "url": "https://jobright.ai/jobs/info/6b05db45d43f730eab596c4d",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
