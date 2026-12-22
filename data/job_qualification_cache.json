@@ -9521,6 +9521,22 @@
     "checked_at": "2026-12-16",
     "parser_version": 4
   },
+  "https://boards.greenhouse.io/andurilindustries/jobs/5272017007?gh_jid=5272017007": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
+    "experience_requirement": "2+ years of experience in",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "$101,000\u2013$135,000",
+    "salary_min_annual": "101000",
+    "salary_max_annual": "135000",
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-22",
+    "parser_version": 4
+  },
   "https://boards.greenhouse.io/andurilindustries/jobs/5274130007?gh_jid=5274130007": {
     "ng_confidence": "Not NG",
     "ng_evidence": "appears to require 6+ years prior work experience",
@@ -9582,7 +9598,7 @@
     "salary_max_annual": "196000",
     "reject_reason": "senior-level title: Senior",
     "source_fetched": true,
-    "checked_at": "2026-12-14",
+    "checked_at": "2026-12-22",
     "parser_version": 4
   },
   "https://boards.greenhouse.io/andurilindustries/jobs/5289997007?gh_jid=5289997007": {
@@ -36426,8 +36442,8 @@
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6a73892732ebbc14ffb4f93c": {
-    "ng_confidence": "Uncertain",
-    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "posting says New Grad",
     "experience_requirement": "",
     "citizenship_required": "Unknown",
     "sponsorship": "Unknown",
@@ -36437,7 +36453,7 @@
     "salary_min_annual": "78000",
     "salary_max_annual": "102000",
     "reject_reason": "",
-    "source_fetched": false,
+    "source_fetched": true,
     "checked_at": "2026-12-22",
     "parser_version": 4
   },
@@ -38359,6 +38375,22 @@
     "reject_reason": "",
     "source_fetched": true,
     "checked_at": "2026-12-18",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6a7bdb65ecfd29770753b09e": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "posting says New Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "$154K/yr - $301K/yr",
+    "salary_min_annual": 154000,
+    "salary_max_annual": 301000,
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-22",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6a7bdd64ecfd29770753b0f3": {
@@ -66326,7 +66358,7 @@
     "salary_max_annual": "",
     "reject_reason": "outside target technical roles: Marketing Manager",
     "source_fetched": true,
-    "checked_at": "2026-12-05",
+    "checked_at": "2026-12-22",
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6b139ad9b9c61e97cf3d08de": {
@@ -66490,6 +66522,22 @@
     "parser_version": 4
   },
   "https://jobright.ai/jobs/info/6b170278de7588c096caecbb": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "no explicit new-grad language; retained for review",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "No",
+    "visa_evidence": "no sponsorship",
+    "phd_required": "No",
+    "salary": "$66017-$105628/yr",
+    "salary_min_annual": 66017,
+    "salary_max_annual": 105628,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
+    "checked_at": "2026-12-22",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b172be2cdbb1ec8fa4ac4ad": {
     "ng_confidence": "Uncertain",
     "ng_evidence": "no explicit new-grad language; retained for review",
     "experience_requirement": "",
@@ -67819,17 +67867,17 @@
   },
   "https://jobright.ai/jobs/info/6b2976ac095adb9185291b70": {
     "ng_confidence": "Uncertain",
-    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "ng_evidence": "no explicit new-grad language; retained for review",
     "experience_requirement": "",
     "citizenship_required": "Unknown",
-    "sponsorship": "Unknown",
-    "visa_evidence": "",
+    "sponsorship": "No",
+    "visa_evidence": "No H1B",
     "phd_required": "No",
-    "salary": "Not listed",
-    "salary_min_annual": "",
-    "salary_max_annual": "",
-    "reject_reason": "",
-    "source_fetched": false,
+    "salary": "$140K/yr - $150K/yr",
+    "salary_min_annual": 140000,
+    "salary_max_annual": 150000,
+    "reject_reason": "no sponsorship",
+    "source_fetched": true,
     "checked_at": "2026-12-22",
     "parser_version": 4
   },
@@ -67926,6 +67974,38 @@
     "salary_max_annual": "",
     "reject_reason": "no sponsorship",
     "source_fetched": true,
+    "checked_at": "2026-12-22",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b29a08b8c05d77f412730f7": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "Yes",
+    "salary": "$199K/yr - $344K/yr",
+    "salary_min_annual": 199000,
+    "salary_max_annual": 344000,
+    "reject_reason": "",
+    "source_fetched": true,
+    "checked_at": "2026-12-22",
+    "parser_version": 4
+  },
+  "https://jobright.ai/jobs/info/6b2a1b53095adb9185295bd8": {
+    "ng_confidence": "Uncertain",
+    "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
     "checked_at": "2026-12-22",
     "parser_version": 4
   },
@@ -86451,6 +86531,22 @@
     "reject_reason": "senior-level title: Architect",
     "source_fetched": false,
     "checked_at": "2026-09-06",
+    "parser_version": 4
+  },
+  "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/System-Software-Engineer---New-College-Grad-2027_JR2031573": {
+    "ng_confidence": "Confirmed",
+    "ng_evidence": "title says New College Grad",
+    "experience_requirement": "",
+    "citizenship_required": "Unknown",
+    "sponsorship": "Unknown",
+    "visa_evidence": "",
+    "phd_required": "No",
+    "salary": "Not listed",
+    "salary_min_annual": "",
+    "salary_max_annual": "",
+    "reject_reason": "",
+    "source_fetched": false,
+    "checked_at": "2026-12-22",
     "parser_version": 4
   },
   "https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-MA-Westford/Software-Verification-Engineer---New-College-Grad-2027_JR2031657": {
