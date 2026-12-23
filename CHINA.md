@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2026-12-22** · Open roles: **185**
+> Last automated update: **2026-12-23** · Open roles: **185**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -104,7 +104,7 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-08-14 | **StepFun (阶跃星辰)** | [后端研发工程师（语音API）](https://app.mokahr.com/social-recruitment/step/94904#/job/4f6a9a18-e50c-43fa-92b1-97c08b09cc9d) | AI Infrastructure / Systems | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-08-14 | **StepFun (阶跃星辰)** | [功耗工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/7d854195-6f72-4ed9-9ad8-30c7fbd6cc20) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-08-14 | **StepFun (阶跃星辰)** | [数据平台研发（API商业化数仓）](https://app.mokahr.com/social-recruitment/step/94904#/job/cc447774-4457-4260-b165-6ffac7c63e83) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
-| 2026-08-14 | **StepFun (阶跃星辰)** | [测试开发工程师-（API产品研发）](https://app.mokahr.com/social-recruitment/step/94904#/job/c9d919dd-43cf-4e43-a9ef-ce35737a799e) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-08-14 | **StepFun (阶跃星辰)** | [测试开发工程师（API产品研发）](https://app.mokahr.com/social-recruitment/step/94904#/job/c9d919dd-43cf-4e43-a9ef-ce35737a799e) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-08-12 | **StepFun (阶跃星辰)** | [影像效果工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/613707b8-24e7-45d0-8ad0-f6853848f994) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-07-28 | **Ubiquant (九坤)** | [【梧桐计划】Quantitative Risk Analyst](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/f3b2fbfe-4e46-49c1-80f1-64e513fe27a2) | Quantitative Finance | 北京市 · 海淀区 / 上海市 · 虹口区 | Full-time | Confirmed campus |
 | 2026-07-27 | **Ubiquant (九坤)** | [【梧桐计划】策略组合管理开发工程师](https://app.mokahr.com/campus_apply/ubiquantrecruit/37031#/job/373d7781-469c-47d1-ad48-965949db3fec) | Quantitative Finance | 北京市 · 海淀区 / 上海市 · 虹口区 | Full-time | Confirmed campus |
