@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2026-12-23** · Open roles: **185**
+> Last automated update: **2026-12-23** · Open roles: **186**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -8,6 +8,7 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 
 | Posted | Company | Role | Track | Location | Type | Eligibility |
 |---|---|---|---|---|---|---|
+| 2026-12-23 | **StepFun (阶跃星辰)** | [多模态数据算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/fcefd04c-a43e-4a95-9076-0f82c98fc2f3) | AI / ML | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-12-09 | **DeepSeek / High-Flyer** | [具身研发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/3326d910-19ce-4e6d-841c-97f478587c1e) | Software Engineering | 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-12-07 | **Century Frontier (世纪前沿)** | [AI基础设施工程师AI Infrastructure Engineer（应届）](https://app.mokahr.com/campus_apply/centuryfrontier/24842#/job/f2cde231-061a-4618-8991-4c73e720a66b) | AI Infrastructure / Systems | 广东 · 南山区 / 上海市 · 徐汇区 | Full-time | Confirmed campus |
 | 2026-12-07 | **Century Frontier (世纪前沿)** | [量化交易员Quantitative Execution Trader（应届）](https://app.mokahr.com/campus_apply/centuryfrontier/24842#/job/e0ab12d2-675b-43f0-b5e1-4fc8231cb618) | Quantitative Finance | 广东 · 南山区 / 上海市 · 徐汇区 | Full-time | Confirmed campus |

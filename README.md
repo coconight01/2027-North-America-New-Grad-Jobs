@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-23** · Open roles: **4415**
+> Last automated update: **2026-12-23** · Open roles: **4420**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -18,21 +18,21 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Group | Active roles |
 |---|---:|
-| **Big Tech & Frontier AI** | 346 |
+| **Big Tech & Frontier AI** | 347 |
 | **AI Infra / Systems** | 25 |
 | **Quant / HFT** | 138 |
-| **Other high-value tech** | 50 |
-| **ByteDance / TikTok** (separate) | 548 |
-| Other companies | 3308 |
+| **Other high-value tech** | 51 |
+| **ByteDance / TikTok** (separate) | 549 |
+| Other companies | 3310 |
 
 ### Big Tech & Frontier AI
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
+| 2026-12-23 | **NVIDIA** | [System Software Engineer - New College Grad 2027](https://jobright.ai/jobs/info/6b2a04138c05d77f412756e8) | $109K/yr - $214K/yr | Santa Clara, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-23 | **Amazon** | [Software Development Engineer, AWS Data Services, Early Career - 2027 (US)](https://jobright.ai/jobs/info/6b2af547fa9450e2fd07d6ab) | Not listed | Boston, MA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-23 | **NVIDIA** | [Software Engineer, Full Stack - New College Grad 2027](https://jobright.ai/jobs/info/6b2b1d510f76006e96e0f102) | Not listed | Santa Clara, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-22 | **Amazon** | [Software Development Engineer, AWS Data Services, Early Career - 2027 (US)](https://www.amazon.jobs/en/jobs/10636036/software-development-engineer-aws-data-services-early-career-2027-us) | Not listed | Seattle, WA | ❔ | ✅ Confirmed | — |
-| 2026-12-22 | **NVIDIA** | [Software Engineer, Full Stack - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Software-Engineer--Full-Stack---New-College-Grad-2027_JR2031572) | Not listed | US, CA, Santa Clara | ❔ | ✅ Confirmed | — |
 | 2026-12-22 | **Google** | [Software Engineer, AI/Machine Learning, Geo Data Quality](https://www.google.com/about/careers/applications/jobs/results/91805137802011334) | $147000 - $210000 | Mountain View, CA, USA | ❔ | ❔ Review | — |
 | 2026-12-18 | **Anthropic** | [Associate Applied AI, Rotational Program](https://job-boards.greenhouse.io/anthropic/jobs/5446014008) | $190,000–$190,000 | San Francisco, CA | ❔ | ❔ Review | — |
 | 2026-12-17 | **Apple** | [AI and Machine Learning Resident - Siri Speech](https://jobs.apple.com/en-us/details/200700430) | Not listed | Cupertino, CA | ❔ | ❔ Review | — |
@@ -104,8 +104,8 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
-| 2026-12-18 | **Roblox** | [Data Scientist – PhD Early Career - Safety](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) | Not listed | San Mateo, CA / San Mateo, CA, United States | ❔ | ✅ Confirmed | PhD only |
-| 2026-12-16 | **Roblox** | [\[2027\] Machine Learning Engineer, Early Career](https://job-boards.greenhouse.io/roblox/jobs/8486186) | Not listed | San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
+| 2026-12-18 | **Roblox** | [Data Scientist PhD Early Career - Economy](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) | Not listed | San Mateo, CA / San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
+| 2026-12-18 | **Roblox** | [Machine Learning Engineer – Early Career](https://careers.roblox.com/jobs/8486186?gh_jid=8486186) | Not listed | San Mateo, CA / San Mateo, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-13 | **Snap** | [Software Engineer - Augmented Reality - Level 3](https://snapchat.wd1.myworkdayjobs.com/en-US/snap/job/Los-Angeles-California/Software-Engineer--Augmented-Reality--Level-3_R0047766-1) | $195k/yr | Los Angeles, CA +2 | ❔ | ❔ Review | — |
 | 2026-12-10 | **Coinbase** | [Data Analytics Engineer](https://www.coinbase.com/careers/positions/8447396?gh_jid=8447396) | $117,385 — $138,100 | Remote - USA | ❔ | ❔ Review | — |
 | 2026-12-09 | **Uber** | [Software Engineer I - AV Labs - Platform](https://www.uber.com/global/en/careers/list/305890) | $173k/yr | Sunnyvale, CA | ❔ | ✅ Confirmed | — |
@@ -124,7 +124,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 ## ByteDance / TikTok
 
-<details><summary><b>548 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>549 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
@@ -141,13 +141,13 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-19 | **ByteDance** | [New Grad 2027: Machine Learning Engineer (AML-Engine-Orchestration)](https://joinbytedance.com/search/7671141679848933685) | $128000 - $256000 annually | San Jose, CA | ❔ | ✅ Confirmed | — |
 | 2026-12-19 | **ByteDance** | [New Grad 2027: Machine Learning System Scheduling Engineer (Applied Machine Learning)](https://joinbytedance.com/search/7667727006294214965) | $128000 - $256000 annually | San Jose, CA +2 | ❔ | ✅ Confirmed | — |
 
-_Showing 12 of 548 active roles. Use the Job Radar for all roles._
+_Showing 12 of 549 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4415 active roles**. Featured groups account for **559** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4420 active roles**. Featured groups account for **561** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
