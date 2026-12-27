@@ -26,34 +26,37 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 643,
-    "new_job_candidates": 126,
-    "high_potential_title_candidates": 594
+    "priority_company_candidates": 647,
+    "new_job_candidates": 142,
+    "high_potential_title_candidates": 596
   },
-  "veto_counts": {},
-  "exact_tracked_jobs_removed": 0,
+  "veto_counts": {
+    "explicit 2026-only title": 5,
+    "non-full-time program title": 9
+  },
+  "exact_tracked_jobs_removed": 13,
   "candidates": [
     {
       "machine_rank": 1,
-      "machine_score": 95,
+      "machine_score": 92,
       "machine_tier": "Top",
-      "machine_reason": "best track: Performance / Runtime; resume overlap: GPU communication / performance, profiling / performance modeling; skills: C++, Python, CUDA",
+      "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, PyTorch, JAX; role shape: early-career SWE; new-grad: confirmed",
       "company_priority": "",
-      "company": "Tapestry",
-      "role": "2027 PhD Resident, Power Systems Simulation",
-      "category": "Infrastructure / Systems",
-      "location": "Mountain View, CA (",
-      "salary": "$109,000 - $157,000",
-      "salary_max_annual": 157000,
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+      "company": "Atoms",
+      "role": "AI Researcher - New Grad - BS/MS",
+      "category": "Other",
+      "location": "San Francisco, CA",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says New Grad",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-26",
-      "source": "GitHub:zapplyjobs/New-Grad-Hardware-Engineering-Jobs-2027:README.md",
+      "posted_date": "2026-12-27",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994298002",
-      "jd_excerpt": "Job Application for 2027 PhD Resident, Power Systems Simulation at Tapestry Back to jobs New 2027 PhD Resident, Power Systems Simulation Mountain View, CA (HQ) Apply About Tapestry Tapestry is a group within Google working to build the AI-powered electric grid. We are tackling one of the world’s most important infrastructure challenges: helping the energy system become more visible, understandable, reliable, affordable, abundant, and clean. Originally born at X, Alphabet’s moonshot factory, Tapestry brings together experts in energy, AI, software engineering, and products to build tools that help the electricity ecosystem plan smarter, move faster, and operate more efficiently. This is a global effort. Tapestry supports partners across the U.S., U.K., Chile, New Zealand, Australia, and Brazil as they work toward a cleaner, more resilient energy future. Joining Tapestry means doing high-impact work with a multidisciplinary team tackling a problem that matters at global scale. Learn more about our team and our mission here . About the role We are looking for a PhD Resident to join Tapestry’s Grid Computations team for a 6-month residency based in Mountain View, CA, and help develop advanced computational technologies that are transforming the future of the electric grid. This is an exciting opportunity to work at the intersection of scientific computing, applied mathematics, software engineering, and power systems. You will research, prototype, and evaluate innovative numerical methods and computational models that improve the speed, accuracy, and reliability of electric grid simulations. Working alongside experienced software engineers and power systems experts, you will own a meaningful research project and contribute to technologies that address the challenges of integrating renewable energy and inverter-based resources into the modern electric grid. How you will make 10X impact Own a research-focused project in power system simulation, from problem formulation through prototyping and evaluation, with guidance from experienced mentors. Develop and test numerical algorithms and component models that capture the dynamic behavior of electric grids and connected equipment. Evaluate innovative computational approaches for accuracy, numerical stability, and runtime performance, translating promising research into well-tested software. Develop high-performance scientific software for CPU and GPU execution while gaining experience with production-quality engineering practices. Collaborate with software engineers and power systems experts through technical design discussions and code reviews. Document and present your research findings, technical contributions, and recommendations to a multidisciplinary team. What you should have: Currently enrolled in a PhD program in Electrical Engineering, Applied Mathematics, Computer Science, Physics, or a related field. Coursework or research experience in numerical methods, such as solving systems of linear and nonlinear equations, numerical integration of differential equations, or sparse linear algebra. Proficiency in Python and experience with scientific computing libraries such as NumPy and SciPy. Foundational knowledge of power systems, control systems, or circuit analysis. Strong analytical and problem-solving skills, with the ability to explore open-ended research questions in a collaborative environment. It’d be great if you also had one or more of these: Experience with power system or electromagnetic transient (EMT) simulation tools such as PSCAD, EMTP, PSS/E, or Simulink/Simscape Electrical. Familiarity with modeling inverter-based resources, generators, or their control systems. Experience with high-performance or GPU computing using technologies such as Numba, CUDA, or C++, and performance profiling. Our values Take charge : We take initiative and own outcomes that move the mission forward. Transform with purpose: We build solutions that solve real problems and create meaningful impact. Be a Tapestry, not a thread : We collaborate across diverse skills and perspectives to achieve more than we can individually. Always fine-tune : We stay curious, seek feedback, and refine our understanding as we learn. Stay grounded: We listen openly, value different perspectives, and stay focused on what matters most. What we offer A culture that supports growth, ownership, and meaningful impact, along with: Competitive salary and equity Medical, dental, and vision coverage Generous PTO and flexible hybrid work model 401(k) with employer contribution Professional development The ability to work on important real-world problems within an Alphabet-backed environment The US base salary range for this position is $109,000 - $157,000 + benefits. Our salary ranges are determined by role, level, and location. Within the range, individual pay is determined by work location and additional factors, including job-related skills, experience, and relevant education or training. Your recruite",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8980548002",
+      "jd_excerpt": "Job Application for AI Researcher - New Grad (BS/MS) at Atoms Back to jobs AI Researcher - New Grad (BS/MS) San Francisco, CA Apply Who we are Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more scalable, and more productive. This work requires more than robotics. It requires deep integration across AI, hardware, software, operations, manufacturing, and real estate. We don’t just build machines in a lab. We deploy them into real environments, operate them, learn from them, and improve them until they work at scale. We are researchers, roboticists, engineers, and builders. We believe the next great technology companies will not only transform information, but the physical systems that shape everyday life. If you want to work on hard problems with real-world impact, join us. About the role We are seeking a full-time AI Researcher (New Grad) to join our founding team and bridge the gap between high-level AI research and real-world physical actuation for our next-generation autonomous transport platforms. In this role, you will contribute directly to core research initiatives on Perception, World Models, and Action models. You will help translate cutting-edge theoretical breakthroughs into scalable, real-world deployment on physical autonomous systems, driving how our platforms perceive, simulate, and navigate complex environments. What you’ll do Train, evaluate, and fine-tune multimodal models that map real-time sensor inputs and behavioral goals to vehicle actuation. Experiment with generative world model architectures using multi-sensor log data to improve simulation fidelity and trajectory querying. Prototype, benchmark, and scale reinforcement learning (RL), trajectory planning, and model distillation algorithms based on state-of-the-art literature. Integrate emerging AI research models into internal training and deployment pipelines, optimizing for latency and physical vehicle constraints. Systematically analyze edge cases and failure modes in novel, unstructured operating environments to iterate on model performance and stability. Design and run rigorous closed-loop simulation benchmarks alongside engineering and validation teams to identify bottlenecks and guide model improvements. Collaborate with cross-functional teams across hardware, systems, and robotics software to test and validate models on physical fleets. What we're looking for Education: Recent graduate or completing a Bachelor’s or Master’s degree in Computer Science, EECS, Robotics, AI, or a closely related quantitative field. Core Expertise: Coursework, substantial project experience, or research background focused on at least one of the following domains: Generative World Models / Video Generation / Diffusion Models Vision-Language-Action (VLA) models or embodied AI Reinforcement Learning (RL), trajectory optimization, or decision-making systems Large-scale multimodal Transformer architectures applied to robotics or spatio-temporal data Framework Fluency: Advanced hands-on proficiency with PyTorch or JAX for training, fine-tuning, and evaluating neural network architectures. Programming: Strong programming skills in Python and working knowledge of C++ (C++14 or newer). Preferred qualifications Prior internship, co-op, or published academic research experience in autonomous driving, mobile robotics, computer vision, or spatial AI. Experience working with simulation environments (e.g., Isaac Sim, CARLA) or robotic hardware platforms. Familiarity with model optimization techniques (e.g., quantization, TensorRT, ONNX) for edge compute deployment. Why join us At Atoms, you’ll work on one of the defining challenges of our time bringing automation into the physical world to drive real, lasting impact. We exist to uncover valuable unknown truths and turn them into progress, which means constantly pushing beyond what’s known and building what doesn’t yet exist. The work is ambitious and often challenging, but it’s grounded in a shared sense of purpose and a team committed to seeing it through together. Our work only matters if it serves others, and we know that meaningful progress depends on the trust of the people we serve and the strength of our team so we invest in both, creating an environment where you can do your best work and grow. What else you need to know This role is based in our Mountain View or San Francisco office. Atoms is a company driven by invention and con",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -485,31 +488,6 @@
     },
     {
       "machine_rank": 19,
-      "machine_score": 82,
-      "machine_tier": "Strong",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python, PyTorch; role shape: entry-level ML role",
-      "company_priority": "",
-      "company": "Cambridge Consultants",
-      "role": "Graduate Human-Centric AI Engineer (2027 start)",
-      "category": "AI / Machine Learning",
-      "location": "United States",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-26",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://bandana.com/jobs/cbece735-bb24-4301-9fa7-ab102c5fa808",
-      "jd_excerpt": "Cambridge Consultants Jobs - Graduate Human-Centric AI Engineer (2027 start) Use current location Enter Remote Enter Use current location Enter Remote Enter Search jobs Graduate Human-Centric AI Engineer (2027 start) Cambridge Consultants Pay not disclosed About the Job Overview Cambridge Consultants' Human-Machine Understanding (HMU) group is looking for a g raduate n engineer to work at the intersection of AI, cognitive science, and human-machine interaction. This is an exciting opportunity to take an active role in the group's mission to build the next generation of intuitive human interactive technologies. HMU is building the technical framework of Intelligent Interfaces for modern digital and physical AI: a dedicated layer of intelligence that enables machines to perceive, reason about, and adapt to human behaviour and intent in real time. We apply this approach to diverse use cases, from robotics and automation in industrial and consumer settings, to agentic coaches and AI assistants in sports and healthcare.  This is an opportunity to contribute to technical ideas and help shape the development of an emerging capability. Successful candidates can join us between May and October 2027. There is no deadline for this role, as we recruit on a rolling basis. We encourage you to apply as soon as possible. What we offer As part of an emerging capability, with support and guidance from your team, you will exploreand push the boundaries of the state-of-the-art in human-interactive AI. You will contribute to the development of our HMU framework, supporting work across multi-modal human sensing and fusion, human-centric contextual modelling, and agentic workflows that can leverage this context to support human users proactively. You will have the opportunity to explore the art of the possible, drawing on ideas from fields such as Psychology and Cognitive Science, Affective Computing, Human-Robot Interaction, and Cognitive Robotics, and help turn emerging concepts into robust, real-world interactive AI pipelines. We are a nurturing team. You will be supported to develop your career in the direction you want, with mentoring and training provided. Opportunities for development and progression are varied and will be tailored to your interests, experience, and skills, with scope to build your expertise and, over the course of your career, develop into areas of greater technical, commercial and/or programme, and leadership responsibility. What you will do Deliver on diverse client projects, from supporting the design and running of human subjects' studies for science-backed HMI/HRI design, to technical development of novel interfaces and interaction paradigms. Support technical research on understanding the art of the possible in human-machine understanding and translating it into robust industrial solutions through technical prototypes. Work with colleagues across Cambridge Consultants to translate deep technical insights into compelling narratives and functional systems for our clients, and academic audiences. Examples of projects undertaken by the team: Building contextual understanding into Physical AI systems for adaptive human-robot interaction Developing human-centric AI to assist with curating personalised music playlists for people living with dementia through behavioural monitoring Mapping the current space and future potential of human-machine understanding with Capgemini What you can bring An excellent degree or PhD in Computer Science, Robotics, or a related field with emphasis on computational modelling or AI. High proficiency in Python and experience with AI/ML frameworks (e.g. PyTorch). You should be comfortable building and debugging complex, real-time systems. The ability to work independently with the wider team across multiple disciplines , driving your own curiosity with the curiosity and drive to explore new topics and proactively building prototypes that demonstrate your ideas. In addition, any of the following is highly desired: Experience in at least one of these areas would be advantageous though not a necessity: Prior experience of human subject research; from experiment protocol and methodology development, to conducting experiments, analysis of data and synthesis of insights. Experience with ethics committees is highly valued. This can be gained through university projects, industry experience or personal projects. Experience in technical realization of HRI/HCI systems, such as cognitive architectures, multi-modal perception pipelines, or affective computing. Experience with agentic AI workflows, knowledge graphs, and complex state-machine architectures. Development of software for distributed real-time physical systems or robotics (e.g., ROS2). Some projects at Cambridge Consultants are subject to security restrictions. This role requires you to obtain a Security Check (SC) level security clearance  ( United Kingdom Security Vetting: Applicant ). You must be able to work in the UK without",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 20,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -534,7 +512,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 21,
+      "machine_rank": 20,
       "machine_score": 82,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -559,7 +537,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 22,
+      "machine_rank": 21,
       "machine_score": 87,
       "machine_tier": "Top",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -584,7 +562,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 23,
+      "machine_rank": 22,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -609,7 +587,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 24,
+      "machine_rank": 23,
       "machine_score": 83,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python; new-grad: confirmed",
@@ -634,7 +612,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 25,
+      "machine_rank": 24,
       "machine_score": 82,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, profiling / performance modeling; skills: Python; new-grad: likely",
@@ -659,107 +637,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 26,
-      "machine_score": 79,
+      "machine_rank": 25,
+      "machine_score": 76,
       "machine_tier": "Strong",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: Python, PyTorch, JAX",
+      "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, distributed training / parallelism; skills: C++, Python, PyTorch, JAX; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
       "company_priority": "",
-      "company": "Tapestry",
-      "role": "2027 PhD Resident, Machine Learning & Optimization",
-      "category": "AI / Machine Learning",
-      "location": "Mountain View, CA (",
-      "salary": "$109,000 - $157,000",
-      "salary_max_annual": 157000,
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-26",
-      "source": "GitHub:zapplyjobs/New-Grad-Jobs-2027:README.md",
-      "official_source": false,
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994312002",
-      "jd_excerpt": "Job Application for 2027 PhD Resident, Machine Learning & Optimization  at Tapestry Back to jobs New 2027 PhD Resident, Machine Learning & Optimization Mountain View, CA (HQ) Apply About Tapestry Tapestry is a group within Google working to build the AI-powered electric grid. We are tackling one of the world’s most important infrastructure challenges: helping the energy system become more visible, understandable, reliable, affordable, abundant, and clean. Originally born at X, Alphabet’s moonshot factory, Tapestry brings together experts in energy, AI, software engineering, and products to build tools that help the electricity ecosystem plan smarter, move faster, and operate more efficiently. This is a global effort. Tapestry supports partners across the U.S., U.K., Chile, New Zealand, Australia, and Brazil as they work toward a cleaner, more resilient energy future. Joining Tapestry means doing high-impact work with a multidisciplinary team tackling a problem that matters at global scale. Learn more about our team and our mission here . About the role We are looking for a PhD Resident to join Tapestry for a 6-month residency based in Mountain View, CA, and develop innovative mathematical optimization and machine learning methods for large-scale electric grid planning and operations. This is an exciting opportunity to work at the intersection of operations research, artificial intelligence, applied mathematics, and power systems. You will explore learning-to-optimize approaches that combine mathematical optimization with machine learning to address complex computational challenges, improve solver performance, and preserve physical feasibility. Working alongside experts in optimization and machine learning, you will own a meaningful research project with the opportunity to translate cutting-edge research into practical engineering applications and pursue publication in leading optimization, machine learning, or power systems research venues. Your work will contribute to building a more reliable, resilient, and sustainable electric grid. How you will make 10X impact Formulate and prototype hybrid optimization and machine learning algorithms for complex electric grid planning and operational challenges. Explore approaches that combine mathematical optimization, decomposition techniques, and learned predictors to improve computational efficiency while maintaining physical feasibility. Evaluate hybrid methods against established classical optimization approaches, measuring computational performance, solution quality, and reliability. Design reproducible experiments using publicly available power systems and optimization benchmarks, leveraging open-source optimization and grid simulation tools. Collaborate with optimization researchers, machine learning engineers, and power systems experts through technical design discussions and code reviews. Document research findings and contribute to publication-quality research or technical reports. What you should have: Currently enrolled in a PhD program in Computer Science, Operations Research, Applied Mathematics, Electrical Engineering, or a related engineering or quantitative field. Strong foundation in mathematical optimization, including linear, mixed-integer, or nonlinear programming, with algorithmic experience in decomposition, cutting planes, or large-scale solver workflows. Hands-on research experience applying machine learning to optimization or scientific and engineering systems, including approaches such as active constraint screening, predict-and-search, learning-to-optimize, or structured and graph-based machine learning. Proficiency in Python or Julia, with hands-on experience using optimization modeling tools and solvers such as Pyomo, JuMP, CVXPY, HiGHS, Ipopt, Gurobi, or SCIP, as well as modern machine learning frameworks such as PyTorch or JAX. Demonstrated ability to conduct independent, rigorous research, as evidenced by publications or preprints in venues such as INFORMS, IEEE TPWRS, NeurIPS, ICML, or related research venues. It’d be great if you also had one or more of these: Familiarity with power systems modeling, including AC and DC optimal power flow, N-1 security-constrained analysis, or unit commitment, and open-source grid modeling tools such as PyPSA, pandapower, UnitCommitment.jl, or PowerModels.jl. Experience with uncertainty calibration, active learning, or safe fallback strategies when combining machine learning predictions with exact optimization solvers. Familiarity with high-performance scientific computing or GPU-accelerated numerical methods. Interest in translating research prototypes into clean, reusable software in collaboration with cross-functional engineering teams. Our values Take charge : We take initiative and own outcomes that move the mission forward. Transform with purpose: We build solutions that solve real problems and create meaningful impact. Be a Tapestry, not a thread : We collaborate across diverse skills and per",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 27,
-      "machine_score": 78,
-      "machine_tier": "Strong",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: Python, PyTorch, JAX",
-      "company_priority": "",
-      "company": "Tapestry",
-      "role": "2027 AI PhD Resident, Grid Planning & Expansion",
+      "company": "Atoms",
+      "role": "AI Researcher - New Grad - PhD",
       "category": "Other",
-      "location": "Mountain View, CA (",
-      "salary": "$109,000 - $157,000",
-      "salary_max_annual": 157000,
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-26",
-      "source": "GitHub:zapplyjobs/New-Grad-Hardware-Engineering-Jobs-2027:README.md",
-      "official_source": false,
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994308002",
-      "jd_excerpt": "Job Application for 2027 AI PhD Resident, Grid Planning & Expansion at Tapestry Back to jobs New 2027 AI PhD Resident, Grid Planning & Expansion Mountain View, CA (HQ) Apply About Tapestry Tapestry is a group within Google working to build the AI-powered electric grid. We are tackling one of the world’s most important infrastructure challenges: helping the energy system become more visible, understandable, reliable, affordable, abundant, and clean. Originally born at X, Alphabet’s moonshot factory, Tapestry brings together experts in energy, AI, software engineering, and products to build tools that help the electricity ecosystem plan smarter, move faster, and operate more efficiently. This is a global effort. Tapestry supports partners across the U.S., U.K., Chile, New Zealand, Australia, and Brazil as they work toward a cleaner, more resilient energy future. Joining Tapestry means doing high-impact work with a multidisciplinary team tackling a problem that matters at global scale. Learn more about our team and our mission here . About the role We are looking for an AI Resident for a 6-month residency based in Mountain View, CA, to work on verifiable machine learning (ML) and learned search methods for electric grid planning, focused on connecting new clean energy resources and large loads faster. You will work with mentors across ML, optimization, and power systems to build learned search and feasibility models backed by physical verification under uncertainty. You will own an open-ended research project with the goal of publishing at a leading ML, optimization, or energy venue (e.g., NeurIPS, ICML, ICLR, or IEEE TPWRS) and contribute tested code to Tapestry’s grid planning technology. How you will make 10X impact Build physics-informed ML models (neural surrogates, transformers, graph networks, or neural operators) to predict feasibility and failure modes on large physical networks. Develop ML-guided search and optimization methods (amortized search, learned discrete optimization) that explore large decision spaces faster than classical solvers while preserving physical guarantees. Design decision-making under uncertainty and active-querying methods to identify which unknown grid parameters matter most for upgrade decisions. Test, evaluate, and validate your methods in collaboration with ML and power systems mentors using large-scale grid networks. Work toward a first-author research publication in a leading ML, optimization, or energy venue and contribute well-tested, high-quality Python code to Tapestry’s software platform. What you should have: Currently enrolled in a PhD program in Machine Learning, Computer Science, Operations Research, Applied Mathematics, Applied Physics, Electrical Engineering, or a related quantitative field. Research experience in one or more of the following: verifiable or physics-informed ML, scientific ML and surrogate modeling (transformers, GNNs, or neural operators), combinatorial or discrete optimization (learning to optimize, RL/search, MILP/MINLP), or decision-making under uncertainty. Strong Python skills (PyTorch, JAX, NumPy/SciPy), familiarity with AI-native development workflows, and the ability to write clean, reproducible code. Demonstrated ability to conduct independent research and rigorous ablation studies, as evidenced by papers, preprints, or open-source code. Interest in applying AI and optimization to energy and physical infrastructure problems. Prior power systems experience is not required. It’d be great if you also had one or more of these: Experience with hybrid ML-solver workflows, constrained optimization tools (Gurobi, HiGHS, CP-SAT, or CVXPY), or formal or physical verification of ML outputs. Background in active learning, value of information, or stochastic or distributionally robust optimization. Prior experience with power systems (power-flow modeling, transmission planning, or grid simulation benchmarks) or large-scale network flow problems. Our values Take charge : We take initiative and own outcomes that move the mission forward. Transform with purpose: We build solutions that solve real problems and create meaningful impact. Be a Tapestry, not a thread : We collaborate across diverse skills and perspectives to achieve more than we can individually. Always fine-tune : We stay curious, seek feedback, and refine our understanding as we learn. Stay grounded: We listen openly, value different perspectives, and stay focused on what matters most. What we offer A culture that supports growth, ownership, and meaningful impact, along with: Competitive salary and equity Medical, dental, and vision coverage Generous PTO and flexible hybrid work model 401(k) with employer contribution Professional development The ability to work on important real-world problems within an Alphabet-backed environment The US base salary range for this position is $109,000 - $157,000 + benefits. Our salary ranges are determined by role, level, and location. Within the range,",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 28,
-      "machine_score": 77,
-      "machine_tier": "Strong",
-      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon.com Services LLC",
-      "role": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US)",
-      "category": "AI / Machine Learning",
-      "location": "Bellevue, WA (+4 others)",
+      "location": "San Francisco, CA",
       "salary": "Not listed",
       "salary_max_annual": "",
       "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
+      "ng_evidence": "title says New Grad",
       "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-26",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://atoz.amazon/en-us/jobs/job/10637561",
-      "jd_excerpt": "Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) - Job ID: 10637561 | AtoZ Amazon You need to enable JavaScript to run this app. Skip to main content English (US) Appearance Log in Home Discover Jobs Jobs Find jobs My applications Workplace Career programs Hiring resources Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) Sunnyvale, CA, USA • Seattle, WA, USA • Bellevue, WA, USA • Arlington, VA, USA • New York, NY, USA Full time Posted Dec 24, 2026 ID: 10637561 Apply now Save job Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) Description There’s a universe of opportunity at Amazon. At Amazon, your career doesn’t follow a straight line. It accelerates, twists, and challenges you in ways you never expected. From the moment you join, you’re part of something big: building products or services that reach millions and shaping how people live, work, and connect every day. This is where your ideas turn into real impact. You’ll work with world class tools, global platforms, and systems built to operate at an extraordinary scale. You’ll move fast, experiment and launch solutions that matter. With endless opportunities to explore across teams and roles, you’ll learn quickly, apply what you know and discover skills you didn’t know existed. This is an environment designed for builders who want to see the impact of their work in the world. Ready to start your adventure? With teams across the Amazon universe, you don’t have to choose one path too early. You’ll take ownership, build new skills, and shape a career that evolves as you do. We're looking for curious minds who think big and want to define tomorrow's technology. Here, you'll grow into the high-impact engineer you know you can be, supported by a culture of learning and mentorship. Every day brings exciting new challenges and opportunities for personal growth. We will take your location preferences into consideration. Preferences are based on business availability and are not guaranteed. Applicants will be considered at all locations in the United States. During your application, you will have the opportunity to highlight your expertise in one or more specialized areas. While team placement is based on business needs, sharing your specific skills and interests helps us better align your experience with potential roles. Applications are reviewed on a rolling basis. For an update on your status or to confirm your application was submitted successfully, please login to your candidate portal at Amazon.jobs. Amazon works with a high volume of applicants so we appreciate your patience as we review applications. Key job responsibilities • Collaborate and communicate effectively with experienced cross-disciplinary Amazonians to design, build, and operate innovative products and services that delight our customers, while participating in technical discussions to drive solutions forward. • Break down complex, ambiguous problems into well-defined, solvable components before implementation. • Contribute to the design and development of scalable, reliable services, with distributed-systems scope varying by team. • Conduct code reviews as a core engineering practice, providing constructive feedback and validating correctness. • Contribute to clear and accurate technical documentation. • Use GenAI and AI-powered tools to enhance development productivity, and critically validate, verify, and integrate AI-generated code, exercising sound judgement about when to trust AI output. • Write clean, maintainable code following best practices and design patterns. • Work in an agile environment practicing CI/CD principles while participating in operational responsibilities including on-call duties. • Demonstrate operational excellence through monitoring, troubleshooting, and resolving production issues. Basic qualifications Are 18 years of age or older Experience with at least one general-purpose programming language such as Java, Python, C++, C#, Go, Rust, or TypeScript Experience with data structure implementation, basic algorithm development, and/or object-oriented design principles Experience using AI-assisted development tools in academic or professional settings Currently has, or is in the process of obtaining, a Bachelor's degree or above in Computer Science, Computer Engineering, Data Science, Information Systems, or related STEM fields Preferred qualifications Experience from previous technical internship(s) or demonstrated project experience Experience with one or more of the following: AI tools for development productivity, Cloud platforms (preferably AWS), Database systems (SQL and NoSQL), Contributing to open-source projects, Version control systems, Debugging and troubleshooting complex systems Demonstrated ability to learn and adapt to new technologies quickly Basic understanding of software development lifecycle (SDLC) Strong problem-solvi",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 29,
-      "machine_score": 74,
-      "machine_tier": "Strong",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: GPU communication / performance, systems scheduling / planning; skills: Python",
-      "company_priority": "",
-      "company": "Tapestry",
-      "role": "2027 PhD Resident, Power Systems Optimization & Control",
-      "category": "Infrastructure / Systems",
-      "location": "Mountain View, CA (",
-      "salary": "$109,000 - $157,000",
-      "salary_max_annual": 157000,
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-26",
-      "source": "GitHub:zapplyjobs/New-Grad-Hardware-Engineering-Jobs-2027:README.md",
+      "phd_required": "Yes",
+      "posted_date": "2026-12-27",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
-      "url": "https://job-boards.greenhouse.io/tapestryenergy/jobs/8994289002",
-      "jd_excerpt": "Job Application for 2027 PhD Resident, Power Systems Optimization & Control at Tapestry Back to jobs New 2027 PhD Resident, Power Systems Optimization & Control Mountain View, CA (HQ) Apply About Tapestry Tapestry is a group within Google working to build the AI-powered electric grid. We are tackling one of the world’s most important infrastructure challenges: helping the energy system become more visible, understandable, reliable, affordable, abundant, and clean. Originally born at X, Alphabet’s moonshot factory, Tapestry brings together experts in energy, AI, software engineering, and products to build tools that help the electricity ecosystem plan smarter, move faster, and operate more efficiently. This is a global effort. Tapestry supports partners across the U.S., U.K., Chile, New Zealand, Australia, and Brazil as they work toward a cleaner, more resilient energy future. Joining Tapestry means doing high-impact work with a multidisciplinary team tackling a problem that matters at global scale. Learn more about our team and our mission here . About the role We are looking for a PhD Resident in Power Systems Optimization & Control to join Tapestry’s Grid Computations team for a 6-month residency based in Mountain View, CA, and help advance innovative technologies for the future of the electric grid. This is an exciting opportunity to work at the intersection of mathematical optimization, advanced control systems, energy storage, and power systems engineering. You will explore and develop optimization and control methods for energy storage systems that support large-scale dynamic loads and the evolving demands of modern electric grids. Working alongside experts in computational science and power systems engineering, you will own a meaningful research project focused on translating advanced mathematical models into practical, physically validated engineering solutions. Your work will contribute to more reliable, efficient, and cost-effective grid interconnections. How you will make 10X impact Develop and evaluate optimization methods for energy storage sizing and control across multiple operating timescales. Formulate mathematical optimization models that incorporate hardware requirements, predictive control strategies, and relevant utility grid-code constraints. Explore and validate control strategies using power system simulations, including electromagnetic transient (EMT) simulations. Conduct sensitivity analyses to evaluate how operating requirements, control parameters, and system constraints influence energy storage sizing, performance, and cost. Collaborate with computational scientists, power systems engineers, and cross-functional teams to translate research findings into practical engineering applications. Document and present your research findings, technical contributions, and recommendations to a multidisciplinary team. What you should have: Currently enrolled in a PhD program in Electrical Engineering (Power Systems, Power Electronics, or Control Systems), Operations Research, Applied Mathematics, Computational Science, or a related quantitative field. Strong foundation in mathematical optimization, including linear programming (LP), mixed-integer linear programming (MILP), and/or convex optimization, with hands-on experience using modern optimization tools and solvers such as HiGHS, CVXPY, Clarabel, MOSEK, Gurobi, or OR-Tools. Coursework or research experience in power systems, energy storage, or dynamical systems and feedback control, such as Model Predictive Control (MPC). Proficiency in Python for scientific computing, optimization modeling, and numerical analysis. Demonstrated ability to formulate open-ended research problems, validate mathematical models against physical systems, and collaborate across multidisciplinary teams. It’d be great if you also had one or more of these: Experience with electromagnetic transient (EMT) or power system dynamic simulation tools such as PSCAD, PSS/E, PowerFactory, or Simulink. Familiarity with inverter-based energy storage technologies, including battery storage or fast-response power electronic and capacitive storage systems, and utility grid-code compliance requirements such as ramp limits, forced oscillations, IEEE 2800, or fault ride-through. Experience modeling large-scale dynamic loads, including AI or high-performance computing data centers, stochastic or robust optimization, or forecast-informed dispatch. A record of peer-reviewed publications in power systems, optimization, or control research venues such as IEEE Transactions on Power Systems, IEEE Transactions on Smart Grid, the American Control Conference (ACC), or the Conference on Decision and Control (CDC). Our values Take charge : We take initiative and own outcomes that move the mission forward. Transform with purpose: We build solutions that solve real problems and create meaningful impact. Be a Tapestry, not a thread : We collaborate across diverse skills and perspectives to achieve",
+      "url": "https://job-boards.greenhouse.io/atoms/jobs/8980500002",
+      "jd_excerpt": "Job Application for AI Researcher - New Grad (PhD) at Atoms Back to jobs AI Researcher - New Grad (PhD) San Francisco, CA Apply Who we are Atoms is building the machines that power the next era of progress. Over the last decade, software has transformed the digital world. But the physical world, where food is made, minerals are mined, goods are moved, and industries are run, remains far less intelligent, far less efficient, and far more constrained. We’re changing that. Atoms builds Physical AI real-world robots for the industries that move civilization forward, starting with food, mining, and transport. Our systems are designed to understand, predict, and control the real world with precision, turning complex physical operations into something more reliable, more scalable, and more productive. This work requires more than robotics. It requires deep integration across hardware, software, AI, operations, manufacturing, and real estate. We don’t just build machines in a lab. We deploy them into real environments, operate them, learn from them, and improve them until they work at scale. We are roboticists, engineers, operators, and builders. We believe the next great technology companies will not only transform information, but the physical systems that shape everyday life. If you want to work on hard problems with real-world impact, join us. About the Role We are seeking a full-time AI Researcher - New Grad (PhD) to join our founding team and bridge the gap between high-level AI research and real-world physical actuation for our next-generation autonomous transport platforms. In this role, you will lead and drive core research initiatives across Perception, World Models, and Action models. You will translate cutting-edge theoretical breakthroughs into scalable, real-world deployment on physical autonomous systems, shaping how our platforms perceive, simulate, and navigate complex environments. What you'll do Lead and integrate emerging research from the broader AI community, identifying, prototyping, and deploying the most promising solutions. Design, train, and deploy end-to-end multimodal models that translate real-time visual perception and high-level behavioral goals into physical vehicle actuation. Research, architect, and develop cutting-edge reinforcement learning and distillation techniques for trajectory planning. Develop interactive world models from raw multi-sensor logs, allowing the team to re-simulate events and query what a vehicle would see if it altered its trajectory. Ensure core autonomous driving models can seamlessly adapt to novel urban environments and rare edge cases. Partner with validation, systems, and engineering teams to benchmark models through rigorous simulated and on-vehicle scenarios, detecting regressions and resolving systemic performance bottlenecks. What we're looking for Education: PhD degree in Computer Science, EECS, Robotics, AI, or a closely related field (completed or anticipated completion within the current academic year). Research Track Record: Demonstrated publication record (including first-author papers or accepted work) in top-tier AI or robotics conferences (e.g., NeurIPS, ICML, ICLR, CVPR, ICCV, ECCV, RSS, ICRA, CoRL). Core Expertise: Deep doctoral research focus in at least one of the following domains: Generative World Models, Video Generation, or Diffusion Models Vision-Language-Action (VLA) models or embodied AI Reinforcement Learning (RL), trajectory optimization, or decision-making systems Large-scale multimodal Transformer architectures applied to robotics or spatio-temporal data Framework Fluency: Advanced hands-on proficiency with PyTorch or JAX for training, distributed scaling, and fine-tuning large foundation models. Programming: Strong production-level proficiency in Python and working knowledge of C++ for performant system integration. Preferred qualifications Prior research or industry internship experience in autonomous driving, mobile robotics, or spatial AI. Hands-on experience with multi-modal sensor fusion across camera rigs, LiDAR, and Radar. Familiarity with Bird’s-Eye-View (BEV) representations, 3D occupancy forecasting, multi-task learning, or specialized spatial tokenization strategies. Practical experience with large-scale distributed training on GPU/TPU clusters using frameworks such as DeepSpeed, Megatron-LM, Ray, or PyTorch FSDP. Why join us At Atoms, you’ll work on one of the defining challenges of our time bringing automation into the physical world to drive real, lasting impact. We exist to uncover valuable unknown truths and turn them into progress, which means constantly pushing beyond what’s known and building what doesn’t yet exist. The work is ambitious and often challenging, but it’s grounded in a shared sense of purpose and a team committed to seeing it through together. Our work only matters if it serves others, and we know that meaningful progress depends on the trust of the people we serve and the strength of our te",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 30,
+      "machine_rank": 26,
       "machine_score": 80,
       "machine_tier": "Strong",
       "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
@@ -784,7 +687,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 31,
+      "machine_rank": 27,
       "machine_score": 77,
       "machine_tier": "Strong",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -809,32 +712,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 32,
-      "machine_score": 80,
-      "machine_tier": "Strong",
-      "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
-      "company_priority": "Quant",
-      "company": "Susquehanna International Group",
-      "role": "Quantitative Systematic Trader – Master's: 2027",
-      "category": "Quantitative Finance",
-      "location": "New York, NY, United States",
-      "salary": "$300K/yr - $300K/yr",
-      "salary_max_annual": "300000",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says New Grad",
-      "sponsorship": "Yes",
-      "phd_required": "No",
-      "posted_date": "2026-07-20",
-      "source": "GitHub:jobright-ai/2026-Data-Analysis-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6a42c1296c326942b4e8409f",
-      "jd_excerpt": "Quantitative Systematic Trader – Master's: 2027 @ Susquehanna International Group | Jobright.ai SIGN IN JOIN NOW Quantitative Systematic Trader – Master's: 2027 jobs in United States Overview Company Apply on Employer Site APPLY NOW Susquehanna International Group · 2 months ago Quantitative Systematic Trader – Master's: 2027 New York, NY +1 more Full-time Onsite New Grad $300K/yr - $300K/yr 0+ years exp Susquehanna International Group hires a Quantitative Systematic Trader to build and refine data-driven, automated trading strategies. The role focuses on quantitative research, alpha monetization, execution efficiency, risk management, and monitoring live trading performance. Finance FinTech Venture Capital Financial Services Comp. & Benefits H1B Sponsored Responsibilities As a Quantitative Systematic Trader, you’ll combine quantitative research expertise with deep trading intuition to build and refine data-driven, fully automated trading strategies You’ll actively monitor real-time strategy performance and use market behavior and feedback to improve and optimize profitability Modelling: Apply probability theory, statistical analysis, and machine learning techniques to analyze and interpret market behavior Alpha Monetization: Blend quantitative signals with trading intuition and live market insights to optimize existing strategies or build new ones from the ground up Risk Management: Oversee the deployment and real-time operation of trading strategies, fine-tune parameters, and respond to anomalies as needed Education: Participate in a comprehensive education program and receive personalized mentorship from senior professionals to accelerate your growth Collaboration: Work in an open environment where you’ll collaborate with researchers and technologists to build parts of the execution engine Qualification Probability Statistics Optimization Numerical Methods Quantitative Modeling Python Large-Scale Data Analysis C++ Scientific Computing High-Performance Computing Market Microstructure Required A master's degree, graduating by Summer 2027, in computer science, economics, electrical engineering, mathematics, operations research, physics, statistics, or another highly quantitative discipline A strong foundation in probability, statistics, optimization, numerical methods, or quantitative modeling Experience developing research code in Python and working with large datasets Excellent problem-solving skills and an interest in using quantitative models that inform real trading decisions Strong communication skills and an interest in collaborating with traders, researchers, and engineers to refine ideas through discussion and experimentation A track record of intellectual curiosity and competitive drive demonstrated through coursework, independent projects, research, competitions, strategic games, or other analytical pursuits A strong interest in trading and the drive to develop a deep mental model of market microstructure and market intuition The ability to thrive in an environment that values creativity, evidence-based thinking, and continuous learning Preferred experience with C++, scientific computing, or high-performance computing is a plus Benefits Access to Susquehanna’s extensive proprietary datasets and large-scale computing infrastructure, including a rapidly growing cluster of thousands of high-end GPUs Participate in a comprehensive education program and receive personalized mentorship from senior professionals to accelerate your growth Company Susquehanna International Group Glassdoor 3.8 Global quantitative trading firm for financial markets. Founded in 1987 Bala Cynwyd, Pennsylvania, USA 1001-5000 employees https://www.sig.com H1B Sponsorship Susquehanna International Group has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 3 % Represents job field similar to this job Accounting and Finance Engineering and Development Management and Executive Customer Service and Support Marketing Trends of Total Sponsorships *2026 ( 89 ) 2025 ( 76 ) 2024 ( 59 ) 2023 ( 49 ) 2022 ( 49 ) 2021 ( 40 ) 2020 ( 36 ) Funding Current Stage Late Stage Leadership Team Michael Doherty CCO Recent News Bloomberg.com Susquehanna Insider Trading Case Called Into Doubt by Judge 2026-09-15 MarketScreener Crypto data firm Kaiko secures $110 million funding round led by S&P Global 2026-09-14 Tech Times Morgan Stanley Upgrades Robinhood: Prediction Markets Tapped by Just 7% of Its Base 2026-09-04 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Probability Statistics Optimization Numerical Methods Quantitative Modeling Optimize my Resume Get Referral Via linkedIn FREE 3× Higher R",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 33,
+      "machine_rank": 28,
       "machine_score": 78,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed",
@@ -859,7 +737,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 34,
+      "machine_rank": 29,
       "machine_score": 76,
       "machine_tier": "Strong",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -884,7 +762,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 35,
+      "machine_rank": 30,
       "machine_score": 75,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: likely",
@@ -909,7 +787,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 36,
+      "machine_rank": 31,
       "machine_score": 74,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -934,57 +812,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 37,
-      "machine_score": 69,
+      "machine_rank": 32,
+      "machine_score": 71,
       "machine_tier": "Consider",
-      "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Tier A watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, profiling / performance modeling; skills: C++, Python, PyTorch, JAX; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
-      "company_priority": "Tier A",
-      "company": "Google",
-      "role": "Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start",
-      "category": "AI / Machine Learning",
-      "location": "Mountain View, AR",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "Yes",
-      "posted_date": "2026-12-26",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://talents.vaia.com/companies/google/mountain-view/software-engineer-ai-machine-learning-phd-early-career-2027-start-171187036",
-      "jd_excerpt": "Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start in Mountain View at Google | Apply now! â Vaia â Talents Everything for your career Find a job Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start in Mountain View Apply Now Job Board Companies Google Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start in Mountain View Mountain View Full-Time On-site Apply Now G Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 Start Mid Experience driving progress, solving problems, and mentoring more junior team members; deeper expertise and applied knowledge within relevant area. In accordance with Washington state law, we are highlighting our comprehensive benefits package, which is available to all eligible US based employees. Benefits for this role include: Health, dental, vision, life, disability insurance Retirement Benefits: 401(k) with company match Paid Time Off: 20 days of vacation per year, accruing at a rate of 6.15 hours per pay period for the first five years of employment Sick Time: 40 hours/year (increased to 69 hours/year for Seattle) including 5 discretionary sick days per instance Maternity Leave (Short-Term Disability + Baby Bonding): 28-30 weeks Baby Bonding Leave: 18 weeks Holidays: 13 paid days per year Note: By applying to this position you will have an opportunity to share your preferred working location from the following: Sunnyvale, CA, USA; Atlanta, GA, USA; Kirkland, WA, USA; Madison, WI, USA; Mountain View, CA, USA; New York, NY, USA; Raleigh, NC, USA; Durham, NC, USA; San Bruno, CA, USA; Seattle, WA, USA. Minimum qualifications: PhD degree in Computer Science, Artificial Intelligence, Machine Learning, or related technical field, or equivalent practical experience. Experience coding in one of the following programming languages including but not limited to: Python, C, C++, Java, JavaScript or Golang. Experience in Machine Learning or Artificial Intelligence. Preferred qualifications: Research experience in designing, developing, or applying ML/AI systems or applications in a large-scale distributed environment. Experience in designing, training, or refining complex ML/AI models. Experience in building a stack for an AI-powered application, including data ingestion and processing pipelines, building APIs, and connecting the model to a user-facing interface. Familiarity with model architectures (CNNs, NLP Transformers, Diffusion/Vision Transformers). Experience developing with Rust and modern deep learning frameworks such as PyTorch, JAX, or TensorFlow. Availability to start in a full-time role in 2027. About the job Google's engineers develop next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at a massive scale. You'll be at the forefront of innovation, developing systems and AI and Machine Learning solutions. As a PhD graduate, your research expertise is invaluable to us. Explore a variety of projects, collaborate with various teams, and contribute to products that are changing the world, across many product areas, including AI & Infrastructure, Cloud, YouTube, Search, Ads and more! Our engineering teams include thousands of PhDs who bring their deep knowledge and research experience to enhance our systems and products. As a Google PhD Software Engineer, you will work on critical projects, with many opportunities to learn and follow your interests. We expect our engineers to be creative and versatile, leading and identifying new problems to push the field and Google technology forward. Google offers you exciting opportunities as it is one of the world's leading producers and consumers of ML and AI technology, with decades of experience in designing, deploying, and using ML software and custom ML hardware infrastructure at massive scale. Individual pay is determined by factors including job-related skills, experience, and relevant education or training. US: $  - $  (USD) + 15% bonus target + equity + benefits. Responsibilities Collaborate or lead on team projects to carry out design, analysis, and development of advanced ML systems across the stack using your research expertise. Support building end-to-end ML Systems that involves working across the full stack, from low-level hardware acceleration and compiler optimizations to high-level model architecture and production APIs, transforming your research expertise into robust, scalable products. Optimize complex system performance by analyzing and fixing performance bottlenecks, memory inefficiencies, and errors in production systems to meet stringent customer goals. Elevate engineering excellence by writing well-tested code, conducting code reviews and fostering a culture of quality by advocating best engineering practices. Software Engineer, AI/Machine Learning, PhD, Early Career, 2027 ",
-      "application_match": "Company-only possible",
-      "application_note": "⚠ Possible prior application at this company; verify the applicant portal before applying.",
-      "review_status": "Needs semantic review + application check"
-    },
-    {
-      "machine_rank": 38,
-      "machine_score": 63,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; role shape: early-career SWE; downrank: security specialization; new-grad: confirmed",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; new-grad: confirmed",
       "company_priority": "",
-      "company": "Applied Intution",
-      "role": "Cybersecurity Software Engineer  New Grad 2027",
-      "category": "Infrastructure / Systems",
-      "location": "Sunnyvale, CA",
+      "company": "CleanSlate Technology Group",
+      "role": "Associate AI/ML Engineer",
+      "category": "Other",
+      "location": "Austin, TX",
       "salary": "Not listed",
       "salary_max_annual": "",
       "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
+      "ng_evidence": "posting says entry-level",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-26",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://www.wayup.com/i-Technology-j-Cybersecurity-Software-Engineer-New-Grad-December-2026-Applied-Intution-21485154726649",
-      "jd_excerpt": "Applied Intution: Cybersecurity Software Engineer - New Grad (2027) | WayUp Candidates Employers Login Sign Up Cybersecurity Software Engineer - New Grad (2027) A Applied Intution Cybersecurity Software Engineer - New Grad (2027) Sunnyvale, CA Full Time Paid Apply Responsibilities Applied Intuition, Inc. is powering the future of physical AI. Founded in 2017 and now valued at $15 billion, the Silicon Valley company is creating the digital infrastructure needed to bring intelligence to every moving machine on the planet. Applied Intuition services the automotive, defense, trucking, construction, mining and agriculture industries in three core areas: tools and infrastructure, operating systems, and autonomy. Eighteen of the top 20 global automakers, as well as the United States military and its allies, trust the company's solutions to deliver physical intelligence. Applied Intuition is headquartered in Sunnyvale, California, with offices in Washington, D.C.; San Diego; Ft. Walton Beach, Florida; Ann Arbor, Michigan; London; Stuttgart; Munich; Stockholm; Bangalore; Seoul; and Tokyo. Learn more at applied.co. We are an in-office company, and our expectation is that full-time employees primarily work from their Applied Intuition office 5 days a week. However, we also recognize the importance of flexibility and trust our employees to manage their schedules responsibly. This may include occasional remote work, starting the day with morning meetings from home before heading to the office, or leaving earlier when needed to accommodate family commitments. This in-office expectation does not apply to contractor positions. About the role Applied is looking for a new grad Cybersecurity Engineer who is passionate about building security into vehicle platforms from the ground up. You'll join our security team to help strengthen our vehicle platform's security architecture across multiple platforms, with support and mentorship from senior engineers as you grow into the role. At Applied Intuition, you will: Contribute to security assessments for existing and new products Support the design and implementation of secure boot processes for embedded devices, helping ensure the integrity and authenticity of firmware and software during boot-up Partner with hardware engineers to integrate HSM solutions into embedded systems, learning how to build robust encryption, key management, and secure cryptographic operations Collaborate with cross-functional teams across software, hardware, QA, and product to help integrate security throughout the product development lifecycle We're looking for someone who has: BS/MS degree (completed or in progress) in Computer Science, Computer Engineering, Electrical Engineering, or a related field, graduating by December 2026 Coursework, internship, research, or project experience in cybersecurity, embedded systems, or a related area Foundational understanding of cryptographic principles, protocols, and algorithms Proficiency in programming languages commonly used in embedded systems development (e.g., C, C++, Python) Exposure to security frameworks or compliance standards through coursework or projects (e.g., FIPS 140-2, Common Criteria) is a plus Strong curiosity about cybersecurity and eagerness to develop expertise in secure boot, HSM integration, and BSP work Nice to have: Internship, research, or project experience with automotive embedded systems, ECUs, in-vehicle networks (CAN, LIN, Ethernet), or automotive protocols like AUTOSAR Exposure to automotive security standards such as ISO/SAE 21434 or UNECE WP.29 Familiarity with vehicle diagnostics protocols (OBD-II, UDS) or OTA update mechanisms CTF participation, security research, or personal projects in embedded or IoT security Don't meet every single requirement? If you're excited about this role but your past experience doesn't align perfectly with every qualification in the job description, we encourage you to apply anyway. You may be just the right candidate for this or other roles. Applied Intuition is an equal opportunity employer and federal contractor or subcontractor. Consequently, the parties agree that, as applicable, they will abide by the requirements of 41 CFR 60-1.4(a), 41 CFR 60-300.5(a) and 41 CFR 60-741.5(a) and that these laws are incorporated herein by reference. These regulations prohibit discrimination against qualified individuals based on their status as protected veterans or individuals with disabilities, and prohibit discrimination against all individuals based on their race, color, religion, sex, sexual orientation, gender identity or national origin. These regulations require that covered prime contractors and subcontractors take affirmative action to employ and advance in employment individuals without regard to race, color, religion, sex, sexual orientation, gender identity, national origin, protected veteran status or disability. The parties also agree that, as applicable, they will abide by the requirements of Ex",
+      "posted_date": "2026-12-27",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4615513",
+      "jd_excerpt": "CleanSlate Technology Group - Associate AI/ML Engineer In order to use this site, it is necessary to enable JavaScript. Here are the instructions how to enable JavaScript in your web browser . All Jobs > Associate AI/ML Engineer CleanSlate Technology Group Apply Associate AI/ML Engineer Austin, TX • Delivery Apply Job Type Full-time Description CleanSlate Technology Group (CSTG) is a modern technology consulting firm transforming how organizations use Data, AI, and Cloud Modernization to fuel innovation. As a top-tier cloud partner, we design and deliver AI solutions and modern data platforms that unlock the power of data, accelerate transformation, and enable businesses to build what's next.  We help clients accelerate their AI journey with security and governance built on a strong data foundation. With an operational mindset, we break through legacy limitations, simplify complexity, and create future-ready technology foundations that inspire new possibilities. At CSTG, you'll be part of a team that empowers organizations to innovate faster, make smarter decisions, and compete boldly in a rapidly evolving digital world. Through our Data and AI Practice, we partner with clients to build scalable, reliable data foundations across AWS and Azure. Our focus is on modern data engineering, developing data platforms and pipelines that enable analytics, machine learning, and AI in real world production environments. We believe strong data engineering is critical to making AI useful, trustworthy, and sustainable. CSTG consultants combine proven engineering practices with a hands-on consulting mindset, helping clients move from strategy to implementation while delivering solutions aligned to real business needs. What does your team look like: Our teams bring together CSTG consultants and client stakeholders to solve complex data and AI challenges. As an Associate AI/ML Engineer, you will collaborate with AI/ML, data, and application engineers, developing your primary skills in AI and machine learning while learning how data platforms and applications support reliable, production-ready solutions. We value curiosity, practical problem-solving, and a willingness to learn from others. What does your role look like: As an Associate AI/ML Engineer in CSTG’s Data and AI Practice, you will support client delivery by completing well-defined development, testing, and documentation tasks with guidance from experienced engineers. Your work will contribute to AI and machine learning solutions, including generative AI and agent-based use cases, that become part of client production systems. Associate AI/ML Engineers apply established techniques and learn AI and ML engineering best practices through assigned project work, code reviews, and feedback from experienced team members. You will communicate progress, ask questions, and raise blockers within the delivery team. As you build familiarity with the work, you will participate in client discussions with support from more experienced consultants. Success in this role means completing assigned work with increasing independence, incorporating feedback, documenting results, and building sound engineering habits. Your focus will be on reliable contributions to team delivery while developing experience with real-world AI solutions. Responsibilities: Development and integration: Complete assigned development tasks for client AI and machine learning solutions, including generative AI and agent-based capabilities, using established approaches and guidance from experienced engineers. Build and test defined components of AI workflows, services, and integrations alongside data and application platforms, following team designs and review processes. Apply established AI techniques, patterns, and tools to solve well-defined problems. Testing and evaluation: Run established tests and evaluation procedures, document results and model limitations, and raise unexpected outputs or data quality concerns for review. Participate in design discussions, reviews, and team feedback sessions. Production delivery support: Collaborate with data and application engineers on assigned tasks that help prepare AI solutions for production, following established testing, deployment, and review procedures. Responsible AI: Follow project guidance for data usage, bias, transparency, and privacy. Document concerns and seek guidance before using data or sharing outputs when requirements are unclear. Code quality and documentation: Write clear, maintainable code for assigned tasks, participate in code reviews, incorporate feedback, and document implementation details and test results. Continue developing skills in AI, machine learning, and production delivery practices. Requirements Foundational hands-on experience building or supporting AI or machine learning solutions through professional work, internships, coursework, research, or personal projects. Foundational Python skills, including the ability to write, read, and d",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 39,
+      "machine_rank": 33,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, CUDA, PyTorch; new-grad: confirmed; PhD requirement penalty",
@@ -1009,7 +862,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 40,
+      "machine_rank": 34,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; resume overlap: systems scheduling / planning; new-grad: confirmed; $200k+ stated ceiling",
@@ -1034,7 +887,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 41,
+      "machine_rank": 35,
+      "machine_score": 59,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; new-grad: likely",
+      "company_priority": "",
+      "company": "CleanSlate Technology Group",
+      "role": "Associate Data Engineer",
+      "category": "Data Engineering",
+      "location": "Austin, TX",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Likely",
+      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-27",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4618996",
+      "jd_excerpt": "CleanSlate Technology Group - Associate Data Engineer In order to use this site, it is necessary to enable JavaScript. Here are the instructions how to enable JavaScript in your web browser . All Jobs > Associate Data Engineer CleanSlate Technology Group Apply Associate Data Engineer Austin, TX • Services Apply Job Type Full-time Description CleanSlate Technology Group (CSTG) is a modern technology consulting firm transforming how organizations use Data, AI, and Cloud Modernization to fuel innovation. As a top-tier cloud partner, we design and deliver AI solutions and modern data platforms that unlock the power of data, accelerate transformation, and enable businesses to build what's next.  We help clients accelerate their AI journey with security and governance built on a strong data foundation. With an operational mindset, we break through legacy limitations, simplify complexity, and create future-ready technology foundations that inspire new possibilities. At CSTG, you'll be part of a team that empowers organizations to innovate faster, make smarter decisions, and compete boldly in a rapidly evolving digital world. Through our Data and AI Practice, we partner with clients to build scalable, reliable data foundations across AWS and Azure. Our focus is on modern data engineering—developing data platforms and pipelines that enable analytics, machine learning, and AI in real-world production environments. We believe strong data engineering is critical to making AI useful, trustworthy, and sustainable. CSTG consultants combine proven engineering practices with a hands-on consulting mindset, helping clients move from strategy to implementation while delivering solutions aligned to real business needs. What does your team look like: Our teams are highly collaborative and cross-functional, blending CSTG consultants with client stakeholders to solve complex data challenges. We value engineers who are curious and pragmatic, and who want to “major” in data engineering with a complementary understanding of AI and machine learning to build durable, production-ready data solutions. What does your role look like: As an Associate Data Engineer in CSTG’s Data and AI Practice, you will contribute to client data engineering projects by completing defined development, testing, and documentation tasks with guidance from experienced engineers. You will help build and maintain data pipelines and platform components that support analytics, machine learning, and AI use cases. This role emphasizes execution, learning, and growth through clearly scoped assignments, established engineering patterns, and feedback from more experienced team members. You will participate in solution discussions to build your understanding of design decisions and join client conversations with support from the delivery team, communicating progress, asking questions, and raising issues clearly and professionally. As you gain experience across client engagements and problem domains, you will strengthen your ability to complete defined pipeline tasks, validate data, troubleshoot common issues, and explain your work, taking on greater complexity and independence as your skills develop. Responsibilities: Develop and maintain defined components of data pipelines and platforms supporting analytics, machine learning, and AI workloads, using established designs and guidance from experienced engineers. Implement assigned data ingestion, transformation, and orchestration tasks using established patterns, documented requirements, and team review. Participate in solution design and technical discussions by asking questions, documenting decisions, and completing follow-up tasks with guidance from more senior team members. Write clean, maintainable, and well-documented code aligned with team standards. Execute assigned tests and data validation checks, document results, and assist with deployment, monitoring, and troubleshooting of production data solutions under team guidance; escalate unexpected results and issues to the appropriate team member. Collaborate with CSTG team members and client stakeholders by sharing task updates, documenting questions and requirements, and promptly raising blockers with the delivery team. Participate in code reviews, design discussions, and agile team ceremonies; incorporate feedback into your work and ask questions to strengthen your understanding of team practices. Follow and apply engineering standards, patterns, and best practices. Pursue ongoing learning and development of data engineering skills. Requirements Foundational hands-on experience building data pipelines, processing data, or working with data platforms through employment, internships, apprenticeships, coursework, or personal projects. Foundational programming skills in Python, Java, or Scala, demonstrated through scripts or projects that process, transform, or move data. Working knowledge of SQL, including the ability to filter, join, aggregate, and transform data in",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 36,
       "machine_score": 71,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; resume overlap: production LLM agents / tools; skills: C++, Python, Linux, Distributed Systems",
@@ -1059,7 +937,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 42,
+      "machine_rank": 37,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; new-grad: confirmed",
@@ -1084,7 +962,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 43,
+      "machine_rank": 38,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; role shape: entry-level ML role",
@@ -1109,7 +987,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 44,
+      "machine_rank": 39,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Linux, Networking, PyTorch; new-grad: confirmed",
@@ -1134,7 +1012,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 45,
+      "machine_rank": 40,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -1159,7 +1037,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 46,
+      "machine_rank": 41,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1184,32 +1062,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 47,
-      "machine_score": 61,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Roblox",
-      "role": "Machine Learning Engineer – Early Career",
-      "category": "AI / Machine Learning",
-      "location": "San Mateo, CA / San Mateo, CA, United States",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-18",
-      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
-      "official_source": false,
-      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 48,
+      "machine_rank": 42,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; new-grad: confirmed; $200k+ stated ceiling",
@@ -1234,7 +1087,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 49,
+      "machine_rank": 43,
+      "machine_score": 59,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Software Engineer I - Product Engineering - Discovery & Recommendations",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Software Engineer I",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-19",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10633738/apply",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 44,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -1259,7 +1137,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 50,
+      "machine_rank": 45,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
@@ -1284,7 +1162,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 51,
+      "machine_rank": 46,
+      "machine_score": 65,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-10",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10624863/apply",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 47,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1309,7 +1212,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 52,
+      "machine_rank": 48,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1334,7 +1237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 53,
+      "machine_rank": 49,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1359,7 +1262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 54,
+      "machine_rank": 50,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1384,7 +1287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 55,
+      "machine_rank": 51,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -1409,7 +1312,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 56,
+      "machine_rank": 52,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1434,7 +1337,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 57,
+      "machine_rank": 53,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1459,7 +1362,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 58,
+      "machine_rank": 54,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1484,7 +1387,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 59,
+      "machine_rank": 55,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1509,32 +1412,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 60,
-      "machine_score": 60,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-10",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.amazon.jobs/jobs/10624863/apply",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 61,
+      "machine_rank": 56,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1559,7 +1437,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 62,
+      "machine_rank": 57,
       "machine_score": 73,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, PyTorch; role shape: entry-level ML role; new-grad: confirmed",
@@ -1584,7 +1462,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 63,
+      "machine_rank": 58,
       "machine_score": 71,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role; new-grad: confirmed",
@@ -1609,7 +1487,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 64,
+      "machine_rank": 59,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Compilers; role shape: early-career SWE; new-grad: confirmed",
@@ -1634,7 +1512,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 65,
+      "machine_rank": 60,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1659,7 +1537,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 66,
+      "machine_rank": 61,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1684,7 +1562,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 67,
+      "machine_rank": 62,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1709,7 +1587,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 68,
+      "machine_rank": 63,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1734,7 +1612,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 69,
+      "machine_rank": 64,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Linux, Distributed Systems; new-grad: confirmed",
@@ -1759,7 +1637,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 70,
+      "machine_rank": 65,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1784,7 +1662,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 71,
+      "machine_rank": 66,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -1809,7 +1687,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 72,
+      "machine_rank": 67,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python",
@@ -1834,7 +1712,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 73,
+      "machine_rank": 68,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed",
@@ -1859,7 +1737,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 74,
+      "machine_rank": 69,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1884,7 +1762,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 75,
+      "machine_rank": 70,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1909,7 +1787,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 76,
+      "machine_rank": 71,
+      "machine_score": 66,
+      "machine_tier": "Consider",
+      "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
+      "company_priority": "Quant",
+      "company": "Susquehanna International Group",
+      "role": "Quantitative Systematic Trader – Master's: 2027",
+      "category": "Quantitative Finance",
+      "location": "New York, NY, United States",
+      "salary": "$300K/yr - $300K/yr",
+      "salary_max_annual": "300000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "posting says New Grad",
+      "sponsorship": "Yes",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:jobright-ai/2026-Data-Analysis-New-Grad:README.md",
+      "official_source": false,
+      "url": "https://jobright.ai/jobs/info/6a42c1296c326942b4e8409f",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 72,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling; role shape: systems/performance role; new-grad: likely",
@@ -1934,7 +1837,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 77,
+      "machine_rank": 73,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python, PyTorch; role shape: early-career SWE; new-grad: confirmed",
@@ -1959,7 +1862,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 78,
+      "machine_rank": 74,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1984,7 +1887,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 79,
+      "machine_rank": 75,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role, entry-level ML role",
@@ -2009,7 +1912,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 80,
+      "machine_rank": 76,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -2034,7 +1937,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 81,
+      "machine_rank": 77,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Performance / Runtime; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -2059,7 +1962,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 82,
+      "machine_rank": 78,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -2084,7 +1987,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 83,
+      "machine_rank": 79,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed",
@@ -2109,7 +2012,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 84,
+      "machine_rank": 80,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Performance / Runtime; skills: Python, Linux, Compilers; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -2134,7 +2037,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 85,
+      "machine_rank": 81,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; new-grad: confirmed",
@@ -2159,7 +2062,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 86,
+      "machine_rank": 82,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -2184,7 +2087,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 87,
+      "machine_rank": 83,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, Linux; role shape: entry-level ML role",
@@ -2209,7 +2112,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 88,
+      "machine_rank": 84,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -2234,7 +2137,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 89,
+      "machine_rank": 85,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: systems/performance role; PhD requirement penalty; $200k+ stated ceiling",
@@ -2259,7 +2162,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 90,
+      "machine_rank": 86,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; downrank: generic CRUD/backend; new-grad: confirmed; $200k+ stated ceiling",
@@ -2284,7 +2187,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 91,
+      "machine_rank": 87,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2309,7 +2212,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 92,
+      "machine_rank": 88,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux, Distributed Systems, Networking; new-grad: confirmed",
@@ -2334,7 +2237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 93,
+      "machine_rank": 89,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2359,7 +2262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 94,
+      "machine_rank": 90,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2384,7 +2287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 95,
+      "machine_rank": 91,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
@@ -2409,7 +2312,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 96,
+      "machine_rank": 92,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -2428,6 +2331,106 @@
       "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
       "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8236826",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 93,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "",
+      "company": "Aquatic Capital Management",
+      "role": "Quantitative Researcher, Early Career",
+      "category": "Other",
+      "location": "Chicago, New York",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:quant-scraper/Quant-Internships-New-Grad-2027:README.md",
+      "official_source": false,
+      "url": "https://job-boards.greenhouse.io/aquaticcapitalmanagement/jobs/8489150002",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 94,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "",
+      "company": "Trexquant",
+      "role": "Quantitative Researcher - Early Career - USA",
+      "category": "Quantitative Finance",
+      "location": "New York City, NY +1",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://apply.workable.com/trexquant/j/974C6CE712",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 95,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: likely; $200k+ stated ceiling",
+      "company_priority": "Quant",
+      "company": "Hudson River Trading",
+      "role": "Junior Treasury Quant Researcher",
+      "category": "Quantitative Finance",
+      "location": "New York City, NY",
+      "salary": "$412k/yr",
+      "salary_max_annual": "412000",
+      "ng_confidence": "Likely",
+      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.hudsonrivertrading.com/careers/job?gh_jid=7364943",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 96,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role",
+      "company_priority": "",
+      "company": "Weekday",
+      "role": "Machine Learning Engineer - Model Evaluation & Experimentation",
+      "category": "AI / Machine Learning",
+      "location": "USA",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-08-05",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://apply.workable.com/weekday-1/j/BF32A485B8",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
