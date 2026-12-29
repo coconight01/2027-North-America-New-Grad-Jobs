@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "purpose": "Machine-generated recall queue for semantic review. Presence here is NOT an application recommendation.",
   "review_policy": "Final Apply Now decisions must come from semantic JD review against the candidate's actual resume, eligibility, application history, and role quality. Exact tracked applications are removed; company-only/likely application evidence is flagged, not suppressed. Priority-company roles receive dedicated JD-review quota so elite employers are not lost to weak titles.",
   "candidate_focus": [
@@ -26,9 +26,9 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 646,
-    "new_job_candidates": 127,
-    "high_potential_title_candidates": 596
+    "priority_company_candidates": 647,
+    "new_job_candidates": 105,
+    "high_potential_title_candidates": 594
   },
   "veto_counts": {
     "explicit 2026-only title": 4,
@@ -38,25 +38,25 @@
   "candidates": [
     {
       "machine_rank": 1,
-      "machine_score": 90,
+      "machine_score": 98,
       "machine_tier": "Top",
-      "machine_reason": "Tier A watchlist; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; role shape: entry-level ML role",
-      "company_priority": "Tier A",
-      "company": "Anthropic",
-      "role": "Associate Applied AI, Rotational Program",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: GPU communication / performance, systems scheduling / planning; skills: Python, PyTorch, Kubernetes; role shape: entry-level ML role",
+      "company_priority": "",
+      "company": "Infosys",
+      "role": "Generative AI Engineer",
       "category": "AI / Machine Learning",
-      "location": "San Francisco, CA",
-      "salary": "$190,000–$190,000",
-      "salary_max_annual": "190000",
+      "location": "Houston, TX +5",
+      "salary": "Not listed",
+      "salary_max_annual": "",
       "ng_confidence": "Uncertain",
-      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-18",
-      "source": "Greenhouse:anthropic",
-      "official_source": true,
-      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
-      "jd_excerpt": "Job Application for Associate Applied AI, Rotational Program at Anthropic Back to jobs Associate Applied AI, Rotational Program San Francisco, CA Apply About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role We’re looking for an Associate to join our Applied AI team in a rotational program designed to develop the next generation of technical leaders in AI solutions. This role combines deep technical work with customer engagement, positioning you to transition into Applied AI functions across customer segments after the program. Over 6 months, you’ll work across a variety of Applied AI segments and functions, gaining exposure to enterprise sales cycles, product development, and technical architecture while building solutions that directly impact how our customers deploy Claude. As an Associate, you’ll be a technical builder first – developing agents, creating Skills, designing internal assets, and working hands-on with Claude’s SDK and API. You’ll collaborate closely with Applied AI Architects, Account Executives, and Field Development Engineers on complex customer problems to support sales cycles. Key Responsibilities Build production-ready agents, Skills, and solutions using Claude’s SDK and API Develop scalable internal and customer-facing technical assets (code examples, architectures, integration patterns) Document and share best practices for LLM prompting, evaluation, agentic workflows, and architecture design Create demo environments and technical proof-of-concepts that showcase Claude’s capabilities Conduct technical discovery calls to understand customer requirements and development workflows Help customers design scalable architectures and develop evaluation frameworks for their AI implementations Provide technical troubleshooting and implementation support during customer evaluations Work alongside Solutions Architects and Product Engineers on complex technical requirements in sales cycles Partner with Field Development Engineers on post-deployment optimization and expansion opportunities Synthesize technical feedback from customer interactions to inform product roadmap Rotate through different Applied AI segments over the 6-month program, gaining exposure to various customer profiles and use cases Minimum qualifications Strong coding fundamentals with experience in Python, TypeScript/JavaScript, or similar languages Demonstrated ability to build functional applications, tools, or technical projects Experience with APIs, SDKs, and integration patterns Preferred qualifications 0- 2 years of experience of software engineering, technical consulting, or solutions architecture experience 0-2 years of customer-facing technical experience (sales engineering, technical support, consulting, teaching, or similar) Experience designing and building agents Understanding of software development workflows, architecture patterns, and developer productivity tools Comfort presenting technical concepts and adapting communication style for different audiences Strong problem-solving skills with ability to debug issues and troubleshoot technical challenges Self-starter mentality with bias toward action—you see problems and build solutions without waiting for direction Genuine enthusiasm for AI technology and eagerness to learn in a fast-paced environment Growth mindset with ability to take ownership of projects and drive them to completion Deadline to apply: January 3rd, 2027 The annual compensation range for this role is listed below. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $190,000 - $190,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or crim",
+      "posted_date": "2026-12-29",
+      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
+      "official_source": false,
+      "url": "https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350",
+      "jd_excerpt": "GenAI Engineer | Infosys Necessary cookies help make a website usable by enabling basic functions like page navigation and access to secure areas of the website. The website cannot function properly without these cookies. When you visit any website, it may store or retrieve information on your browser, mostly in the form of cookies. This information might be about you, your preferences or your device and is mostly used to make the site work as you expect it to. The information does not usually directly identify you, but it can give you a more personalized web experience. Statistic cookies help website owners to understand how visitors interact with websites by collecting and reporting information anonymously. We are not using any statistic cookies. https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25633&siteid=5439&PageType=JobDetails&jobid=2255350 Skip to main content Loading We're sorry, this link is no longer valid. Close Your session has expired due to inactivity. Close the session expired notification {{bellNumber}} notifications and messages {{bellNumber}} new notifications or messages ❮ ❯ {{welcomeTitle.replace('[FIRSTNAME]',( !(ProfileDetails.PreferredName == '' || ProfileDetails.PreferredName == null) ? ProfileDetails.PreferredName : (ProfileDetails.FirstName!=null?ProfileDetails.FirstName:\"\"))).replace('[LASTNAME]',(ProfileDetails.LastName!=null?ProfileDetails.LastName:\"\"))}} {{nonLoggedInWelcomeTitle}} Welcome {{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? Back Save this search {{refineResultsText}} Clear Jobs Map {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} matched for resume {{selectedResume}} List Layout Card Layout Table Layout {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : {{op}} None Location Criterion : {{op}} None {{ dynamicStrings.Lbl_RefineSearch.replace('[jobcount]', JobListCount) }} {{tgSettings.SortTextLabel}} {{option.LocalizedString}} Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading Jump to selected job details Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} You have already applied for this job. Check application status Check your applications. Application limit reached. {{LimitExceededMessage}} Close Close Return to selected search result Share Recommended Jobs for You Job share URL Copy Job URL Close Job share dialog. View Similar Jobs Recommended Jobs for You Featured Job Allows Referral View application status View your applications {{tgSettings.JobDetailsApplyButtonText}} Quick Apply Easy Apply Save {{jobDetailsButtonText}} Refer Show related jobs Featured Job Allows Referral GenAI Engineer | Infosys Quick Apply Close {{dynamicStrings.Link_ClearAll}} Job Search Job Search Options expanded Job Search Options collapsed {{facet.Description}} {{facet.Name}} Options expanded {{facet.Name}} Options collapsed Close Back {{oActiveFacet.Description}} Job Search {{dynamicStrings.Link_ClearAll}} Close {{refineResultsText}} Sign in Don't have an account yet? Back Save this search {{refineResultsText}} Clear Jobs Map {{jobsHeading}} {{jobsHeading}} {{jobsHeading}} and matched for resume {{selectedResume}} List Layout Card Layout Table Layout {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Search Criterion : {{op}} None Location Criterion : {{op}} None {{dynamicStrings.Lbl_RefineSearch.replace('[jobcount]',JobListCount)}} {{tgSettings.SortTextLabel}} {{option.LocalizedString}} Shortcuts After your selection, please press ESC key in order to apply or take other actions. Loading Featured Job Allows Referral {{dynamicStrings.Lbl_JobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_JobURL.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CopyJobShare.replace('[JobTitle]',oQ.Value)}} {{dynamicStrings.Lbl_CloseJobShare.replace('[JobTitle]',oQ.Value)}} There are no jobs that match your criteria {{tgSettings.ShowMoreText}} {{tgSettings.SearchResultsApplyToJobButtonText}} Save {{sendToFriendButtonText}} Refer {{filtersAppliedText}} : {{op.OptionName}} Remove selection - : {{op.OptionName}} Back You have already applied for this job. Check application status Check you",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -88,25 +88,25 @@
     },
     {
       "machine_rank": 3,
-      "machine_score": 100,
+      "machine_score": 90,
       "machine_tier": "Top",
-      "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "machine_reason": "Tier A watchlist; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; role shape: entry-level ML role",
       "company_priority": "Tier A",
-      "company": "NVIDIA",
-      "role": "C++ Software Engineer, Infrastructure Tools - New College Grad 2027",
-      "category": "Infrastructure / Systems",
-      "location": "Santa Clara, CA, United States",
-      "salary": "$108K/yr - $178K/yr",
-      "salary_max_annual": "178000",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New College Grad",
+      "company": "Anthropic",
+      "role": "Associate Applied AI, Rotational Program",
+      "category": "AI / Machine Learning",
+      "location": "San Francisco, CA",
+      "salary": "$190,000–$190,000",
+      "salary_max_annual": "190000",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-10-10",
-      "source": "GitHub:jobright-ai/2026-Software-Engineer-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6ac97e09fe8f33a85d50413c",
-      "jd_excerpt": "C++ Software Engineer, Infrastructure Tools - New College Grad 2027 @ NVIDIA | Jobright.ai SIGN IN JOIN NOW C++ Software Engineer, Infrastructure Tools - New College Grad 2027 jobs in United States Overview Company This job has closed. APPLY to similar jobs NVIDIA · 2 months ago C++ Software Engineer, Infrastructure Tools - New College Grad 2027 Santa Clara, CA Full-time Hybrid New Grad $108K/yr - $178K/yr NVIDIA is a technology company advancing GPU computing, graphics, and artificial intelligence. The company is seeking a new college graduate C++ Software Engineer to develop and maintain scalable build, regression, and release infrastructure, user-facing workflow services, and internal tools for chip designers. Artificial Intelligence (AI) Transportation Cloud Computing Embedded Software Gaming Hardware Quantum Computing Semiconductor Software AI Infrastructure Autonomous Vehicles Embedded Systems Foundational AI Growth Opportunities H1B Sponsor Likely Responsibilities Research, develop and maintain high quality tooling for scalable build/regression/release infrastructure that our chip designers rely on every day Develop user facing services that enable them to quickly schedule, track and triage their flows Develop internal tools to collect, analyze, monitor and visualize key metrics of the build and deployment systems Research and adapt the latest CI/CD practices to constantly evolve the tools & meet industry standards Qualification C++ Golang Python Perl Tcl Data Structures Algorithms Computer Architecture Git Perforce CMake Bazel Required Bachelor's degree or higher in Computer Science or Computer Engineering (or equivalent experience) Experienced in a compiled language(C++/Golang) & scripting(Python/Perl/Tcl) Experience in writing good production quality code Solid understanding of data structure, algorithms, computer architecture and computer science theory Flexibility/adaptability for working in a global and wide-ranging environment with different frameworks and requirements Preferred Interest or experience in AI/ML & developing agentic workflows Proficiency in SCM (e.g. Git, Perforce) and build systems (e.g. Make, CMake, makepp, Bazel) Experienced with full stack development Proficiency in C++ linter, memory check, performance profiling, and code coverage tools Experienced with distributed computing systems such as LSF Benefits Eligible for equity Eligible for benefits Hybrid work arrangement Company NVIDIA Glassdoor 4.5 Accelerated computing platforms for AI and compute-intensive workloads. Founded in 1993 Santa Clara, California, USA 10001+ employees https://www.nvidia.com H1B Sponsorship NVIDIA has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 89 % Represents job field similar to this job Engineering and Development Management and Executive Product Management Marketing Sales Accounting and Finance Customer Service and Support Creatives and Design Human Resources Arts and Entertainment Legal and Compliance Trends of Total Sponsorships *2026 ( 2427 ) 2025 ( 1865 ) 2024 ( 1352 ) 2023 ( 975 ) 2022 ( 835 ) 2021 ( 601 ) 2020 ( 529 ) Funding Current Stage Public Company Total Funding $29.09B Key Investors ARPA-E ARK Investment Management SoftBank Vision Fund 2026-06-15 Post Ipo Debt· $25B 2023-05-09 Grant· $5M 2022-08-09 Post Ipo Equity· $65M Leadership Team Jensen Huang Founder and CEO Michael Kagan Chief Technology Officer Recent News El Español El Ibex 35 firma su segunda semana consecutiva en rojo al caer un 0,2% pero logra mantener los 19.000 puntos 2026-12-20 El Español Ibex 35, la bolsa en directo hoy | El Ibex 35 busca los 18.800 puntos en una jornada marcada por la cuádruple hora bruja 2026-12-20 Fortune Nvidia brought Jensen Huang back as CEO. Why give him a board seat the same day? 2026-12-20 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role C++ Golang Python Perl Tcl Optimize my Resume Get Referral Via linkedIn FREE 3× Higher Response via Email Outreach S Sarah C. Senior Developer Operation Engineer R Ran D. Senior Developer Operations Engineer Draft Message to Connect Apply Faster with Autofill Plugin FREE Apply With Autofill",
+      "posted_date": "2026-12-18",
+      "source": "Greenhouse:anthropic",
+      "official_source": true,
+      "url": "https://job-boards.greenhouse.io/anthropic/jobs/5446014008",
+      "jd_excerpt": "Job Application for Associate Applied AI, Rotational Program at Anthropic Back to jobs Associate Applied AI, Rotational Program San Francisco, CA Apply About Anthropic Anthropic’s mission is to create reliable, interpretable, and steerable AI systems. We want AI to be safe and beneficial for our users and for society as a whole. Our team is a quickly growing group of committed researchers, engineers, policy experts, and business leaders working together to build beneficial AI systems. About the Role We’re looking for an Associate to join our Applied AI team in a rotational program designed to develop the next generation of technical leaders in AI solutions. This role combines deep technical work with customer engagement, positioning you to transition into Applied AI functions across customer segments after the program. Over 6 months, you’ll work across a variety of Applied AI segments and functions, gaining exposure to enterprise sales cycles, product development, and technical architecture while building solutions that directly impact how our customers deploy Claude. As an Associate, you’ll be a technical builder first – developing agents, creating Skills, designing internal assets, and working hands-on with Claude’s SDK and API. You’ll collaborate closely with Applied AI Architects, Account Executives, and Field Development Engineers on complex customer problems to support sales cycles. Key Responsibilities Build production-ready agents, Skills, and solutions using Claude’s SDK and API Develop scalable internal and customer-facing technical assets (code examples, architectures, integration patterns) Document and share best practices for LLM prompting, evaluation, agentic workflows, and architecture design Create demo environments and technical proof-of-concepts that showcase Claude’s capabilities Conduct technical discovery calls to understand customer requirements and development workflows Help customers design scalable architectures and develop evaluation frameworks for their AI implementations Provide technical troubleshooting and implementation support during customer evaluations Work alongside Solutions Architects and Product Engineers on complex technical requirements in sales cycles Partner with Field Development Engineers on post-deployment optimization and expansion opportunities Synthesize technical feedback from customer interactions to inform product roadmap Rotate through different Applied AI segments over the 6-month program, gaining exposure to various customer profiles and use cases Minimum qualifications Strong coding fundamentals with experience in Python, TypeScript/JavaScript, or similar languages Demonstrated ability to build functional applications, tools, or technical projects Experience with APIs, SDKs, and integration patterns Preferred qualifications 0- 2 years of experience of software engineering, technical consulting, or solutions architecture experience 0-2 years of customer-facing technical experience (sales engineering, technical support, consulting, teaching, or similar) Experience designing and building agents Understanding of software development workflows, architecture patterns, and developer productivity tools Comfort presenting technical concepts and adapting communication style for different audiences Strong problem-solving skills with ability to debug issues and troubleshoot technical challenges Self-starter mentality with bias toward action—you see problems and build solutions without waiting for direction Genuine enthusiasm for AI technology and eagerness to learn in a fast-paced environment Growth mindset with ability to take ownership of projects and drive them to completion Deadline to apply: January 3rd, 2027 The annual compensation range for this role is listed below. For sales roles, the range provided is the role’s On Target Earnings (\"OTE\") range, meaning that the range includes both the sales commissions/sales bonuses target and annual base salary for the role. Annual Salary: $190,000 - $190,000 USD Logistics Minimum education: Bachelor’s degree or an equivalent combination of education, training, and/or experience Required field of study: A field relevant to the role as demonstrated through coursework, training, or professional experience Minimum years of experience: Years of experience required will correlate with the internal job level requirements for the position Location-based hybrid policy: Currently, we expect all staff to be in one of our offices at least 25% of the time. However, some roles may require more time in our offices. Visa sponsorship: We do sponsor visas! However, we aren't able to successfully sponsor visas for every role and every candidate. But if we make you an offer, we will make every reasonable effort to get you a visa, and we retain an immigration lawyer to help with this. For roles performing work in California: We will consider for employment all qualified applicants, including those with arrest or conviction records or crim",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -381,7 +381,7 @@
       "source": "Google Jobs via SerpAPI",
       "official_source": true,
       "url": "https://onetapapply.com/jobs/4235",
-      "jd_excerpt": "2027 Early Career Software Engineer  at Anduril Industries â Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States | OneTapApply You need to enable JavaScript to run this app. 2027 Early Career Software Engineer Anduril Industries Â· Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States New grad Full-time $112,000 â $149,000 Posted 2026-06-11 Confirmed live on 21 December 2026 Apply at Anduril Industries Job description Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st centuryâs most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Andurilâs family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. We are looking for Software Engineers to join our rapidly growing team! We hire self-motivated people, those who hold a higher bar for themselves than anyone else could hold for them. If you are eager to solve tough problems, then this role might be for you! WHAT YOUâLL DO â¢ Support the software solutions that are deployed to customers and key stakeholders. â¢ Write code to improve products and scale the mission capability to more customers. â¢ Collaborate across multiple teams to plan, build, and test complex functionality. â¢ Create and analyze metrics that are leveraged for debugging and monitoring. â¢ Triage issues, root cause failures, and coordinate next-steps. â¢ Work on real, meaningful projects and learn from experienced professionals along the way. REQUIRED QUALIFICATIONS â¢ Must be pursuing or have recently completed a bachelorâs or masterâs degree in Computer Science, Computer/Software Engineering, Mathematics, Physics, or a related field. â¢ Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required depending on program. â¢ Able to start full time in 2027. PREFERRED QUALIFICATIONS â¢ Familiarity with algorithms, data structures, storage systems, cloud infrastructure, front-end frameworks, and other technical tools. â¢ Proficiency in a variety of programming languages such as C++, Go, Rust, Java, and Python. â¢ A desire to work on software and applications that have real-world impact. â¢ Have a bias for action. If you see a problem, you want to solve and fix it. â¢ Be naturally curious about the technologies and tools you use. â¢ Low-ego, high ownership, and mission oriented. US Salary Range $112,000â$149,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: Benefits At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures youâre supported in health, recovery, and whatever comes next. For more information, Explore Our Benefits. Protecting Yourself from Recruitment Scams Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information. To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind: â¢ No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring proc",
+      "jd_excerpt": "2027 Early Career Software Engineer  at Anduril Industries â Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States | OneTapApply You need to enable JavaScript to run this app. 2027 Early Career Software Engineer Anduril Industries Â· Atlanta, Georgia, United States; Boston, Massachusetts, United States; Broomfield, Colorado, United States; Colorado Springs, Colorado, United States; Costa Mesa, California, United States; Fort Collins, Colorado, United States; Irvine, California, United States; Reston, Virginia, United States; Seattle, Washington, United States New grad Full-time $112,000 â $149,000 Posted 2026-06-11 Confirmed live on 29 December 2026 Apply at Anduril Industries Job description Anduril Industries is a defense technology company with a mission to transform U.S. and allied military capabilities with advanced technology. By bringing the expertise, technology, and business model of the 21st centuryâs most innovative companies to the defense industry, Anduril is changing how military systems are designed, built and sold. Andurilâs family of systems is powered by Lattice OS, an AI-powered operating system that turns thousands of data streams into a realtime, 3D command and control center. As the world enters an era of strategic competition, Anduril is committed to bringing cutting-edge autonomy, AI, computer vision, sensor fusion, and networking technology to the military in months, not years. We are looking for Software Engineers to join our rapidly growing team! We hire self-motivated people, those who hold a higher bar for themselves than anyone else could hold for them. If you are eager to solve tough problems, then this role might be for you! WHAT YOUâLL DO â¢ Support the software solutions that are deployed to customers and key stakeholders. â¢ Write code to improve products and scale the mission capability to more customers. â¢ Collaborate across multiple teams to plan, build, and test complex functionality. â¢ Create and analyze metrics that are leveraged for debugging and monitoring. â¢ Triage issues, root cause failures, and coordinate next-steps. â¢ Work on real, meaningful projects and learn from experienced professionals along the way. REQUIRED QUALIFICATIONS â¢ Must be pursuing or have recently completed a bachelorâs or masterâs degree in Computer Science, Computer/Software Engineering, Mathematics, Physics, or a related field. â¢ Must be a U.S. Person due to required access to U.S. export-controlled information or facilities; U.S. clearance eligibility may be required depending on program. â¢ Able to start full time in 2027. PREFERRED QUALIFICATIONS â¢ Familiarity with algorithms, data structures, storage systems, cloud infrastructure, front-end frameworks, and other technical tools. â¢ Proficiency in a variety of programming languages such as C++, Go, Rust, Java, and Python. â¢ A desire to work on software and applications that have real-world impact. â¢ Have a bias for action. If you see a problem, you want to solve and fix it. â¢ Be naturally curious about the technologies and tools you use. â¢ Low-ego, high ownership, and mission oriented. US Salary Range $112,000â$149,000 USD The salary range for this role is an estimate based on a wide range of compensation factors, inclusive of base salary only. Actual salary offer may vary based on (but not limited to) work experience, education and/or training, critical skills, and/or business considerations. Highly competitive equity grants are included in the majority of full time offers; and are considered part of Anduril's total compensation package. Additionally, Anduril offers top-tier benefits for full-time employees, including: Benefits At Anduril, we invest in our people. Our comprehensive, competitive benefits package (available at little to no cost to employees) ensures youâre supported in health, recovery, and whatever comes next. For more information, Explore Our Benefits. Protecting Yourself from Recruitment Scams Anduril is committed to maintaining the integrity of our Talent acquisition process and the security of our candidates. We've observed a rise in sophisticated phishing and fraudulent schemes where individuals impersonate Anduril representatives, luring job seekers with false interviews or job offers. These scammers often attempt to extract payment or sensitive personal information. To ensure your safety and help you navigate your job search with confidence, please keep the following critical points in mind: â¢ No Financial Requests: Anduril will never solicit payment or demand personal financial details (such as banking information, credit card numbers, or social security numbers) at any stage of our hiring proc",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
@@ -763,6 +763,31 @@
     },
     {
       "machine_rank": 30,
+      "machine_score": 71,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python, Linux; new-grad: confirmed",
+      "company_priority": "Tier A",
+      "company": "Nvidia",
+      "role": "System Software Engineer - New College Grad 2027",
+      "category": "Infrastructure / Systems",
+      "location": "Canada",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says New College Grad",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-28",
+      "source": "Google Jobs via SerpAPI",
+      "official_source": true,
+      "url": "https://bebee.com/ca/jobs/system-software-engineer-new-college-grad-2027-nvidia--techmap_ca_81494797",
+      "jd_excerpt": "System Software Engineer - New College Grad 2027 - Nvidia | BeBee Skip to main content Jobs People Radar Services Academy Resume Builder Blog Radar BeBee Canada Jobs Software Engineer System Software Engineer - New College Grad 2027 Back System Software Engineer - New College Grad 2027 Technology NV Nvidia 3 days ago Full time On-site Save Apply now Adapt my CV to this job 3-sec job brief What's missing On-site Full-time Java Python Job description NVIDIA has been transforming computer graphics, PC gaming, and accelerated computing for more than 25 years. It's a unique legacy of innovation that's fueled by great technology-and amazing people. Today, we're tapping into the unlimited potential of AI to define the next era of computing. An era in which our GPU acts as the brains of computers, robots, and self-driving cars that can understand the world. Doing what's never been done before takes vision, innovation, and the world's best talent. As an NVIDIAN, you'll be immersed in an inclusive, supportive environment where everyone is inspired to do their best work. Come join the team and see how you can make a lasting impact on the world. As a system software engineer, you will have the opportunity to join a team of brilliant engineers working to solve some of the most challenging problems related to infrastructure. The work you do here will directly help advance NVIDIA's capacity to build and deploy leading infrastructure solutions for a broad range of AI-based applications around the globe. What you will be doing: Work in a dynamic agile software development team with very high production quality standards. Participate in the full life-cycle of tool development, test, and deployment. Improve the current system's ability to schedule and apply resources, improve performance, increase reliability, and provide better efficiency. Work closely with other team members and users to understand their test processes and needs. Build microservices that are reliable and easy to use by hundreds of engineers around the world. Directly contribute to the overall quality of and improve time-to-market for our next generation chips. What we need to see: Bachelor's degree or higher in Computer Science or other related field (or equivalent experience). Experience with Software Configuration Management (SCM) processes and tools such as Perforce, Git, Subversion, or ClearCase. Shown knowledge of Continuous Integration (CI) and Continuous Deployment (CD) systems and practices. Excellent interpreted language skills (Object Oriented Python preferred) and strong software engineering process skills. Strong object-oriented programming and design pattern knowledge (Object Oriented Python, C++, or Java preferred). Solid understanding of databases (MySQL or PostgreSQL preferred). Analytical and problem-solving skills with attention to detail. Familiarity working in Linux environment. Ways to stand out from the crowd: Shown use of out-of-box thinking for creative solutions to highly sticky problems. Experience with NoSQL databases a plus. NVIDIA is widely considered to be one of the technology world's most desirable employers. We have some of the most forward-thinking and hardworking people in the world working for us. Are you creative and autonomous? If so, we want to hear from you. Your base salary will be determined based on your location, experience, and other objective job-related factors. The expected base salary ranges for this position are: 108,750 USD - 214,500 USD for Level 1; 120,000 USD - 247,000 USD for Level 2. You will also be eligible for equity and benefits. Applications for this job will be accepted at least until December 25, 2026. This posting is for an existing vacancy. NVIDIA uses AI tools in its recruiting processes. NVIDIA is committed to fostering an inclusive work environment and proud to be an equal opportunity employer. As we highly value diversity in our current and future employees, we do not discriminate (including in our hiring and promotion practices) on the basis of race, religion, color, national origin, gender, gender expression, sexual orientation, age, marital status, veteran status, disability status or any other characteristic protected by law. Locations - US, CA, Santa Clara Interested in this role? Apply Adapt my CV to this job Explore more Software Engineer jobs Software Engineer salary Verified facts in this vacancy Work mode On-site Schedule Full-time What sets this vacancy apart Key skills mentioned microservices, Git, Python, C++, Java, MySQL, PostgreSQL, Linux What beBee adds to this job Transparency check of this offer Key skills mentioned Java, Python, Linux, Agile Explore more on beBee More Software Engineer jobs Software Engineer salaries Your CV vs. this job What this job asks for microservices Git Python C++ Java MySQL PostgreSQL Linux NoSQL Before you apply Check that your CV mentions microservices. Check that your CV mentions Git. Check that your CV mentions Python. Use the job title “Sys",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 31,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -787,7 +812,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 31,
+      "machine_rank": 32,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; new-grad: confirmed",
@@ -812,7 +837,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 32,
+      "machine_rank": 33,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; role shape: entry-level ML role",
@@ -837,7 +862,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 33,
+      "machine_rank": 34,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Linux, Networking, PyTorch; new-grad: confirmed",
@@ -856,31 +881,6 @@
       "source": "Google Jobs via SerpAPI",
       "official_source": false,
       "url": "https://www.linkedin.com/jobs/view/ai-ml-device-modeling-engineer-2027-new-college-graduate-at-globalfoundries-4484181070",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 34,
-      "machine_score": 63,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Quant / Performance SWE; skills: C++, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Twitch",
-      "role": "Software Engineer I - Creator Monetization",
-      "category": "Software Engineering",
-      "location": "San Francisco, CA",
-      "salary": "$127,100–$185,000",
-      "salary_max_annual": "185000",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Software Engineer I",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-18",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
@@ -1015,6 +1015,31 @@
       "machine_rank": 40,
       "machine_score": 63,
       "machine_tier": "Consider",
+      "machine_reason": "best track: Quant / Performance SWE; skills: C++, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "",
+      "company": "Twitch",
+      "role": "Software Engineer I - Creator Monetization",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "salary": "$127,100–$185,000",
+      "salary_max_annual": "185000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Software Engineer I",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-18",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8986120002",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 41,
+      "machine_score": 63,
+      "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
       "company_priority": "Quant",
       "company": "IMC Trading",
@@ -1037,7 +1062,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 41,
+      "machine_rank": 42,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1062,7 +1087,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 42,
+      "machine_rank": 43,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1087,7 +1112,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 43,
+      "machine_rank": 44,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1112,7 +1137,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 44,
+      "machine_rank": 45,
+      "machine_score": 61,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Roblox",
+      "role": "Machine Learning Engineer – Early Career",
+      "category": "AI / Machine Learning",
+      "location": "San Mateo, CA / San Mateo, CA, United States",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-18",
+      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
+      "official_source": false,
+      "url": "https://careers.roblox.com/jobs/8486186?gh_jid=8486186",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 46,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1137,7 +1187,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 45,
+      "machine_rank": 47,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -1162,7 +1212,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 46,
+      "machine_rank": 48,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1187,7 +1237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 47,
+      "machine_rank": 49,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1212,7 +1262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 48,
+      "machine_rank": 50,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1237,32 +1287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 49,
-      "machine_score": 61,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Scoutai",
-      "role": "AI Engineer, AI/ML and Agent Harnessing (New Grad, 2027)",
-      "category": "AI / Machine Learning",
-      "location": "Sunnyvale, CA",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-11-28",
-      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
-      "official_source": false,
-      "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 50,
+      "machine_rank": 51,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1287,7 +1312,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 51,
+      "machine_rank": 52,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
@@ -1312,7 +1337,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 52,
+      "machine_rank": 53,
       "machine_score": 73,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, PyTorch; role shape: entry-level ML role; new-grad: confirmed",
@@ -1337,7 +1362,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 53,
+      "machine_rank": 54,
       "machine_score": 71,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role; new-grad: confirmed",
@@ -1362,7 +1387,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 54,
+      "machine_rank": 55,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Compilers; role shape: early-career SWE; new-grad: confirmed",
@@ -1387,7 +1412,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 55,
+      "machine_rank": 56,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1412,7 +1437,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 56,
+      "machine_rank": 57,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1437,7 +1462,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 57,
+      "machine_rank": 58,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1462,7 +1487,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 58,
+      "machine_rank": 59,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1487,7 +1512,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 59,
+      "machine_rank": 60,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Linux, Distributed Systems; new-grad: confirmed",
@@ -1512,7 +1537,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 60,
+      "machine_rank": 61,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1537,7 +1562,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 61,
+      "machine_rank": 62,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -1562,7 +1587,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 62,
+      "machine_rank": 63,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python",
@@ -1587,7 +1612,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 63,
+      "machine_rank": 64,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1612,7 +1637,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 64,
+      "machine_rank": 65,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1637,7 +1662,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 65,
+      "machine_rank": 66,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling; role shape: systems/performance role; new-grad: likely",
@@ -1662,7 +1687,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 66,
+      "machine_rank": 67,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python, PyTorch; role shape: early-career SWE; new-grad: confirmed",
@@ -1687,7 +1712,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 67,
+      "machine_rank": 68,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1712,7 +1737,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 68,
+      "machine_rank": 69,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role, entry-level ML role",
@@ -1737,7 +1762,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 69,
+      "machine_rank": 70,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1762,7 +1787,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 70,
+      "machine_rank": 71,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Performance / Runtime; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1787,7 +1812,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 71,
+      "machine_rank": 72,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1812,7 +1837,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 72,
+      "machine_rank": 73,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed",
@@ -1837,7 +1862,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 73,
+      "machine_rank": 74,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Performance / Runtime; skills: Python, Linux, Compilers; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1862,7 +1887,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 74,
+      "machine_rank": 75,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; new-grad: confirmed",
@@ -1887,7 +1912,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 75,
+      "machine_rank": 76,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -1912,7 +1937,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 76,
+      "machine_rank": 77,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, Linux; role shape: entry-level ML role",
@@ -1937,7 +1962,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 77,
+      "machine_rank": 78,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -1962,7 +1987,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 78,
+      "machine_rank": 79,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: systems/performance role; PhD requirement penalty; $200k+ stated ceiling",
@@ -1987,7 +2012,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 79,
+      "machine_rank": 80,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; downrank: generic CRUD/backend; new-grad: confirmed; $200k+ stated ceiling",
@@ -2012,7 +2037,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 80,
+      "machine_rank": 81,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2037,7 +2062,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 81,
+      "machine_rank": 82,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux, Distributed Systems, Networking; new-grad: confirmed",
@@ -2062,7 +2087,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 82,
+      "machine_rank": 83,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2087,7 +2112,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 83,
+      "machine_rank": 84,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2112,7 +2137,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 84,
+      "machine_rank": 85,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
@@ -2137,7 +2162,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 85,
+      "machine_rank": 86,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -2162,7 +2187,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 86,
+      "machine_rank": 87,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2187,7 +2212,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 87,
+      "machine_rank": 88,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2212,7 +2237,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 88,
+      "machine_rank": 89,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: likely; $200k+ stated ceiling",
@@ -2237,7 +2262,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 89,
+      "machine_rank": 90,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role",
@@ -2262,7 +2287,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 90,
+      "machine_rank": 91,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: ML Systems / LLM Infrastructure; resume overlap: LLM inference / serving; role shape: entry-level ML role",
@@ -2287,7 +2312,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 91,
+      "machine_rank": 92,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -2312,7 +2337,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 92,
+      "machine_rank": 93,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role; new-grad: confirmed",
@@ -2337,7 +2362,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 93,
+      "machine_rank": 94,
+      "machine_score": 62,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "",
+      "company": "Twitch",
+      "role": "Software Engineer I - Commerce Engineering",
+      "category": "Software Engineering",
+      "location": "Seattle, WA +1",
+      "salary": "$110,500–$160,000",
+      "salary_max_annual": "160000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Software Engineer I",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://job-boards.greenhouse.io/twitch/jobs/8457711002",
+      "jd_excerpt": "Jobs at Twitch Current openings at Twitch Create a Job Alert Level-up your career by having opportunities at Twitch sent directly to your inbox. Create alert Search Department Select... Office Select... 46 jobs G&A Early Careers Job Undergrad Software Engineering Intern (Grad Year: Spring 2028) San Francisco, CA Undergrad Software Engineering Intern (Grad Year: Winter 2027) San Francisco, CA G&A Finance Job Senior Corporate Accountant San Francisco, CA Senior Corporate Accountant Seattle, WA Senior Corporate Accountant New York City Senior Corporate Accountant Los Angeles, CA Senior Financial Analyst, AI Transformation New York City Senior Financial Analyst, AI Transformation Seattle, WA Senior Financial Analyst, AI Transformation San Francisco, CA GTM Business Development Job Head of Music, Twitch Los Angeles, CA GTM Customer Trust Job Incident Manager San Francisco, CA Incident Manager Seattle, WA Incident Manager Irvine, CA GTM Marketing Job Director, Head of Creative San Francisco, CA Director, Head of Creative Los Angeles, CA Director, Head of Creative Seattle, WA Director, Head of Creative New York City Senior Manager, GTM Strategy & Operations New York City Senior Manager, GTM Strategy & Operations Seattle, WA Senior Manager, GTM Strategy & Operations Irvine, CA Senior Manager, GTM Strategy & Operations San Francisco, CA GTM Partnerships Job Senior Manager, Global Creator Programs San Francisco, CA Senior Manager, Global Creator Programs Seattle, WA Senior Manager, Global Creator Programs New York City Product & Engineering Community Growth Job Applied Scientist San Francisco, CA Applied Scientist II, Community San Francisco, CA Data Scientist, Discovery & Recommendations San Francisco, CA Product Engineering Manager San Francisco, CA Product Engineering Manager Seattle, WA Software Engineer I, Ads San Francisco, CA Software Engineer I, Commerce San Francisco, CA Software Engineer I, Commerce Seattle, WA Software Engineer I - Community Growth San Francisco, CA Software Engineer I, Creator Monetization San Francisco, CA Software Engineer I - Engagement Growth Seattle, WA Software Engineer I - Engagement Growth San Francisco, CA Software Engineer I, Payments San Francisco, CA Software Engineer I, Product Engineering - Discovery & Recommendations San Francisco, CA Sr. Product Manager, Premium Content Experience San Francisco, CA Sr. Product Manager, Premium Content Experience Los Angeles, CA Sr. Product Manager, Premium Content Experience Seattle, WA Sr. Product Manager, Premium Content Experience New York City Product & Engineering Platforms & Services Job Software Dev Engineer I - Security Platform San Francisco, CA Software Dev Engineer I - Security Platform Seattle, WA Software Dev Engineer I - Security Platform Irvine, CA Software Engineer II, Fintech San Francisco, CA Powered by Greenhouse",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 95,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -2362,7 +2412,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 94,
+      "machine_rank": 96,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -2381,56 +2431,6 @@
       "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
       "url": "https://guidewire.wd5.myworkdayjobs.com/en-US/external/job/United-States---Remote/Junior-AI-Engineer--Applied-AI_JR_15319-1",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 95,
-      "machine_score": 62,
-      "machine_tier": "Consider",
-      "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; skills: Python; role shape: systems/performance role, entry-level ML role",
-      "company_priority": "",
-      "company": "Amira Learning",
-      "role": "Machine Learning Engineer / AI Systems Engineer",
-      "category": "AI / Machine Learning",
-      "location": "Remote - Texas, USA",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Uncertain",
-      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-08-06",
-      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://job-boards.greenhouse.io/amiralearning/jobs/4333066009",
-      "jd_excerpt": "",
-      "application_match": "Company-only possible",
-      "application_note": "⚠ Possible prior application at this company; verify the applicant portal before applying.",
-      "review_status": "Needs semantic review + application check"
-    },
-    {
-      "machine_rank": 96,
-      "machine_score": 61,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Scout AI",
-      "role": "AI Engineer New Grad - AI/ML and Agent Harnessing",
-      "category": "AI / Machine Learning",
-      "location": "Sunnyvale, CA",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-11-26",
-      "source": "GitHub:Tar-ive/ML_Newgrad_2027:README.md",
-      "official_source": false,
-      "url": "https://jobs.ashbyhq.com/scout-ai/ad3dd69f-f568-4a7c-abbf-280424bc63ed/application?embed=true",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
