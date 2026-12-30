@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2026-12-30** · Open roles: **195**
+> Last automated update: **2026-12-30** · Open roles: **201**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -8,6 +8,7 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 
 | Posted | Company | Role | Track | Location | Type | Eligibility |
 |---|---|---|---|---|---|---|
+| 2026-12-30 | **StepFun (阶跃星辰)** | [全模态（Omni）预训练数据算法研究员](https://app.mokahr.com/social-recruitment/step/94904#/job/adcbfd8c-fd35-459c-bacc-667d458a57d8) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-12-29 | **StepFun (阶跃星辰)** | [大模型训练AI Infra研发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/cab822c9-0591-4bb0-af9b-f97abbd98010) | AI Infrastructure / Systems | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-12-29 | **StepFun (阶跃星辰)** | [linux内核稳定性工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/0f2ed44e-0d0d-4469-b9d8-29e1cbf9a159) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-12-23 | **StepFun (阶跃星辰)** | [多模态数据算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/fcefd04c-a43e-4a95-9076-0f82c98fc2f3) | AI / ML | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
@@ -65,6 +66,9 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-10-27 | **StepFun (阶跃星辰)** | [全栈研发工程师（开放平台）](https://app.mokahr.com/social-recruitment/step/94904#/job/8c934c15-6777-4c42-b546-f3a4acdf6d9a) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-26 | **StepFun (阶跃星辰)** | [推理引擎研发工程师（ToB项目）](https://app.mokahr.com/social-recruitment/step/94904#/job/27f7d32e-e11f-4358-8619-85032d03dc24) | AI Infrastructure / Systems | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-22 | **StepFun (阶跃星辰)** | [大模型架构研究员（Co-Design 方向）](https://app.mokahr.com/social-recruitment/step/94904#/job/048743eb-86e9-484a-bb5a-95c8b9fc0bc3) | AI / ML | 上海市 · 徐汇区 / 北京市 · 海淀区 | 全职 | Review eligibility |
+| 2026-10-20 | **Lingjun Investment (灵均)** | [量化开发工程师](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/27ddbc59-12c8-4260-bc6c-56fab73654a5) | Quantitative Finance | 北京市 · 海淀区 | Full-time | Review eligibility |
+| 2026-10-20 | **Lingjun Investment (灵均)** | [量化研究员-股票](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/6cd0ff0c-d870-4291-aa53-43cdd2021d15) | Quantitative Finance | 上海市 · 浦东新区 / 北京市 · 海淀区 / 香港 · 中西区 / 新加坡 | Full-time | Review eligibility |
+| 2026-10-20 | **Lingjun Investment (灵均)** | [新股研究员](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/40c05ff5-05b8-498a-83c3-4d9e2c2c971d) | AI / ML | 北京市 · 海淀区 | Full-time | Review eligibility |
 | 2026-10-16 | **StepFun (阶跃星辰)** | [训练数据闭环工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/fccdcc8a-1b1a-4097-a898-e7a3b2c7af00) | AI Infrastructure / Systems | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-10-16 | **StepFun (阶跃星辰)** | [Linux Kernel 研发工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/659dad07-4064-4a34-9413-6d74d56867fe) | Software Engineering | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-10-16 | **StepFun (阶跃星辰)** | [大模型数据架构工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/72a0532b-f211-4af2-9073-897a036fa377) | Software Engineering | 上海市 · 徐汇区 / 北京市 · 海淀区 | 全职 | Review eligibility |
@@ -159,6 +163,8 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-05-25 | **StepFun (阶跃星辰)** | [影像AE调试工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/c3c23b62-cfa1-44c8-b81b-0cdcc2e2d536) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-05-18 | **DeepSeek / High-Flyer** | [Agent Harness 研发工程师（全职/实习）](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/ec402ff5-47fe-4e32-820c-b04884fca585) | AI / ML | 浙江 · 拱墅区 / 北京市 · 海淀区 | Full-time / Internship | Review eligibility |
 | 2026-05-18 | **StepFun (阶跃星辰)** | [算法研发](https://app.mokahr.com/social-recruitment/step/94904#/job/c5352e8e-fcfa-4edc-8bc2-d69596dd6c07) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
+| 2026-04-28 | **Lingjun Investment (灵均)** | [量化研究员-期权](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/3b230d52-24dc-4f38-938f-9bd47a2b7cbe) | Quantitative Finance | 上海市 · 浦东新区 / 北京市 · 海淀区 / 香港 · 中西区 / 新加坡 | Full-time | Review eligibility |
+| 2026-04-28 | **Lingjun Investment (灵均)** | [量化研究员-期货](https://app.mokahr.com/social-recruitment/lingjuninvest/46355#/job/39418bed-add2-4a70-bfb8-fe46e0a4e247) | Quantitative Finance | 上海市 · 浦东新区 / 北京市 · 海淀区 / 香港 · 中西区 / 新加坡 | Full-time | Review eligibility |
 | 2026-04-16 | **StepFun (阶跃星辰)** | [多模态Agent算法研究员](https://app.mokahr.com/social-recruitment/step/94904#/job/0c1330fd-e930-4534-9d27-59d714dad1b7) | AI / ML | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2026-04-11 | **StepFun (阶跃星辰)** | [垂类大模型微调算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/4866bdd5-23e1-462c-9cfe-843ee6fe7eb9) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-04-11 | **StepFun (阶跃星辰)** | [算法工程师（时序预测 · 供应链优化）](https://app.mokahr.com/social-recruitment/step/94904#/job/e25fb7b4-ce01-4429-ac65-f42e083cd59a) | AI / ML | 上海市 · 徐汇区 | 全职 | Review eligibility |
@@ -203,8 +209,6 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2024-12-23 | **StepFun (阶跃星辰)** | [大模型算法工程师/研究员](https://app.mokahr.com/social-recruitment/step/94904#/job/6a7917ba-63dd-46bd-8750-ead4770ea03b) | AI / ML | 北京市 · 海淀区 | 全职 | Review eligibility |
 | 2024-12-23 | **StepFun (阶跃星辰)** | [语音大模型算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/da6951af-a0f9-4796-af19-6623412c399a) | AI / ML | 北京市 · 海淀区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2021-12-28 | **DeepSeek / High-Flyer** | [Agent 训练框架工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/01416da2-3c8a-4a20-bbb3-1c925d0facf1) | AI Infrastructure / Systems | 北京市 · 海淀区 | Full-time | Review eligibility |
-
-> Source warnings: Lingjun Investment (灵均): HTTPError
 
 ## Source policy
 
