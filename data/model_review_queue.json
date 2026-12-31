@@ -26,14 +26,16 @@
       "exploration": 5,
       "fill": 0
     },
-    "priority_company_candidates": 652,
-    "new_job_candidates": 133,
-    "high_potential_title_candidates": 609
+    "priority_company_candidates": 656,
+    "new_job_candidates": 174,
+    "high_potential_title_candidates": 613
   },
   "veto_counts": {
-    "non-full-time program title": 1
+    "pure hardware role": 2,
+    "explicit 2026-only title": 4,
+    "non-full-time program title": 9
   },
-  "exact_tracked_jobs_removed": 0,
+  "exact_tracked_jobs_removed": 16,
   "candidates": [
     {
       "machine_rank": 1,
@@ -62,31 +64,6 @@
     },
     {
       "machine_rank": 2,
-      "machine_score": 91,
-      "machine_tier": "Top",
-      "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty",
-      "company_priority": "Tier A",
-      "company": "Google, Inc.",
-      "role": "Software Engineer, Infrastructure, PhD, Early Career, 2027 Start",
-      "category": "AI / Machine Learning",
-      "location": "United States",
-      "salary": "$147000 – $210000",
-      "salary_max_annual": 210000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "Yes",
-      "posted_date": "2026-12-31",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://career.kean.edu/jobs/google-inc-software-engineer-infrastructure-phd-early-career-2027-start",
-      "jd_excerpt": "Software Engineer, Infrastructure, PhD, Early Career, 2027 Start – Office of Career Services | Kean University The Office of Career Services will be closed December 24, 2026  - January 3, 2027 . We will be available virtually from January 4- 18, 2027. In-person services will re-start on Tuesday, January 19, 2027. Your career questions don't have to wait, ask AI Search for real answers from our career center, 24/7. Skip to content Skip to AI Search Skip to main nav Search Keywords Log in Guests Career Services Jobs/Internships Make an Appointment Events Request a Presentation People We Serve Students Alumni Faculty & Staff Kean Career Champions Explore Career Paths Exploring/Multiple Interests Architecture & Design Arts, A/V Technology & Communications Business, Finance & Accounting Education & Nonprofit Government, Law & Public Policy Health Science Human Services STEM (Science, Technology, Engineering & Mathematics) Build Career Skills Explore Your Interests / Self Assessment Create a Resume & Cover Letter Search for a Job / Internship Expand Your Professional Network Prepare for an Interview Negotiate an Offer Navigate Your Job Search Safely Professional Development Internship Fund Employers The Cougar Career Collaborative About Us Meet the Professional Staff Academic Specialists, Student Assistants and Graduate Assistants Google, Inc. Software Engineer, Infrastructure, PhD, Early Career, 2027 Start Share This: Share Software Engineer, Infrastructure, PhD, Early Career, 2027 Start on Facebook Share Software Engineer, Infrastructure, PhD, Early Career, 2027 Start on LinkedIn Share Software Engineer, Infrastructure, PhD, Early Career, 2027 Start on X Copy Link Recruitment began on August 24, 2026 and the job listing Expires on August 24, 2027 Full-time Apply Now Note: By applying to this position you will have an opportunity to share your preferred working location from the following: Sunnyvale, CA, USA; Atlanta, GA, USA; Austin, TX, USA; Kirkland, WA, USA; Los Angeles, CA, USA; Madison, WI, USA; Mountain View, CA, USA; New York, NY, USA; Raleigh, NC, USA; Durham, NC, USA; San Bruno, CA, USA; Seattle, WA, USA . Minimum qualifications: PhD degree in Computer Science, a related field, or equivalent practical experience. Experience coding in one of the following programming languages including but not limited to: C, C++, Python Java or Golang. Experience in one or more of the following: architecting or developing distributed systems, concurrency, multi-threading, or synchronization. Preferred qualifications: Research experience in algorithms, architecture, artificial intelligence, compilers, databases, data mining, distributed systems, machine learning, networking, or systems. Experience in designing and implementing a complex system, for production or experimental use. Experience with performance, reliability, systems data analysis, visualization tools, or debugging. Experience coding in Rust. Availability to start in a full-time role in 2027. About the job Google’s software engineers develop the next-generation technologies that change how billions of users connect, explore, and interact with information and one another. Our products need to handle information at massive scale, and extend well beyond web search. We’re looking for engineers who bring fresh ideas from all areas, including information retrieval, distributed computing, large-scale system design, networking and data storage, security, artificial intelligence, natural language processing, UI design and mobile; the list goes on and is growing every day. As a software engineer, you will work on a specific project critical to Google’s needs with opportunities to switch teams and projects as you and our fast-paced business grow and evolve. We need our engineers to be versatile, display leadership qualities and be enthusiastic to take on new problems across the full-stack as we continue to push technology forward. As a PhD graduate, your research expertise is invaluable to us. Explore a variety of projects, collaborate with various teams, and contribute to products that are changing the world, across many product areas, including AI & Infrastructure , Cloud , YouTube , Search , Ads and more! Our Engineering teams include thousands of PhDs who bring their deep knowledge and research experience to enhance our systems and products. As a Google PhD Software Engineer, you will work on critical projects, with many opportunities to learn and follow your interests. We expect our engineers to be creative and versatile, leading and identifying new problems to push the field and Google technology forward. Google is one of the world’s leading suppliers and consumers of ML and AI technology, with decades of experience in designing, deploying, and using ML software and custom ML hardware infrastructure at massive scale. Individual pay is determined by factors including job-related skills, experience, and relevant education or training. US: $147000 – $210000 (USD) + ",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 3,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; resume overlap: production LLM agents / tools, systems scheduling / planning; skills: C++, Python, Linux, Networking; role shape: entry-level ML role; $200k+ stated ceiling",
@@ -111,7 +88,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 4,
+      "machine_rank": 3,
       "machine_score": 90,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -136,7 +113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 5,
+      "machine_rank": 4,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; resume overlap: LLM inference / serving, systems scheduling / planning; skills: C++, Python, Compilers; role shape: systems/performance role; new-grad: confirmed",
@@ -161,7 +138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 6,
+      "machine_rank": 5,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, distributed training / parallelism; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -186,7 +163,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 7,
+      "machine_rank": 6,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Performance / Runtime; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, CUDA, Compilers; role shape: systems/performance role; new-grad: confirmed; PhD requirement penalty",
@@ -211,7 +188,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 8,
+      "machine_rank": 7,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; new-grad: likely",
@@ -236,7 +213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 9,
+      "machine_rank": 8,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "best track: Distributed / Systems; resume overlap: LLM inference / serving, profiling / performance modeling; skills: Python, Linux, Networking, Kubernetes; role shape: systems/performance role",
@@ -261,7 +238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 10,
+      "machine_rank": 9,
       "machine_score": 100,
       "machine_tier": "Top",
       "machine_reason": "Tier A watchlist; best track: Distributed / Systems; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, Linux, CUDA; role shape: early-career SWE",
@@ -286,7 +263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 11,
+      "machine_rank": 10,
       "machine_score": 97,
       "machine_tier": "Top",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Applied LLM / Agents; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: Kubernetes; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -311,7 +288,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 12,
+      "machine_rank": 11,
       "machine_score": 94,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: Linux, Networking; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -336,7 +313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 13,
+      "machine_rank": 12,
       "machine_score": 92,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -361,7 +338,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 14,
+      "machine_rank": 13,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -386,7 +363,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 15,
+      "machine_rank": 14,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -411,7 +388,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 16,
+      "machine_rank": 15,
       "machine_score": 91,
       "machine_tier": "Top",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: profiling / performance modeling, systems scheduling / planning; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -436,7 +413,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 17,
+      "machine_rank": 16,
       "machine_score": 87,
       "machine_tier": "Top",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python; new-grad: confirmed",
@@ -461,7 +438,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 18,
+      "machine_rank": 17,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: GPU communication / performance, systems scheduling / planning; skills: CUDA, PyTorch, JAX; role shape: entry-level ML role",
@@ -486,7 +463,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 19,
+      "machine_rank": 18,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -511,7 +488,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 20,
+      "machine_rank": 19,
       "machine_score": 82,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -536,7 +513,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 21,
+      "machine_rank": 20,
       "machine_score": 89,
       "machine_tier": "Top",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -561,7 +538,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 22,
+      "machine_rank": 21,
       "machine_score": 85,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -586,7 +563,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 23,
+      "machine_rank": 22,
       "machine_score": 83,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, production LLM agents / tools; skills: C++, Python; new-grad: confirmed",
@@ -611,7 +588,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 24,
+      "machine_rank": 23,
       "machine_score": 82,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning, profiling / performance modeling; skills: Python; new-grad: likely",
@@ -636,57 +613,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 25,
-      "machine_score": 74,
-      "machine_tier": "Strong",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Loop",
-      "role": "2027 New Grad / AI Software Engineer (Chicago)",
-      "category": "Software Engineering",
-      "location": "Chicago, IL, United States",
-      "salary": "$150K/yr - $150K/yr",
-      "salary_max_annual": 150000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-30",
-      "source": "GitHub:jobright-ai/2026-Engineering-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6b3514a3dc2f7ffbf87d3721",
-      "jd_excerpt": "2027 New Grad | AI Software Engineer (Chicago) @ Loop | Jobright.ai SIGN IN JOIN NOW 2027 New Grad | AI Software Engineer (Chicago) jobs in United States Overview Company Apply on Employer Site APPLY NOW Loop · 2 hours ago 2027 New Grad | AI Software Engineer (Chicago) Chicago, IL Full-time Onsite · 4 days in office New Grad $150K/yr - $150K/yr Start in 2027 Loop is hiring a new graduate AI Software Engineer to build and operate production AI systems for global supply chain and logistics problems. The role involves shipping critical infrastructure, developing across full-stack systems, LLM agents, and foundation models, and improving engineering velocity using AI tools. Finance FinTech Information Technology Logistics Payments SaaS Financial Services Growth Opportunities H1B Sponsor Likely Responsibilities Ship critical infrastructure. Manage real-world logistics and financial data for the largest enterprises in the world Own the why. Build deep context through customer calls, and understand Loop’s value to our customers. You push back on requirements if you see a better, faster way to solve the customer’s problem AI proficiency. Work across system boundaries, from full-stack development to LLM agents to foundation models Leverage AI tools to handle the 90% boilerplate, so you can focus on the highest-leverage 10%: quality, architecture, and product taste Raise the velocity bar. You will constantly optimize our dev loops, refactor legacy patterns, automate your own workflows, and fix broken processes, using AI to push the boundaries Qualification Large Language Models (LLMs) Cursor Codex Claude Code Required Graduating with a BS or higher in a STEM field; available to start full-time in 2027 Proficiency with a modern tech stack You can deliver a modern web app in hours, not days You thrive in ambiguity. Despite the chaos, you deliver high-quality products and business impact You have strong intuition on how LLMs work: where they excel and where they generate slop You live and breathe AI-native tools (Cursor, Codex, Claude Code, etc.) Preferred You have a repo, a side hustle, or a project you built just because you are curious You're self-directed and don't need an assignment to start coding You prefer to ship, break, fix, and apologize rather than wait for a committee decision You want problems that are more than one prompt away from a solution Whether it's climbing the Esports ladder, acing a math competition, winning a hackathon, or debugging a complex issue, you know what it feels like to lose track of time working on something you care about Benefits This role may be eligible for equity. Health, dental, and vision insurance 401(k) match Paid time off Paid holidays Parental leave Loop may provide employment visa sponsorship for this role. Green card sponsorship may also be available based on business needs and eligibility requirements. Company Loop Glassdoor 4.1 Logistics data platform for freight audits, payments, and visibility. Founded in 2021 San Francisco, California, USA 201-500 employees https://loop.com H1B Sponsorship Loop has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 83 % Represents job field similar to this job Engineering and Development Product Management Trends of Total Sponsorships *2026 ( 4 ) 2025 ( 1 ) 2024 ( 1 ) Funding Current Stage Growth Stage Total Funding $160M Key Investors Valor Atreides AI Fund,Valor Equity Partners Index Ventures,J.P. Morgan Growth Equity Partners Founders Fund 2026-04-17 Series C· $95M 2023-10-03 Series B· $35M 2022-11-03 Series A· $24M Leadership Team Matt McKinney Co-Founder & CEO Recent News Billboard BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online 2026-12-09 Shopifreaks Loop Returns lays off staff in a reorganization that cuts management layers and moves more engineers onto its largest merchants 2026-10-28 9Yards Capital 9Yards Capital portfolio. 2026-08-14 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Large Language Models (LLMs) Cursor Codex Claude Code Optimize my Resume Get Referral Via linkedIn FREE 3× Higher Response via Email Outreach A Allie R. Talent Acquisition Specialist Draft Message to Connect Apply Faster with Autofill Plugin FREE Apply With Autofill",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 26,
-      "machine_score": 74,
-      "machine_tier": "Strong",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "",
-      "company": "Loop",
-      "role": "2027 New Grad / AI Software Engineer (NY)",
-      "category": "Software Engineering",
-      "location": "New York, NY, United States",
-      "salary": "$150K/yr - $150K/yr",
-      "salary_max_annual": 150000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-30",
-      "source": "GitHub:jobright-ai/2026-Engineering-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6b3514a423c9935090aead4b",
-      "jd_excerpt": "2027 New Grad | AI Software Engineer (NY) @ Loop | Jobright.ai SIGN IN JOIN NOW 2027 New Grad | AI Software Engineer (NY) jobs in United States Overview Company Apply on Employer Site APPLY NOW Loop · 2 hours ago 2027 New Grad | AI Software Engineer (NY) New York, NY Full-time Onsite New Grad $150K/yr - $150K/yr Start in 2027 Loop builds AI systems for the global supply chain. The New Grad AI Software Engineer will develop and improve production AI systems and infrastructure, working across full-stack software, LLM agents, and foundation models to solve logistics and financial data problems. Finance FinTech Information Technology Logistics Payments SaaS Financial Services Growth Opportunities H1B Sponsor Likely Responsibilities Ship critical infrastructure. Manage real-world logistics and financial data for the largest enterprises in the world Own the why. Build deep context through customer calls, and understand Loop’s value to our customers. You push back on requirements if you see a better, faster way to solve the customer’s problem AI proficiency. Work across system boundaries, from full-stack development to LLM agents to foundation models Leverage AI tools to handle the 90% boilerplate, so you can focus on the highest-leverage 10%: quality, architecture, and product taste Raise the velocity bar. You will constantly optimize our dev loops, refactor legacy patterns, automate your own workflows, and fix broken processes, using AI to push the boundaries Qualification Web Application Development Large Language Models (LLMs) Cursor Codex Claude Code Required Graduating with a BS or higher in a STEM field; available to start full-time in 2027 Proficiency with a modern tech stack You can deliver a modern web app in hours, not days You thrive in ambiguity. Despite the chaos, you deliver high-quality products and business impact You have strong intuition on how LLMs work: where they excel and where they generate slop You live and breathe AI-native tools (Cursor, Codex, Claude Code, etc.) Preferred You have a repo, a side hustle, or a project you built just because you are curious You're self-directed and don't need an assignment to start coding You prefer to ship, break, fix, and apologize rather than wait for a committee decision You want problems that are more than one prompt away from a solution Whether it's climbing the Esports ladder, acing a math competition, winning a hackathon, or debugging a complex issue, you know what it feels like to lose track of time working on something you care about Benefits This role may be eligible for equity. Health, dental, and vision insurance 401(k) match Paid time off Paid holidays Parental leave Company Loop Glassdoor 4.1 Logistics data platform for freight audits, payments, and visibility. Founded in 2021 San Francisco, California, USA 201-500 employees https://loop.com H1B Sponsorship Loop has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 83 % Represents job field similar to this job Engineering and Development Product Management Trends of Total Sponsorships *2026 ( 4 ) 2025 ( 1 ) 2024 ( 1 ) Funding Current Stage Growth Stage Total Funding $160M Key Investors Valor Atreides AI Fund,Valor Equity Partners Index Ventures,J.P. Morgan Growth Equity Partners Founders Fund 2026-04-17 Series C· $95M 2023-10-03 Series B· $35M 2022-11-03 Series A· $24M Leadership Team Matt McKinney Co-Founder & CEO Recent News Billboard BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online 2026-12-09 Shopifreaks Loop Returns lays off staff in a reorganization that cuts management layers and moves more engineers onto its largest merchants 2026-10-28 9Yards Capital 9Yards Capital portfolio. 2026-08-14 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Web Application Development Large Language Models (LLMs) Cursor Codex Claude Code Optimize my Resume Get Referral Via linkedIn FREE 3× Higher Response via Email Outreach A Allie R. Talent Acquisition Specialist Draft Message to Connect Apply Faster with Autofill Plugin FREE Apply With Autofill",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 27,
+      "machine_rank": 24,
       "machine_score": 80,
       "machine_tier": "Strong",
       "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
@@ -711,7 +638,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 28,
+      "machine_rank": 25,
+      "machine_score": 80,
+      "machine_tier": "Strong",
+      "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
+      "company_priority": "Quant",
+      "company": "Susquehanna International Group",
+      "role": "Quantitative Systematic Trader – Master's: 2027",
+      "category": "Quantitative Finance",
+      "location": "New York, NY, United States",
+      "salary": "$300K/yr - $300K/yr",
+      "salary_max_annual": "300000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "posting says New Grad",
+      "sponsorship": "Yes",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:jobright-ai/2026-Data-Analysis-New-Grad:README.md",
+      "official_source": false,
+      "url": "https://jobright.ai/jobs/info/6a42c1296c326942b4e8409f",
+      "jd_excerpt": "Quantitative Systematic Trader – Master's: 2027 @ Susquehanna International Group | Jobright.ai SIGN IN JOIN NOW Quantitative Systematic Trader – Master's: 2027 jobs in United States Overview Company Apply on Employer Site APPLY NOW Susquehanna International Group · 2 months ago Quantitative Systematic Trader – Master's: 2027 New York, NY +1 more Full-time Onsite New Grad $300K/yr - $300K/yr 0+ years exp Susquehanna International Group hires a Quantitative Systematic Trader to build and refine data-driven, automated trading strategies. The role focuses on quantitative research, alpha monetization, execution efficiency, risk management, and monitoring live trading performance. Finance FinTech Venture Capital Financial Services Comp. & Benefits H1B Sponsored Responsibilities As a Quantitative Systematic Trader, you’ll combine quantitative research expertise with deep trading intuition to build and refine data-driven, fully automated trading strategies You’ll actively monitor real-time strategy performance and use market behavior and feedback to improve and optimize profitability Modelling: Apply probability theory, statistical analysis, and machine learning techniques to analyze and interpret market behavior Alpha Monetization: Blend quantitative signals with trading intuition and live market insights to optimize existing strategies or build new ones from the ground up Risk Management: Oversee the deployment and real-time operation of trading strategies, fine-tune parameters, and respond to anomalies as needed Education: Participate in a comprehensive education program and receive personalized mentorship from senior professionals to accelerate your growth Collaboration: Work in an open environment where you’ll collaborate with researchers and technologists to build parts of the execution engine Qualification Probability Statistics Optimization Numerical Methods Quantitative Modeling Python Large-Scale Data Analysis C++ Scientific Computing High-Performance Computing Market Microstructure Required A master's degree, graduating by Summer 2027, in computer science, economics, electrical engineering, mathematics, operations research, physics, statistics, or another highly quantitative discipline A strong foundation in probability, statistics, optimization, numerical methods, or quantitative modeling Experience developing research code in Python and working with large datasets Excellent problem-solving skills and an interest in using quantitative models that inform real trading decisions Strong communication skills and an interest in collaborating with traders, researchers, and engineers to refine ideas through discussion and experimentation A track record of intellectual curiosity and competitive drive demonstrated through coursework, independent projects, research, competitions, strategic games, or other analytical pursuits A strong interest in trading and the drive to develop a deep mental model of market microstructure and market intuition The ability to thrive in an environment that values creativity, evidence-based thinking, and continuous learning Preferred experience with C++, scientific computing, or high-performance computing is a plus Benefits Access to Susquehanna’s extensive proprietary datasets and large-scale computing infrastructure, including a rapidly growing cluster of thousands of high-end GPUs Participate in a comprehensive education program and receive personalized mentorship from senior professionals to accelerate your growth Company Susquehanna International Group Glassdoor 3.8 Global quantitative trading firm for financial markets. Founded in 1987 Bala Cynwyd, Pennsylvania, USA 1001-5000 employees https://www.sig.com H1B Sponsorship Susquehanna International Group has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 3 % Represents job field similar to this job Accounting and Finance Engineering and Development Management and Executive Customer Service and Support Marketing Trends of Total Sponsorships *2026 ( 89 ) 2025 ( 76 ) 2024 ( 59 ) 2023 ( 49 ) 2022 ( 49 ) 2021 ( 40 ) 2020 ( 36 ) Funding Current Stage Late Stage Leadership Team Michael Doherty CCO Recent News Bitcoin News App of the Year 2026: The 5 Platforms That Expanded Crypto's Reach 2026-12-25 Bloomberg.com Susquehanna Insider Trading Case Called Into Doubt by Judge 2026-09-15 MarketScreener Crypto data firm Kaiko secures $110 million funding round led by S&P Global 2026-09-14 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Probability Statistics Optimization Numerical Methods Quantitative Modeling Optimize my Resume Get Referral Via linkedIn FREE 3× Higher Response via Ema",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 26,
       "machine_score": 78,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed",
@@ -736,7 +688,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 29,
+      "machine_rank": 27,
       "machine_score": 76,
       "machine_tier": "Strong",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -761,7 +713,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 30,
+      "machine_rank": 28,
       "machine_score": 75,
       "machine_tier": "Strong",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: likely",
@@ -786,7 +738,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 31,
+      "machine_rank": 29,
       "machine_score": 74,
       "machine_tier": "Strong",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
@@ -811,57 +763,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 32,
-      "machine_score": 71,
+      "machine_rank": 30,
+      "machine_score": 68,
       "machine_tier": "Consider",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: early-career SWE; new-grad: confirmed",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role; new-grad: likely",
       "company_priority": "",
-      "company": "Loop",
-      "role": "2027 New Grad / AI Software Engineer (SF)",
-      "category": "Software Engineering",
-      "location": "San Francisco, CA, United States",
-      "salary": "$150K/yr - $150K/yr",
-      "salary_max_annual": 150000,
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says New Grad",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-30",
-      "source": "GitHub:jobright-ai/2026-Engineering-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6b35149fd57a28677af860f6",
-      "jd_excerpt": "2027 New Grad | AI Software Engineer (SF) @ Loop | Jobright.ai SIGN IN JOIN NOW 2027 New Grad | AI Software Engineer (SF) jobs in United States Overview Company Apply on Employer Site APPLY NOW Loop · 2 hours ago 2027 New Grad | AI Software Engineer (SF) San Francisco, CA Full-time Onsite New Grad $150K/yr - $150K/yr Start in 2027 Loop is hiring a 2027 new-grad AI Software Engineer to build production AI systems for global supply-chain logistics. The role spans infrastructure, full-stack development, LLM agents, and foundation models, while delivering customer-impacting software and improving engineering workflows. Finance FinTech Information Technology Logistics Payments SaaS Financial Services Growth Opportunities H1B Sponsor Likely Responsibilities Ship critical infrastructure. Manage real-world logistics and financial data for the largest enterprises in the world Own the why. Build deep context through customer calls, and understand Loop’s value to our customers. You push back on requirements if you see a better, faster way to solve the customer’s problem AI proficiency. Work across system boundaries, from full-stack development to LLM agents to foundation models Leverage AI tools to handle the 90% boilerplate, so you can focus on the highest-leverage 10%: quality, architecture, and product taste Raise the velocity bar. You will constantly optimize our dev loops, refactor legacy patterns, automate your own workflows, and fix broken processes, using AI to push the boundaries Qualification Web Application Development Large Language Models (LLMs) Cursor Codex Claude Code Required Graduating with a BS or higher in a STEM field; available to start full-time in 2027 Proficiency with a modern tech stack. You can deliver a modern web app in hours, not days You thrive in ambiguity. Despite the chaos, you deliver high-quality products and business impact You have strong intuition on how LLMs work: where they excel and where they generate slop. You live and breathe AI-native tools (Cursor, Codex, Claude Code, etc.) Benefits This role may be eligible for equity. This role is also eligible for Loop's benefits, including health, dental, and vision insurance, 401(k) match, paid time off, paid holidays, and parental leave. Company Loop Glassdoor 4.1 Logistics data platform for freight audits, payments, and visibility. Founded in 2021 San Francisco, California, USA 201-500 employees https://loop.com H1B Sponsorship Loop has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 83 % Represents job field similar to this job Engineering and Development Product Management Trends of Total Sponsorships *2026 ( 4 ) 2025 ( 1 ) 2024 ( 1 ) Funding Current Stage Growth Stage Total Funding $160M Key Investors Valor Atreides AI Fund,Valor Equity Partners Index Ventures,J.P. Morgan Growth Equity Partners Founders Fund 2026-04-17 Series C· $95M 2023-10-03 Series B· $35M 2022-11-03 Series A· $24M Leadership Team Matt McKinney Co-Founder & CEO Recent News Billboard BTS’ SUGA Teams Up With Loop for Limited-Edition Earplugs: Shop the 3-Mode Design Online 2026-12-09 Shopifreaks Loop Returns lays off staff in a reorganization that cuts management layers and moves more engineers onto its largest merchants 2026-10-28 9Yards Capital 9Yards Capital portfolio. 2026-08-14 Company data provided by crunchbase Boost Your Interview Chances Improve Resume Match Score FREE ? Your Score - Top Applicants Must-Have Skills for This Role Web Application Development Large Language Models (LLMs) Cursor Codex Claude Code Optimize my Resume Get Referral Via linkedIn FREE 3× Higher Response via Email Outreach A Allie R. Talent Acquisition Specialist P Pierce M. AI Engineer Draft Message to Connect Apply Faster with Autofill Plugin FREE Apply With Autofill",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 33,
-      "machine_score": 70,
-      "machine_tier": "Consider",
-      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; new-grad: confirmed",
-      "company_priority": "",
-      "company": "A.T. Still University",
-      "role": "ATSU- AI Support Developer - Remote",
-      "category": "Software Engineering",
-      "location": "Remote - USA",
+      "company": "CoreVC",
+      "role": "Associate AI Engineer",
+      "category": "AI / Machine Learning",
+      "location": "Los Angeles, CA",
       "salary": "Not listed",
       "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says Entry-level",
+      "ng_confidence": "Likely",
+      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-30",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "posted_date": "2026-12-31",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
-      "url": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4719758",
-      "jd_excerpt": "ATSU PUBLIC - ATSU- AI Support Developer (Remote) In order to use this site, it is necessary to enable JavaScript. Here are the instructions how to enable JavaScript in your web browser . All Jobs > ATSU PUBLIC > ATSU- AI Support Developer (Remote) ATSU PUBLIC Apply ATSU- AI Support Developer (Remote) Remote Apply Description A.T. Still University (ATSU) is seeking an exempt AI Support Developer to support the University in a remote setting. The purpose of this position is to support application development, technical analysis, and system administration across artificial intelligence (AI) platforms and cloud infrastructure. Operating at the intersection of traditional programming, AI-assisted (\"vibe\") coding, and systems administration, this role assists in building, testing, and maintaining institutional software solutions while administering enterprise AI tools (such as Anthropic Claude and Google Gemini) and Google Cloud Platform (GCP) environments. Duties & Responsibilities Assist in designing, coding, testing, debugging, and maintaining custom applications and automated workflows using both traditional programming languages and AI-assisted (\"vibe\") coding tools. Administer, configure, and monitor enterprise AI platforms and coding assistants (including Google Gemini, Anthropic Claude, and agentic IDEs), managing user provisioning, access controls, API keys, and usage telemetry. Administer and support Google Cloud Platform (GCP) resources, including project environments, identity and access management (IAM) roles, cloud APIs, storage, and compute services. Build and maintain project scaffolding, context-injection files, prompt templates, and Model Context Protocol (MCP) tool connections to improve the accuracy and reliability of AI-generated code. Review, audit, and validate AI-synthesized code against institutional quality, security, and maintainability standards to prevent logic errors, regressions, and technical debt. Support the implementation and enforcement of institutional AI development guidelines, guardrails, and code review checklists under the direction of senior ITS staff. Collaborate with university users and members of the University ITS team to gather requirements, document business processes and standard operating procedures, and troubleshoot technical issues. Other duties as assigned. This position is responsible for supporting day-to-day application development, AI platform administration, and Google Cloud Platform (GCP) operations for custom, embedded and third party AI solutions at ATSU. This person also provides technical support and guidance to ITS staff and departmental users adopting approved AI tools and workflows. Requirements Education & Skills Four year college degree in Computer Science, Information Systems, or Related Field. Candidate must have knowledge: Foundational knowledge of traditional programming concepts, scripting, APIs, and software development lifecycle (SDLC) processes. Working knowledge of generative AI models and developer tools (such as Anthropic Claude and Google Gemini), prompt engineering, and AI-assisted (\"vibe\") coding workflows. Foundational knowledge of cloud platform administration, specifically Google Cloud Platform (GCP), including user/IAM permissions, billing/quota monitoring, and service configuration. Basic understanding of relational databases, SQL, version control (Git), and software testing/debugging methodologies. One to two years experience: Entry-level experience (academic, internship, or professional) writing, reading, and debugging code in at least one modern programming or scripting language (e.g., Python, JavaScript/TypeScript, Java, C#, or SQL). Practical experience using AI coding assistants and LLM platforms (such as Gemini or Claude) to prototype, refactor, and troubleshoot software. Exposure to cloud infrastructure administration (preferably Google Cloud Platform), SaaS user administration, or technical end-user support. Abilities: Ability to read, audit, test, and refine AI-generated code to verify functionality, readability, and security compliance. Skill in structuring context files, project scaffolding, prompt templates, and tool integrations (such as Model Context Protocol / MCP) to guide AI coding agents effectively. Foundational cloud and AI administration skills, including managing user access, API keys, service accounts, and system logs in Google Cloud Platform and AI vendor consoles. Analytical problem-solving skills to translate user requests into clear technical specifications and functional software prototypes. Strong written and verbal communication skills to author technical documentation and collaborate across technical and non-technical teams. ATSU offers a comprehensive benefits package including medical, dental, and vision coverages, among more. If eligible, employee-elected benefits would begin the first of the month following hire date. For more information, please visit: atsu.edu/employment/benefits . A.T. S",
+      "url": "https://app.dover.io/apply/job/b6389057-429e-4cd9-9288-9cc5f8a8db7e",
+      "jd_excerpt": "Dover You need to enable JavaScript to run this app. Dover This is the Dover web app, where hiring teams and recruiters sign in. Dover is a recruiting platform: a\n          free AI-powered applicant tracking system (ATS) and a marketplace of vetted fractional recruiters and experts. Dover website Pricing Free ATS Fractional recruiters Job board Dover MCP: run hiring from Claude, ChatGPT or Cursor Help center and API docs llms.txt",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 34,
+      "machine_rank": 31,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, PyTorch; role shape: entry-level ML role",
@@ -886,33 +813,33 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 35,
-      "machine_score": 66,
+      "machine_rank": 32,
+      "machine_score": 61,
       "machine_tier": "Consider",
-      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed",
+      "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python, Kubernetes; new-grad: confirmed",
       "company_priority": "",
-      "company": "DV Trading",
-      "role": "2027 Quantitative Trader Graduate (DV Equities) | New York, NY, USA",
-      "category": "Quantitative Finance",
-      "location": "New York, NY",
-      "salary": "$80,000–$100,000",
-      "salary_max_annual": "100000",
+      "company": "Jefferies",
+      "role": "2027 Technology Associate – New York, IB CRM & Analytics",
+      "category": "Other",
+      "location": "New York, NY, United States",
+      "salary": "$120K/yr - $120K/yr",
+      "salary_max_annual": 120000,
       "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says Currently pursuing a Bachelor",
+      "ng_evidence": "posting says New Grad",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-30",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://www.efinancialcareers.com/jobs-United_States-NY-New_York-2027_Quantitative_Trader_Graduate_DV_Equities.id24777924",
-      "jd_excerpt": "2027 Quantitative Trader Graduate (DV Equities) | New York, NY, USA Discover your dream Career Jobs News Community Companies Insights Sign in / Register For Recruiters 2027 Quantitative Trader Graduate (DV Equities) DV Trading New York, United States Apply now Save Posted 9 hours ago Permanent Competitive 2027 Quantitative Trader Graduate (DV Equities) DV Trading New York, United States Apply now Save 2027 Quantitative Trader Graduate (DV Equities) About Us : Founded 20 years ago and headquartered in Chicago, the DV Group of financial services firms has grown to more than 600 people operating throughout North America, Europe and Asia. Since spinning out of a large brokerage firm in 2016, DV Trading has rapidly scaled as an independent proprietary trading firm utilizing its own capital, trading strategies, and risk management methodologies to provide liquidity to worldwide financial markets and hedging opportunities to commodity producers and users. Now, DV group affiliates include two broker dealers, a cryptocurrency market making firm, and a bourgeoning investment adviser. Overview: As a Quantitative Trader Graduate, you will join our DV Equities desk and participate in the execution and risk management of systematic trading strategies across global equity markets, learning our proprietary methodologies and systems through hands-on experience. You will work closely with senior traders and quantitative researchers to develop, refine, and monitor data-driven trading models. This role is designed for graduates with a strong quantitative foundation, a genuine curiosity about markets, and a willingness to grow in a fast-paced environment. Responsibilities: Work closely with senior traders to learn proprietary methodologies and quantitative trading systems Participate in the execution and risk management of systematic trading strategies, including trade execution and risk layoffs Build, maintain, and improve quantitative trading models using historical market and orderbook data Analyze large datasets to identify patterns, inefficiencies, and new alpha opportunities for systematic strategies Enhance existing strategies and identify new opportunities through data-driven research Liaise between the trading desk, internal teams, and OTC relationships Monitor live trading performance and iterate on models based on real-time market feedback Additional responsibilities may be driven by the individual's interests and skills Requirements: Currently pursuing a Bachelor's, Master's, or PhD in a quantitative field (Mathematics, Statistics, Economics, Computer Science, Physics, Engineering, or related), with an expected graduation by Summer 2027 Strong proficiency in Python; experience with SQL, statistical modeling, or C++ is highly preferred Strong foundation in math, probability, and statistics Genuine interest in financial markets, algorithmic trading, and market microstructure Demonstrated ability to learn quickly and perform in a fast-paced, high-pressure environment Ability to maintain composure and communicate clearly under pressure Exceptional problem-solving ability and multitasking skills Prior internship experience in trading, quantitative research, or data analysis is a plus DV is not accepting unsolicited resumes from search firms. Only search firms with valid, written agreements with DV should submit resumes in response to DV's posted positions. All resumes submitted by search firms to DV via e-mail, the Internet, personal delivery, facsimile, or any other method without a valid written agreement shall be deemed the sole property of DV, and no fee will be paid in the event the candidate is hired by DV. DV is proud to be an equal opportunity employer and committed to creating an inclusive environment for all employees. The range below reflects the expected base salary for this position. It represents a good-faith estimate of the base pay we anticipate offering, with actual compensation determined by your experience, education, skills, and performance throughout the interview process. This role is also eligible for a discretionary bonus (at DV Trading's discretion) and DV Trading's benefits package, including the benefits listed above. Base Salary Range $80,000-$100,000 USD Job ID 4719106005 Apply now More jobs From DV Trading Back Office Developer DV Trading New York, United States 18 days ago Full time Competitive Quantitative Software Engineer (DV Commodities) DV Trading New York, United States 28 days ago Full time Competitive Trader DV Trading New York, United States 6 months ago Full time Competitive Graduate Software Engineer (DV Commodities) DV Trading New York, United States 3 months ago Full time Competitive Portfolio Manager DV Trading New York, United States 3 months ago Full time Competitive Quantitative Trading Intern - Summer 2027 (DV Equities) DV Trading New York, United States 4 months ago Full time USD 50.00 per hour Futures & Options Trading Analyst Intern - Summer 2027 DV Trading New York, Un",
+      "posted_date": "2026-12-31",
+      "source": "GitHub:jobright-ai/2026-Software-Engineer-New-Grad:README.md",
+      "official_source": false,
+      "url": "https://jobright.ai/jobs/info/6b23f93b4f423626a864b1a3",
+      "jd_excerpt": "2027 Technology Associate – New York, IB CRM & Analytics @ Jefferies | Jobright.ai SIGN IN JOIN NOW 2027 Technology Associate – New York, IB CRM & Analytics jobs in United States Overview Company Apply on Employer Site APPLY NOW Jefferies · 4 hours ago 2027 Technology Associate – New York, IB CRM & Analytics New York, NY Full-time Onsite New Grad $120K/yr - $120K/yr Graduate by Summer 2027 Jefferies is hiring a 2027 Technology Associate for its IB CRM & Analytics team. The role involves hands-on projects incorporating research, analysis, and recommendations, while contributing to technology solutions that support the firm’s business and clients. Banking Finance Financial Services Wealth Management H1B Sponsor Likely Responsibilities In addition to working on projects that incorporate research, analysis and recommendations, Associates are challenged to think creatively, offer their input, and add value to the team from day one We deploy and manage the technology that keeps Jefferies running and our colleagues connected We develop applications and tools to seamlessly serve Jefferies’ clients We enhance business outcomes with AI and machine learning tools that uncover actionable insights from millions of data points from around the world Qualification Data Structures and Algorithms Object-Oriented Programming Java Python Docker Kubernetes Kafka SQL PostgreSQL MongoDB REST API Design GraphQL Teamwork and Collaboration Required Candidates must demonstrate professionalism and relationship management skills together with strong technical, written and verbal communication skills The ability to work under pressure and tight deadlines, be adaptable and work both independently and as part of a team are essential traits of a successful candidate Candidates should have a strong academic background and be pursuing a Master's degree or equivalent program Candidates pursuing a master's degree in Computer Science, Engineering, Mathematics, or related technical field Expected graduation between December 2026 – June 2027 Strong foundation in data structures, algorithms, and object-oriented programming Experience with an Object-Oriented Language like JAVA Experience with scripting languages like Python Exposure to containerization (Docker, Kubernetes) Exposure to messaging systems like Kafka Experience with SQL or NoSQL databases (e.g., MySQL, PostgreSQL, MongoDB) Exposure to HTTP protocols and API design, including REST and GraphQL Analytical and problem-solving skills with the ability to break down complex issues and propose effective solutions Strong teamwork and collaboration skills to work effectively in cross-functional environments Ability to adapt and thrive in a fast-paced, dynamic environment with changing priorities Excellent communication skills, both written and verbal, for clear and concise technical discussions Preferred experience with Spring Boot is a plus Benefits For eligible full-time employees or part-time employees scheduled to work at least 30 hours or more per week: annual discretionary incentive and retention bonus For eligible full-time employees or part-time employees scheduled to work at least 30 hours or more per week: medical, dental & vision coverage For eligible full-time employees or part-time employees scheduled to work at least 30 hours or more per week: 401(k) For eligible full-time employees or part-time employees scheduled to work at least 30 hours or more per week: life, accident, and disability insurance For eligible full-time employees or part-time employees scheduled to work at least 30 hours or more per week: wellness programs For eligible full-time employees or part-time employees scheduled to work at least 30 hours or more per week: paid time off packages including planned time off (e.g., vacation), unplanned time off (e.g., sick leave), and paid holidays For full-time employees: paid parental leave Company Jefferies Glassdoor 3.9 Investment banking and capital markets firm. Founded in 1962 New York, New York, USA 5001-10000 employees http://www.jefferies.com H1B Sponsorship Jefferies has a track record of offering H1B sponsorships. Please note that this does not\n              guarantee sponsorship for this specific role. Below presents additional info for your\n              reference. ( Data Powered by US Department of Labor) Distribution of Different Job Fields Receiving Sponsorship 23 % Represents job field similar to this job Engineering and Development Management and Executive Accounting and Finance Customer Service and Support Legal and Compliance Sales Product Management Trends of Total Sponsorships *2026 ( 122 ) 2025 ( 138 ) 2024 ( 115 ) 2023 ( 80 ) 2022 ( 183 ) 2021 ( 169 ) 2020 ( 60 ) Funding Current Stage Late Stage Total Funding unknown 2012-11-12 Acquired Recent News TradingView Inovio Establishes $100 Million At-The-Market Offering With Jefferies 2026-12-31 Business – Latest Financial & Stock Market News | New York Post Jefferies CEO Richard Handler and his No. 2 score",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 36,
-      "machine_score": 62,
+      "machine_rank": 33,
+      "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
       "company_priority": "",
@@ -930,38 +857,38 @@
       "source": "Google Jobs via SerpAPI",
       "official_source": true,
       "url": "https://www.efinancialcareers.com/jobs-United_States-IL-Chicago-Junior_Quantitative_Researcher_PhD.id25045212",
-      "jd_excerpt": "Junior Quantitative Researcher (Ph.D.) | Chicago, IL, USA Discover your dream Career Jobs News Community Companies Insights Sign in / Register For Recruiters Junior Quantitative Researcher (Ph.D.) Old Mission Chicago, United States Apply now Save Posted 9 hours ago Permanent Competitive Junior Quantitative Researcher (Ph.D.) Old Mission Chicago, United States Apply now Save Junior Quantitative Researcher (Ph.D.) Old Mission is a global proprietary trading firm that leverages state-of-the-art technology and research to identify and execute profitable trading strategies across multiple asset classes around the world. Our offices in Chicago, New York, and London are all composed of naturally-curious individuals who thrive in a team environment and constantly strive for improvement. About the Position We are actively seeking a Junior Quantitative Researcher (Ph.D.) to join our Chicago office. In this role, you will collaborate directly with our options trading group, contributing to the enhancement of existing pricing models, and spearheading the development of cutting-edge models and tools. The primary focus will be on efficiently pricing volatility-based derivatives across diverse asset classes. As a key member of the team, you will actively participate in the options research idea generation process and may also take the lead in expanding the capabilities of the quant team to further enhance the options desk. Responsibilities Conceptualize and implement cutting-edge derivative pricing models for single-asset derivatives, as well as pricing models for widely traded equity volatility products such as variance swaps, volatility swaps, and VIX options. Evaluate existing options pricing models, scrutinizing aspects such as calibration accuracy and Greeks stability to identify any anomalies. Investigate and propose enhancements to address identified issues. Develop more resilient and stable alternative options pricing models, including exploring and suggesting new parameterizations for the volatility surface and designing improved filtering rules for market data quotes during calibration. Develop options specific research infrastructure and libraries in Python. Analyze market data and microstructure to identify patterns, facilitating the exploration of trading ideas. Actively participate in the idea generation process for options research, contributing insights and innovations. Collaborate closely with traders, engaging in the analysis of data and jointly developing new tools and ideas to identify patterns in the market. Required Skills Must have a Masters or Ph.D. in a quantitative discipline, encompassing fields such as computer science, engineering, physics, mathematics, statistics, or other hard sciences, with an anticipated graduation date of Summer 2027. Proficient in derivatives and volatility modeling, including the construction and calibration of forward curves and volatility surfaces. Possess extensive knowledge of equity and index derivative products, including variance derivatives, VIX, and other related instruments. Experience with dividend swaps and futures is considered advantageous. Must have programming skills in Python and C++ are a prerequisite Demonstrated exceptional written and verbal communication skills, with the ability to manage multiple tasks in a time-sensitive, collaborative, and fast-paced environment. A team-oriented problem solver with the capacity to thrive under pressure, exhibiting a genuine passion for the financial markets. Highly organized, detail-oriented, and adept at managing multiple work streams concurrently. Proven track record of trustworthiness and performance, consistently adhering to the highest ethical standards. Benefits and Perks Fully paid Medical, Dental, Vision, Disability, and Life Insurance Fully stocked kitchen; free breakfast and lunch every day on-site Tuition Reimbursement Program 401(k) with employer match Paid Vacation, Sick, and Parental leaves Commuter and Flexible Spending Programs Base Salary Range $175,000 - $250,000 - Salaries are based on numerous factors such as skills, experience, and education. Our compensation package also includes a discretionary bonus and a comprehensive benefits program for full-time employees. For more information, reach out to your recruiter. Old Mission is not accepting unsolicited resumes from any staffing/search firms. All resumes submitted by staffing/search firms to any employee at Old Mission via-email, the Internet or directly without a valid signed search agreement will be deemed the sole property of Old Mission, and no fee will be paid in the event the candidate is hired by Old Mission. Job ID IeGUyKfQeowS Apply now More jobs From Old Mission Quantitative Researcher (Ph.D.) - 2027 Graduate Program - (August Start) Old Mission Chicago, United States 21 days ago Full time Competitive Quantitative Researcher (Experienced - Ph.D.) Old Mission Chicago, United States 21 days ago Full time Competitive Quantitative Trad",
+      "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 37,
-      "machine_score": 58,
+      "machine_rank": 34,
+      "machine_score": 60,
       "machine_tier": "Consider",
-      "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python",
-      "company_priority": "Quant",
-      "company": "Hudson River Trading",
-      "role": "Algorithm Developer (Quant Researcher) – 2027 Grads",
-      "category": "Quantitative Finance",
-      "location": "New York, NY",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role",
+      "company_priority": "",
+      "company": "Modern Relay",
+      "role": "AI Engineer",
+      "category": "AI / Machine Learning",
+      "location": "USA +3",
       "salary": "Not listed",
       "salary_max_annual": "",
       "ng_confidence": "Uncertain",
-      "ng_evidence": "2027 reference found, but new-grad eligibility is not explicit",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
       "sponsorship": "Unknown",
       "phd_required": "No",
-      "posted_date": "2026-12-30",
-      "source": "Google Jobs via SerpAPI",
-      "official_source": true,
-      "url": "https://www.tradermath.org/firms/hudson-river-trading/jobs/algorithm-developer-quant-researcher-2027-grads-in-new-york-5008da",
-      "jd_excerpt": "Algorithm Developer (Quant Researcher) – 2027 Grads at Hudson River Trading - Tradermath 3 2 1 Dashboard Practice Firms Role tracks Library Questions Courses Articles Market Games Trainers Coding New Explore Firms Jobs Salaries Community Dark mode Log in Sign up Sign up Hudson River Trading · Algorithm Developer (Quant Researcher) – 2027 Grads Apply Apply on company site ← Jobs Hudson River Trading Algorithm Developer (Quant Researcher) – 2027 Grads Apply on company site Hudson River Trading (HRT) is seeking exceptional quantitative thinkers to join our Algorithm Development teams in New York, London, and Singapore. Algorithm Developers at HRT are responsible for building and maintaining the models that drive our trading. A typical day involves applying rigorous statistical analysis to vast quantities of market and financial data to produce predictive trading models. In this role, you will work alongside fellow Algorithm Developers and Software Engineers to research, develop, and test novel order execution and model training methods to increase trading efficiency. This will involve running models live on our high-performance trading infrastructure and analyzing daily performance to maintain ongoing profitability. Ideal candidates are strong researchers eager to learn new skills, who can work both independently and collaboratively to solve problems efficiently. Qualifications You are a full-time undergraduate or masters student in a quantitative discipline (math, physics, computer science, statistics, or a related program) who is eligible for full-time roles in 2027 Experience programming in Python and/or C++ Experience with statistical analysis, numerical programming, or machine learning in Python, Pandas/Numpy, R, and/or MATLAB A passion for applying quantitative models and technology toward solving real-world problems Brilliant analytical and problem-solving skills Ability to work creatively and independently on long-term technical problems The estimated base salary for this position is 300,000 USD per year. The base pay offered may vary depending on multiple individualized factors, including location, job-related knowledge, skills, and experience. This role will also be eligible for discretionary performance-based bonuses and a competitive benefits package. Culture Hudson River Trading (HRT) brings a scientific approach to trading financial products. We have built one of the world's most sophisticated computing environments for research and development. Our researchers are at the forefront of innovation in the world of algorithmic trading. At HRT we welcome a variety of expertise: mathematics and computer science, physics and engineering, media and tech. We’re a community of self-starters who are motivated by the excitement of being at the cutting edge of automation in every part of our organization—from trading, to business operations, to recruiting and beyond. We value openness and transparency, and celebrate great ideas from HRT veterans and new hires alike. At HRT we’re friends and colleagues – whether we are sharing a meal, playing the latest board game, or writing elegant code. We embrace a culture of togetherness that extends far beyond the walls of our office. Feel like you belong at HRT? Our goal is to find the best people and bring them together to do great work in a place where everyone is valued. HRT is proud of our diverse staff; we have offices all over the globe and benefit from our varied and unique perspectives. HRT is an equal opportunity employer; so whoever you are we’d love to get to know you. Please be advised: Use of AI tools during interviews or assessments is strictly prohibited, unless otherwise instructed or agreed upon. We employ various methods to evaluate the authenticity of candidate responses. If we determine that AI assistance was used during any stage of the hiring process, we reserve the right to immediately disqualify your candidacy or rescind any job offers extended. Location New York , United States Work mode On-site Type Full time Level Graduate Role Developer Listed 5 months ago Last checked 20 hours ago, on the company's job list Practice Hudson River Trading interview practice Assessments, interview questions and prep resources for Hudson River Trading. Company Hudson River Trading 1,013 employees HRT looks like a high-frequency firm and then breaks the stereotype: it holds roughly a quarter of its trading capital overnight and averages around five-minute holds, closer to a multi-horizon statistical trader than a millisecond market maker. Founded in 2002 by Harvard and MIT mathematicians and computer scientists recruited away from Silicon Valley, it built its algorithms in-house and treats research and engineering as one team. From US equities it grew into a principal liquidity provider across global markets, ranking among the top dealers in US Treasuries and running European Systematic Internalisers and a single-dealer platform. Its 2018 acquisition of Sun Tradi",
+      "posted_date": "2026-12-31",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://app.dover.io/apply/job/b4b3a557-0d31-4b64-9696-0ac7be037382",
+      "jd_excerpt": "Dover You need to enable JavaScript to run this app. Dover This is the Dover web app, where hiring teams and recruiters sign in. Dover is a recruiting platform: a\n          free AI-powered applicant tracking system (ATS) and a marketplace of vetted fractional recruiters and experts. Dover website Pricing Free ATS Fractional recruiters Job board Dover MCP: run hiring from Claude, ChatGPT or Cursor Help center and API docs llms.txt",
       "application_match": "None",
       "application_note": "",
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 38,
+      "machine_rank": 35,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; new-grad: confirmed",
@@ -986,7 +913,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 39,
+      "machine_rank": 36,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; role shape: entry-level ML role",
@@ -1011,7 +938,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 40,
+      "machine_rank": 37,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: GPU communication / performance, systems scheduling / planning; skills: C++, Python, CUDA, PyTorch; new-grad: confirmed; PhD requirement penalty",
@@ -1036,7 +963,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 41,
+      "machine_rank": 38,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed",
@@ -1061,7 +988,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 42,
+      "machine_rank": 39,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; new-grad: confirmed; $200k+ stated ceiling",
@@ -1086,7 +1013,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 43,
+      "machine_rank": 40,
+      "machine_score": 65,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
+      "category": "Software Engineering",
+      "location": "New York City, NY",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Early Career",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-10",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10624863/apply",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 41,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Linux, Networking, PyTorch; new-grad: confirmed",
@@ -1111,7 +1063,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 44,
+      "machine_rank": 42,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -1136,7 +1088,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 45,
+      "machine_rank": 43,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1161,7 +1113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 46,
+      "machine_rank": 44,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python, Networking; new-grad: confirmed; $200k+ stated ceiling",
@@ -1186,7 +1138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 47,
+      "machine_rank": 45,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -1211,7 +1163,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 48,
+      "machine_rank": 46,
       "machine_score": 62,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: likely",
@@ -1236,7 +1188,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 49,
+      "machine_rank": 47,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1261,7 +1213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 50,
+      "machine_rank": 48,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -1286,7 +1238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 51,
+      "machine_rank": 49,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1311,7 +1263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 52,
+      "machine_rank": 50,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1336,7 +1288,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 53,
+      "machine_rank": 51,
       "machine_score": 61,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1361,32 +1313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 54,
-      "machine_score": 60,
-      "machine_tier": "Consider",
-      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python; role shape: early-career SWE; new-grad: confirmed",
-      "company_priority": "Tier B",
-      "company": "Amazon",
-      "role": "Forward Deployed Engineer - AWS SDE Early Career - US 2027",
-      "category": "Software Engineering",
-      "location": "New York City, NY",
-      "salary": "Not listed",
-      "salary_max_annual": "",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "title says Early Career",
-      "sponsorship": "Unknown",
-      "phd_required": "No",
-      "posted_date": "2026-12-10",
-      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
-      "official_source": false,
-      "url": "https://www.amazon.jobs/jobs/10624863/apply",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 55,
+      "machine_rank": 52,
       "machine_score": 60,
       "machine_tier": "Consider",
       "machine_reason": "Tier A watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -1411,7 +1338,32 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 56,
+      "machine_rank": 53,
+      "machine_score": 59,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
+      "company_priority": "Tier B",
+      "company": "Amazon",
+      "role": "Software Engineer I - Product Engineering - Discovery & Recommendations",
+      "category": "Software Engineering",
+      "location": "San Francisco, CA",
+      "salary": "Not listed",
+      "salary_max_annual": "186000",
+      "ng_confidence": "Confirmed",
+      "ng_evidence": "title says Software Engineer I",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-12-19",
+      "source": "GitHub:speedyapply/2027-SWE-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.amazon.jobs/jobs/10633738/apply",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 54,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: Python, Distributed Systems; role shape: early-career SWE; new-grad: confirmed",
@@ -1436,7 +1388,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 57,
+      "machine_rank": 55,
       "machine_score": 59,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role",
@@ -1461,7 +1413,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 58,
+      "machine_rank": 56,
       "machine_score": 58,
       "machine_tier": "Consider",
       "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
@@ -1486,7 +1438,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 59,
+      "machine_rank": 57,
       "machine_score": 73,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, PyTorch; role shape: entry-level ML role; new-grad: confirmed",
@@ -1511,7 +1463,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 60,
+      "machine_rank": 58,
       "machine_score": 72,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Tier A watchlist; best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: early-career SWE; new-grad: confirmed; PhD requirement penalty; $200k+ stated ceiling",
@@ -1536,7 +1488,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 61,
+      "machine_rank": 59,
       "machine_score": 71,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role; new-grad: confirmed",
@@ -1561,7 +1513,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 62,
+      "machine_rank": 60,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Compilers; role shape: early-career SWE; new-grad: confirmed",
@@ -1586,7 +1538,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 63,
+      "machine_rank": 61,
       "machine_score": 68,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -1611,7 +1563,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 64,
+      "machine_rank": 62,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1636,7 +1588,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 65,
+      "machine_rank": 63,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1661,7 +1613,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 66,
+      "machine_rank": 64,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: ML Systems / LLM Infrastructure; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1686,7 +1638,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 67,
+      "machine_rank": 65,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Linux, Distributed Systems; new-grad: confirmed",
@@ -1711,7 +1663,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 68,
+      "machine_rank": 66,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1736,7 +1688,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 69,
+      "machine_rank": 67,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux; role shape: early-career SWE; new-grad: confirmed",
@@ -1761,7 +1713,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 70,
+      "machine_rank": 68,
       "machine_score": 67,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: C++, Python",
@@ -1786,7 +1738,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 71,
+      "machine_rank": 69,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1811,7 +1763,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 72,
+      "machine_rank": 70,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role, early-career SWE; new-grad: confirmed",
@@ -1836,32 +1788,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 73,
-      "machine_score": 66,
-      "machine_tier": "Consider",
-      "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; skills: C++, Python; new-grad: confirmed; $200k+ stated ceiling",
-      "company_priority": "Quant",
-      "company": "Susquehanna International Group",
-      "role": "Quantitative Systematic Trader – Master's: 2027",
-      "category": "Quantitative Finance",
-      "location": "New York, NY, United States",
-      "salary": "$300K/yr - $300K/yr",
-      "salary_max_annual": "300000",
-      "ng_confidence": "Confirmed",
-      "ng_evidence": "posting says New Grad",
-      "sponsorship": "Yes",
-      "phd_required": "No",
-      "posted_date": "2026-07-20",
-      "source": "GitHub:jobright-ai/2026-Data-Analysis-New-Grad:README.md",
-      "official_source": false,
-      "url": "https://jobright.ai/jobs/info/6a42c1296c326942b4e8409f",
-      "jd_excerpt": "",
-      "application_match": "None",
-      "application_note": "",
-      "review_status": "Needs semantic review"
-    },
-    {
-      "machine_rank": 74,
+      "machine_rank": 71,
       "machine_score": 66,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; resume overlap: profiling / performance modeling; role shape: systems/performance role; new-grad: likely",
@@ -1886,7 +1813,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 75,
+      "machine_rank": 72,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python, PyTorch; role shape: early-career SWE; new-grad: confirmed",
@@ -1911,7 +1838,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 76,
+      "machine_rank": 73,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; role shape: entry-level ML role; new-grad: confirmed",
@@ -1936,7 +1863,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 77,
+      "machine_rank": 74,
       "machine_score": 65,
       "machine_tier": "Consider",
       "machine_reason": "best track: Performance / Runtime; role shape: systems/performance role, entry-level ML role",
@@ -1961,7 +1888,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 78,
+      "machine_rank": 75,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -1986,7 +1913,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 79,
+      "machine_rank": 76,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; best track: Performance / Runtime; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -2011,7 +1938,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 80,
+      "machine_rank": 77,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; role shape: systems/performance role, early-career SWE; new-grad: confirmed",
@@ -2036,7 +1963,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 81,
+      "machine_rank": 78,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: Python, Kubernetes; role shape: early-career SWE; new-grad: confirmed",
@@ -2061,7 +1988,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 82,
+      "machine_rank": 79,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "⚠ Possible prior application at this company; verify the applicant portal before applying.; Quant watchlist; best track: Performance / Runtime; skills: Python, Linux, Compilers; role shape: early-career SWE; new-grad: confirmed; $200k+ stated ceiling",
@@ -2086,7 +2013,7 @@
       "review_status": "Needs semantic review + application check"
     },
     {
-      "machine_rank": 83,
+      "machine_rank": 80,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Distributed Systems, Networking; new-grad: confirmed",
@@ -2111,7 +2038,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 84,
+      "machine_rank": 81,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; skills: C++, Python, Linux, Networking; new-grad: confirmed",
@@ -2136,7 +2063,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 85,
+      "machine_rank": 82,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: C++, Python, Linux; role shape: entry-level ML role",
@@ -2161,7 +2088,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 86,
+      "machine_rank": 83,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; skills: Python; role shape: entry-level ML role",
@@ -2186,7 +2113,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 87,
+      "machine_rank": 84,
       "machine_score": 64,
       "machine_tier": "Consider",
       "machine_reason": "best track: Distributed / Systems; skills: C++, Python, Distributed Systems, Networking; role shape: systems/performance role; PhD requirement penalty; $200k+ stated ceiling",
@@ -2211,7 +2138,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 88,
+      "machine_rank": 85,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Applied LLM / Agents; skills: Python; role shape: entry-level ML role; downrank: generic CRUD/backend; new-grad: confirmed; $200k+ stated ceiling",
@@ -2236,7 +2163,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 89,
+      "machine_rank": 86,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2261,7 +2188,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 90,
+      "machine_rank": 87,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "Tier B watchlist; best track: Distributed / Systems; skills: Linux, Distributed Systems, Networking; new-grad: confirmed",
@@ -2286,7 +2213,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 91,
+      "machine_rank": 88,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2311,7 +2238,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 92,
+      "machine_rank": 89,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2336,7 +2263,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 93,
+      "machine_rank": 90,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "resume overlap: systems scheduling / planning; skills: Python; role shape: early-career SWE; new-grad: confirmed",
@@ -2361,7 +2288,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 94,
+      "machine_rank": 91,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; new-grad: confirmed",
@@ -2386,7 +2313,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 95,
+      "machine_rank": 92,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2411,7 +2338,7 @@
       "review_status": "Needs semantic review"
     },
     {
-      "machine_rank": 96,
+      "machine_rank": 93,
       "machine_score": 63,
       "machine_tier": "Consider",
       "machine_reason": "best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; role shape: early-career SWE; new-grad: confirmed",
@@ -2430,6 +2357,81 @@
       "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
       "official_source": false,
       "url": "https://apply.workable.com/trexquant/j/974C6CE712",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 94,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "Quant watchlist; best track: Quant / Performance SWE; resume overlap: systems scheduling / planning; skills: Python; new-grad: likely; $200k+ stated ceiling",
+      "company_priority": "Quant",
+      "company": "Hudson River Trading",
+      "role": "Junior Treasury Quant Researcher",
+      "category": "Quantitative Finance",
+      "location": "New York City, NY",
+      "salary": "$412k/yr",
+      "salary_max_annual": "412000",
+      "ng_confidence": "Likely",
+      "ng_evidence": "entry-level title plus new-grad source and 2027-cycle evidence",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-07-20",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://www.hudsonrivertrading.com/careers/job?gh_jid=7364943",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 95,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "best track: Applied LLM / Agents; resume overlap: production LLM agents / tools; role shape: entry-level ML role",
+      "company_priority": "",
+      "company": "Weekday",
+      "role": "Machine Learning Engineer - Model Evaluation & Experimentation",
+      "category": "AI / Machine Learning",
+      "location": "USA",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-08-05",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://apply.workable.com/weekday-1/j/BF32A485B8",
+      "jd_excerpt": "",
+      "application_match": "None",
+      "application_note": "",
+      "review_status": "Needs semantic review"
+    },
+    {
+      "machine_rank": 96,
+      "machine_score": 63,
+      "machine_tier": "Consider",
+      "machine_reason": "Tier A watchlist; best track: ML Systems / LLM Infrastructure; resume overlap: LLM inference / serving; role shape: entry-level ML role",
+      "company_priority": "Tier A",
+      "company": "Baseten",
+      "role": "Applied AI Inference Engineer",
+      "category": "Other",
+      "location": "Remote - San Francisco, CA +1",
+      "salary": "Not listed",
+      "salary_max_annual": "",
+      "ng_confidence": "Uncertain",
+      "ng_evidence": "third-party new-grad-list presence only; employer eligibility not verified",
+      "sponsorship": "Unknown",
+      "phd_required": "No",
+      "posted_date": "2026-07-31",
+      "source": "GitHub:speedyapply/2027-AI-College-Jobs:NEW_GRAD_USA.md",
+      "official_source": false,
+      "url": "https://jobs.ashbyhq.com/baseten/90e9ff4e-1225-4b1b-b0b4-2362e36d9cfa",
       "jd_excerpt": "",
       "application_match": "None",
       "application_note": "",
