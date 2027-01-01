@@ -1,6 +1,6 @@
 # China High-Value New-Grad & Early-Career Jobs
 
-> Last automated update: **2027-01-01** · Open roles: **201**
+> Last automated update: **2027-01-01** · Open roles: **202**
 
 This list is kept separate from the North America list: U.S. sponsorship and the $100k hard floor do not apply to China roles. Most official China boards do not publish compensation, so missing salary is never treated as low salary.
 
@@ -15,6 +15,7 @@ Pure hardware, non-technical, and internship-only roles are filtered. Official s
 | 2026-12-23 | **StepFun (阶跃星辰)** | [影像快稳省优化工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/91d501f1-0ddd-4946-ad3a-12149352f60a) | Software Engineering | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-12-21 | **StepFun (阶跃星辰)** | [影像亮度系统算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/2a916feb-dc30-4214-84ef-618262442f87) | AI / ML | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-12-21 | **StepFun (阶跃星辰)** | [影像算法工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/7fabcff9-a932-4c77-ada5-ee7fcb20034d) | AI / ML | 上海市 · 徐汇区 / 广东 · 南山区 | 全职 | Review eligibility |
+| 2026-12-20 | **StepFun (阶跃星辰)** | [认证工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/dfaea35f-8338-4d24-b3dd-92e8ebf66131) | Software Engineering | 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-12-17 | **StepFun (阶跃星辰)** | [终端安全治理工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/4553b5a1-e598-4b1c-b2e8-3cb22c4a9aa8) | Software Engineering | 广东 · 南山区 / 上海市 · 徐汇区 | 全职 | Review eligibility |
 | 2026-12-11 | **StepFun (阶跃星辰)** | [机器人控制端工程师](https://app.mokahr.com/social-recruitment/step/94904#/job/81575a3d-78d7-481b-a282-f94ef0415e21) | AI / ML | 广东 · 南山区 | 全职 | Review eligibility |
 | 2026-12-09 | **DeepSeek / High-Flyer** | [具身研发工程师](https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/3326d910-19ce-4e6d-841c-97f478587c1e) | Software Engineering | 北京市 · 海淀区 | Full-time | Review eligibility |
