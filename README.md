@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2026-12-31** · Open roles: **4621**
+> Last automated update: **2027-01-01** · Open roles: **4618**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -22,15 +22,15 @@ The README is intentionally company-diverse: at most two active roles per compan
 | **AI Infra / Systems** | 30 |
 | **Quant / HFT** | 140 |
 | **Other high-value tech** | 51 |
-| **ByteDance / TikTok** (separate) | 543 |
-| Other companies | 3482 |
+| **ByteDance / TikTok** (separate) | 534 |
+| Other companies | 3488 |
 
 ### Big Tech & Frontier AI
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
+| 2027-01-01 | **Amazon** | [Software Development Engineer, Amazon Leo, Early Career - 2027 (US)](https://jobright.ai/jobs/info/6aecc6b63a3fa7f03ea89079) | Not listed | Redmond, WA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-31 | **Amazon** | [Cloud Hardware Engineer, AWS - Early Career (2027)](https://jobright.ai/jobs/info/6b369a8f6887318a209d0ae9) | Not listed | Austin, TX, United States | ❔ | ✅ Confirmed | — |
-| 2026-12-31 | **Amazon** | [Applied Scientist II— Robotics & Autonomous Lab - WW Sustainability](https://www.amazon.jobs/jobs/10639720/apply) | Not listed | Seattle, WA | ❔ | ❔ Review | — |
 | 2026-12-30 | **Meta** | [Data Scientist, Analytics](https://www.metacareers.com/profile/job_details/29552755241001704) | Not listed | New York, New York, United States | ❔ | ❔ Review | — |
 | 2026-12-30 | **Meta** | [Data Scientist - Analytics](https://www.metacareers.com/jobs/29552755241001704) | Not listed | New York City, NY | ❔ | ❔ Review | — |
 | 2026-12-29 | **NVIDIA** | [AI Research Scientist - New College Grad 2027](https://nvidia.wd5.myworkdayjobs.com/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Research-Scientist---New-College-Grad-2027_JR2032405) | Not listed | US, CA, Santa Clara | ❔ | ✅ Confirmed | — |
@@ -125,30 +125,30 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 ## ByteDance / TikTok
 
-<details><summary><b>543 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>534 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
 | 2026-12-28 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation)- 2027 Start (PhD)](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-0mv33kkgvc9rpfx0) | Not listed | Seattle, WA (+11 others) | ❔ | ❔ Review | PhD only |
 | 2026-12-27 | **ByteDance** | [Research Scientist Graduate (Intelligent Creation) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b30e4bf2b2cc6cccfe76f0b) | $162K/yr - $317K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
-| 2026-12-27 | **ByteDance** | [Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD)](https://joinbytedance.com/search/7675472998912051461) | $153900 - $300960 annually | Seattle, Washington | ❔ | ◐ Likely | PhD only |
-| 2026-12-26 | **ByteDance** | [System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start](https://joinbytedance.com/search/7668461589331642677) | $128000 - $256000 annually | San Jose, California | ❔ | ◐ Likely | — |
 | 2026-12-25 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-search-4mdqeex0p6wm5ouw) | Not listed | Seattle, WA (+10 others) | ❔ | ❔ Review | — |
-| 2026-12-24 | **ByteDance** | [GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD)](https://joinbytedance.com/search/7668473918173284661) | $162000 - $316800 annually | San Jose, California | ❔ | ◐ Likely | PhD only |
-| 2026-12-24 | **ByteDance** | [AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD)](https://joinbytedance.com/search/7668862426676775173) | $162000 - $316800 annually | San Jose, California | ❔ | ◐ Likely | PhD only |
 | 2026-12-23 | **TikTok** | [Research Scientist - Data and State Acceleration - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a440d9ab156014e414bb45e) | $162K/yr - $388K/yr | San Jose | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-23 | **TikTok** | [Machine Learning Engineer Graduate (Commercial AI-CRM and Transaction) - 2027 Start](https://jobright.ai/jobs/info/6a714fce02d93145bf88ef3b) | $128K/yr - $256K/yr | San Jose | ❔ | ◐ Likely | — |
 | 2026-12-22 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Recommendation Mall) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7bdb65ecfd29770753b09e) | $154K/yr - $301K/yr | Seattle | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-20 | **TikTok** | [Self-Built Engineer Graduate (CDN Platform) - 2027 Start](https://jobright.ai/jobs/info/6a83c45e9b859b2277670aa4) | $122K/yr - $243K/yr | Seattle | ❔ | ✅ Confirmed | — |
 | 2026-12-20 | **TikTok** | [Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) | $128K/yr - $317K/yr | San Jose | ❔ | ✅ Confirmed | — |
+| 2026-12-20 | **TikTok** | [AI Product Designer Graduate (TikTok-Design) - 2027 Start](https://jobright.ai/jobs/info/6a9db12268f82b4036738279) | $76K/yr - $151K/yr | San Jose | ❔ | ✅ Confirmed | — |
+| 2026-12-20 | **TikTok** | [Research Engineer Graduate (Privacy Innovation Lab) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b27e5768adab3bec5610c89) | $162K/yr - $388K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
+| 2026-12-19 | **ByteDance** | [Backend Inference Runtime Engineer New Grad - AML Inference](https://joinbytedance.com/search/7669789046777940229) | $128000 - $256000 annually | San Jose, CA / San Jose, California | ❔ | ✅ Confirmed | — |
+| 2026-12-19 | **ByteDance** | [New Grad 2027: Research Scientist (ML Recommendation Systems)](https://joinbytedance.com/search/7670850283815160069) | $128000 - $256000 annually | San Jose, CA | ❔ | ✅ Confirmed | — |
 
-_Showing 12 of 543 active roles. Use the Job Radar for all roles._
+_Showing 12 of 534 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4621 active roles**. Featured groups account for **596** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4618 active roles**. Featured groups account for **596** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
