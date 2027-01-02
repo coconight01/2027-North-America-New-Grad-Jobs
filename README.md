@@ -4,7 +4,7 @@
 
 > 🇨🇳 [China high-value new-grad and early-career roles](CHINA.md)
 
-> Last automated update: **2027-01-01** · Open roles: **4665**
+> Last automated update: **2027-01-02** · Open roles: **4655**
 
 Default order is newest ATS posting date (or first-discovery date) first. Within the same date: confirmed/likely new-grad roles first, then non-PhD roles, then better-known compensation; personalized fit is only a later tie-breaker.
 
@@ -19,11 +19,11 @@ The README is intentionally company-diverse: at most two active roles per compan
 | Group | Active roles |
 |---|---:|
 | **Big Tech & Frontier AI** | 377 |
-| **AI Infra / Systems** | 30 |
+| **AI Infra / Systems** | 29 |
 | **Quant / HFT** | 140 |
 | **Other high-value tech** | 51 |
-| **ByteDance / TikTok** (separate) | 550 |
-| Other companies | 3517 |
+| **ByteDance / TikTok** (separate) | 537 |
+| Other companies | 3521 |
 
 ### Big Tech & Frontier AI
 
@@ -54,7 +54,6 @@ The README is intentionally company-diverse: at most two active roles per compan
 |---|---|---|---|---|---|---|---|
 | 2026-12-30 | **Together AI** | [Software Engineer, New Grad (2027)](https://jobright.ai/jobs/info/6b3419c78c97ce6de297824f) | Not listed | San Francisco, CA, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-25 | **Databricks** | [AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027)](https://mlq.ai/jobs/databricks/ai-fde-forward-deployed-engineer-mastersphd-new-grad-2027-37609) | Not listed | United States | ❔ | ✅ Confirmed | PhD only |
-| 2026-12-25 | **Baseten** | [Head of Employee Experience & Programs](https://jobs.ashbyhq.com/baseten/e84d10d4-239e-4024-9ef3-e9a38c452c75) | Not listed | San Francisco | ❔ | ❔ Review | — |
 | 2026-12-23 | **Databricks** | [AI FDE - Forward Deployed Engineer - Master’s/PhD New Grad - 2027](https://databricks.com/company/careers/open-positions/job?gh_jid=8975456002) | $226k/yr | New York City, NY +1 | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-19 | **CoreWeave** | [Associate AI Operations Engineer](https://coreweave.com/careers/job?4736351006=&board=coreweave&gh_jid=4736351006) | Not listed | Sunnyvale, CA | ❔ | ◐ Likely | — |
 | 2026-12-18 | **Etched** | [Accelerator Software Engineer - Diagnostics and Debug](https://jobs.ashbyhq.com/Etched/b03b607d-88ef-4871-8496-98cfee9cef4b) | Not listed | San Jose, CA | ❔ | ❔ Review | — |
@@ -70,6 +69,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-08-20 | **Crusoe** | [Software Engineer I - Network](https://jobs.ashbyhq.com/crusoe/9a5223c4-9eb7-4fdb-b97c-f43525df35ed) | Not listed | San Francisco, CA +1 | ❔ | ✅ Confirmed | — |
 | 2026-08-07 | **Crusoe** | [Software Engineer I - DCIE](https://jobs.ashbyhq.com/crusoe/8184c413-a95a-49d7-bb75-ff3162ca198f) | Not listed | San Francisco, CA | ❔ | ✅ Confirmed | — |
 | 2026-07-31 | **Baseten** | [Applied AI Inference Engineer](https://jobs.ashbyhq.com/baseten/90e9ff4e-1225-4b1b-b0b4-2362e36d9cfa) | Not listed | Remote - San Francisco, CA +1 | ❔ | ❔ Review | — |
+| 2026-07-31 | **Baseten** | [AI Solutions Engineer](https://jobs.ashbyhq.com/baseten/508b792d-57a0-467e-9a89-76fe72e84433) | Not listed | Remote - San Francisco, CA +1 | ❔ | ❔ Review | — |
 | 2026-07-20 | **Snowflake** | [AI Research Scientist - New Grad - Agents & Reinforcement Learning](https://jobs.ashbyhq.com/snowflake/1bad12df-f443-426f-9d09-e96fc780d698) | Not listed | Bellevue, WA | ❔ | ✅ Confirmed | — |
 
 ### Quant / HFT
@@ -81,7 +81,7 @@ The README is intentionally company-diverse: at most two active roles per compan
 | 2026-12-27 | **Five Rings** | [Campus Full Time 2027 - Quantitative Trader](https://jobright.ai/jobs/info/6a5677d710c4d945d8649c14) | $300K/yr - $300K/yr | New York, NY, United States | ❔ | ✅ Confirmed | — |
 | 2026-12-22 | **Jane Street** | [Bridge](https://www.janestreet.com/join-jane-street/programs-and-events/bridge) | Not listed | London, New York | ❔ | ❔ Review | — |
 | 2026-12-17 | **Optiver** | [Expressions of Interest - Graduate Quantitative Researcher 2027](https://www.jobleads.com/us/job/expressions-of-interest-graduate-quantitative-researcher-2027--indiana--e38e8d127838e6094908a4e671f413902) | Not listed | United States | ❔ | ✅ Confirmed | — |
-| 2026-12-17 | **Optiver** | [Graduate Quantitative Researcher, PhD (2027 Start)](https://talents.vaia.com/companies/optiver/graduate-quantitative-researcher-phd-2027-start-175306872) | $200,000–$200,000 | Chicago, IL (+2 others) | ❔ | ✅ Confirmed | PhD only |
+| 2026-12-17 | **Optiver** | [Graduate Quantitative Researcher, PhD (2027 Start)](https://talents.vaia.com/companies/optiver/graduate-quantitative-researcher-phd-2027-start-175306872) | $200,000–$200,000 | Chicago, IL (+2 others) | ✅ | ✅ Confirmed | PhD only |
 | 2026-12-15 | **DRW** | [Discover DRW Trading](https://www.drw.com/work-at-drw/listings/discover-drw-trading-3671773) | Not listed | Chicago | ❔ | ❔ Review | — |
 | 2026-12-15 | **DRW** | [Discover DRW Technology](https://www.drw.com/work-at-drw/listings/discover-drw-technology-3671774) | Not listed | Chicago | ❔ | ❔ Review | — |
 | 2026-12-12 | **Hudson River Trading** | [Explore HRT](https://www.hudsonrivertrading.com/careers/job?gh_jid=8447676) | Not listed | London, New York +1 | ❔ | ❔ Review | — |
@@ -125,30 +125,30 @@ The README is intentionally company-diverse: at most two active roles per compan
 
 ## ByteDance / TikTok
 
-<details><summary><b>550 active roles</b> — collapsed so one company does not dominate the README</summary>
+<details><summary><b>537 active roles</b> — collapsed so one company does not dominate the README</summary>
 
 | Posted | Company | Role | Salary | Location | Visa | New grad? | PhD |
 |---|---|---|---|---|---|---|---|
+| 2027-01-02 | **ByteDance** | [Network Engineer Graduate (Physical Network Infra) - 2027 Start](https://joinbytedance.com/search/7670285027366291717) | $128000 - $256000 annually | San Jose, California | ❔ | ◐ Likely | — |
 | 2027-01-01 | **TikTok** | [AI Software Engineer Graduate (TikTok-PGC-OGC&Creator Strategy) - 2027 Start - Graduate (TikTok PGC) - 2027 Start](https://talents.vaia.com/companies/tiktok/ai-software-engineer-graduate-tiktok-pgc-ogccreator-strategy-2027-start-graduate-tiktok-pgc-2027-start-228831421) | Not listed | United States | ❔ | ❔ Review | — |
 | 2027-01-01 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Recommendation Mall) - 2027 Start (PhD)](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-mall-u1xphiij10vn8c9e) | Not listed | Seattle, WA (+11 others) | ❔ | ❔ Review | PhD only |
 | 2026-12-28 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Recommendation Foundation)- 2027 Start (PhD)](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-0mv33kkgvc9rpfx0) | Not listed | Seattle, WA (+11 others) | ❔ | ❔ Review | PhD only |
 | 2026-12-27 | **ByteDance** | [Research Scientist Graduate (Intelligent Creation) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6b30e4bf2b2cc6cccfe76f0b) | $162K/yr - $317K/yr | San Jose, CA, United States | ❔ | ✅ Confirmed | PhD only |
-| 2026-12-27 | **ByteDance** | [Machine Learning Engineer Graduate (E-Commerce Risk Control)- 2027 Start (PhD)](https://joinbytedance.com/search/7675472998912051461) | $153900 - $300960 annually | Seattle, Washington | ❔ | ◐ Likely | PhD only |
-| 2026-12-26 | **ByteDance** | [System Engineer Graduate (Operating System-System Technologies and Engineering) - 2027 Start](https://joinbytedance.com/search/7668461589331642677) | $128000 - $256000 annually | San Jose, California | ❔ | ◐ Likely | — |
 | 2026-12-25 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Recommendation/Search Alliance) - 2027 Start](https://hiringcafe.com/job/machine-learning-engineer-graduate-e-commerce-recommendation-search-4mdqeex0p6wm5ouw) | Not listed | Seattle, WA (+10 others) | ❔ | ❔ Review | — |
-| 2026-12-24 | **ByteDance** | [GPU Application Platform Engineer Graduate (Server Research and Development) - 2027 Start (PhD)](https://joinbytedance.com/search/7668473918173284661) | $162000 - $316800 annually | San Jose, California | ❔ | ◐ Likely | PhD only |
-| 2026-12-24 | **ByteDance** | [AI/LLM Network Software Development Engineer Graduate (High Speed Network) - 2027 Start (PhD)](https://joinbytedance.com/search/7668862426676775173) | $162000 - $316800 annually | San Jose, California | ❔ | ◐ Likely | PhD only |
 | 2026-12-23 | **TikTok** | [Research Scientist - Data and State Acceleration - Global Frontier Tech Recruitment Program - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a440d9ab156014e414bb45e) | $162K/yr - $388K/yr | San Jose | ❔ | ✅ Confirmed | PhD only |
 | 2026-12-23 | **TikTok** | [Machine Learning Engineer Graduate (Commercial AI-CRM and Transaction) - 2027 Start](https://jobright.ai/jobs/info/6a714fce02d93145bf88ef3b) | $128K/yr - $256K/yr | San Jose | ❔ | ◐ Likely | — |
 | 2026-12-22 | **TikTok** | [Machine Learning Engineer Graduate (E-Commerce Recommendation Mall) - 2027 Start (PhD)](https://jobright.ai/jobs/info/6a7bdb65ecfd29770753b09e) | $154K/yr - $301K/yr | Seattle | ❔ | ✅ Confirmed | PhD only |
+| 2026-12-20 | **TikTok** | [Self-Built Engineer Graduate (CDN Platform) - 2027 Start](https://jobright.ai/jobs/info/6a83c45e9b859b2277670aa4) | $122K/yr - $243K/yr | Seattle | ❔ | ✅ Confirmed | — |
+| 2026-12-20 | **TikTok** | [Data Engineer Graduate (Data Platfrom TikTok BP) - 2027 Start](https://jobright.ai/jobs/info/6afb4c205305ed998d91c11d) | $128K/yr - $317K/yr | San Jose | ❔ | ✅ Confirmed | — |
+| 2026-12-20 | **TikTok** | [AI Product Designer Graduate (TikTok-Design) - 2027 Start](https://jobright.ai/jobs/info/6a9db12268f82b4036738279) | $76K/yr - $151K/yr | San Jose | ❔ | ✅ Confirmed | — |
 
-_Showing 12 of 550 active roles. Use the Job Radar for all roles._
+_Showing 12 of 537 active roles. Use the Job Radar for all roles._
 
 </details>
 
 ## All roles
 
-The repository currently keeps **4665 active roles**. Featured groups account for **598** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
+The repository currently keeps **4655 active roles**. Featured groups account for **597** of them. Browse the full searchable list in the **[Job Radar](https://coconight01.github.io/2027-North-America-New-Grad-Jobs/)**, or use data/jobs.csv / data/jobs.json.
 
 ## New-grad semantics
 
